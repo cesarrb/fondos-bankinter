@@ -1,0 +1,509 @@
+{
+  "periodo": "diario",
+  "clave": "2026-12-01",
+  "fase": "mercado",
+  "titulo": "El 10 años de EE. UU. vuelve al 5 % y la bolsa sube igual: Nvidia y Cerebras tiran del Nasdaq",
+  "resumen": "El primer día de diciembre rompió una regla de noviembre. Hace dos semanas, ==un bono a 10 años de EE. UU. por encima del 5 % hundía a las tecnológicas==; hoy ese bono ==volvió al 5,05 % (+13 pb en nuestra fuente)== y aun así ==el Nasdaq 100 ganó un 1,7 % y el S&P 500 un 0,8 %==. El motor fue la inteligencia artificial (IA): ==Nvidia (+3 %) firmó una alianza de inferencia con Cerebras (+20–26 %)==, que reparte el trabajo entre las dos arquitecturas de chips y renueva la confianza en el negocio de la IA. El Dow Jones (+0,2 %) y el Russell 2000 (+0,5 %) subieron menos: a las empresas pequeñas, más endeudadas, les pesan más los tipos altos. El miedo bajó con fuerza: ==el VIX cayó un 12 %, hasta 19,3==.\n\nLos tipos subieron por buenas noticias económicas. ==Las ofertas de empleo (JOLTS) saltaron a 7,74 millones, máximo desde mayo de 2024==, y el ISM de manufacturas siguió en expansión (55,4). Con eso, ==el mercado da ya un 92–94 % de probabilidad a la subida de la Reserva Federal (Fed) del 9 de diciembre==. Sumado al ==repunte del petróleo por nuevos ataques a petroleros en Ormuz==, que eleva la inflación esperada, el bono se vendió en todos los plazos. El dólar se fortaleció (DXY +0,3 %, máximo desde marzo de 2025) y eso, con los tipos al alza, ==empujó el oro a la baja (−0,9 %)==.\n\nEuropa acompañó con subidas cercanas al 0,8 % (Euro Stoxx 50 +0,7 %, CAC +0,8 %, DAX +0,7 %) y ==el FTSE MIB italiano a la cabeza (+1,3 %)==. ==La inflación de la zona euro bajó al 3,7 % (4,0 % en octubre) y la subyacente al 2,4 %==, por la energía, pero no cambia la apuesta por una subida del Banco Central Europeo (BCE) el 17 de diciembre. El Ibex subió un 0,39 % (19.469), su cuarta sesión al alza, pero ==se le resisten los 19.500 puntos==; el bono español subió más que el alemán.\n\nEn Asia, ==Corea (+1,8 %) y Taiwán (+1,0 %) siguieron con los chips== y Japón sumó un 0,6 %, mientras ==China (−0,5 %) y Hong Kong (−0,6 %) cayeron por las tensiones comerciales con EE. UU.== India cedió un 0,75 %. ==Brasil fue el peor (−2,1 %)==: recogida de beneficios tras un noviembre de +6 %, al no concretar el futuro ministro de Hacienda su plan fiscal.",
+  "claves": [
+    "==El 10 años de EE. UU. vuelve al 5,05 %== (+13 pb) por empleo fuerte y petróleo, pero esta vez la bolsa lo ignora.",
+    "==Alianza Nvidia–Cerebras en inferencia==: Nasdaq 100 +1,7 %, Nvidia +3 % y Cerebras +20–26 %; VIX −12 %.",
+    "==Subida de la Fed del 9 de diciembre al 92–94 %== tras unas ofertas de empleo (JOLTS) en máximos desde 2024; dólar en máximos de 20 meses y oro −0,9 %.",
+    "==Inflación de la zona euro: 3,7 % (subyacente 2,4 %)==, por debajo de lo previsto; el BCE sigue camino de subir el 17 de diciembre y el Bund repunta igualmente.",
+    "==Petróleo al alza por ataques a petroleros en Ormuz== (WTI +4,7 %); el −3,8 % del Brent en nuestra fuente es un cambio de contrato, no una caída real.",
+    "Brasil −2,1 % por recogida de beneficios y dudas fiscales; China y Hong Kong a la baja por tensiones comerciales."
+  ],
+  "suben": [
+    {
+      "activo": "Nasdaq 100",
+      "cambio": "+1,69 %",
+      "por_que": "==Nvidia (+3 %) y Cerebras (+20–26 %) anunciaron una alianza plurianual de inferencia==: los chips de Nvidia procesan la pregunta y los de Cerebras generan la respuesta. El mercado lo leyó como más demanda de cómputo de IA y arrastró a todo el sector de semiconductores, ==pese al bono al 5 %==, que hace dos semanas había hundido al sector.",
+      "fuentes": [
+        {
+          "t": "CTV News",
+          "u": "https://ctvnews.ca/sci-tech/article/cerebras-shares-surge-on-nvidia-tie-up-to-speed-up-ai-agents"
+        },
+        {
+          "t": "Yahoo Finance",
+          "u": "https://finance.yahoo.com/markets/stocks/articles/cerebras-soars-18-nvidia-inference-143410219.html"
+        },
+        {
+          "t": "Benzinga",
+          "u": "https://www.benzinga.com/markets/bonds/26/12/63774130/10-year-treasury-yield-breaks-5-percent-again-stocks-rally-growth"
+        }
+      ]
+    },
+    {
+      "activo": "S&P 500",
+      "cambio": "+0,81 %",
+      "por_que": "Tirado por la tecnología. Los datos fuertes (empleo y fábricas) se leyeron como ==economía sólida, que sostiene los beneficios==, más que como amenaza por los tipos.",
+      "fuentes": [
+        {
+          "t": "CNBC",
+          "u": "https://cnbc.com/2026/11/30/stock-market-today-live-updates.html"
+        },
+        {
+          "t": "Benzinga",
+          "u": "https://www.benzinga.com/markets/bonds/26/12/63774130/10-year-treasury-yield-breaks-5-percent-again-stocks-rally-growth"
+        }
+      ]
+    },
+    {
+      "activo": "FTSE MIB (Italia)",
+      "cambio": "+1,30 %",
+      "por_que": "El mejor de Europa. Ayudaron la ==bajada de la inflación de la zona euro== y el tono comprador global; los bancos, con mucho peso en el índice, ganan con tipos altos y el BCE camino de subir. Sin noticia italiana concreta localizada.",
+      "fuentes": [
+        {
+          "t": "Investing.com",
+          "u": "https://es.investing.com/news/economic-indicators/la-inflacion-de-la-eurozona-se-desacelera-al-37-en-noviembre-la-subyacente-baja-al-24-3947717"
+        },
+        {
+          "t": "MLQ",
+          "u": "https://mlq.ai/news/vestas-jumps-7-and-asr-hits-a-record-as-european-stocks-hold-gains-after-inflation-eases/"
+        }
+      ]
+    },
+    {
+      "activo": "Euro Stoxx 50 / CAC / DAX",
+      "cambio": "+0,74 % / +0,83 % / +0,73 %",
+      "por_que": "==La inflación cayó más de lo previsto (3,7 %)== y el rebote tecnológico de Wall Street llegó a Europa. Las eólicas destacaron (Vestas +7 %).",
+      "fuentes": [
+        {
+          "t": "MLQ",
+          "u": "https://mlq.ai/news/vestas-jumps-7-and-asr-hits-a-record-as-european-stocks-hold-gains-after-inflation-eases/"
+        },
+        {
+          "t": "Valencia Plaza",
+          "u": "https://valenciaplaza.com/valenciaplaza/bolsas/cuarta-subida-consecutiva-de-un-ibex-35-al-que-se-le-estan-atragantando-los-19500-puntos"
+        }
+      ]
+    },
+    {
+      "activo": "Kospi (Corea)",
+      "cambio": "+1,82 %",
+      "por_que": "==Los chips siguen al alza== y Corea superó por primera vez el billón (1 millón de millones) de dólares en exportaciones anuales, gracias a los semiconductores. Continúa el rebote del lunes.",
+      "fuentes": [
+        {
+          "t": "FXStreet",
+          "u": "https://www.fxstreet.com/analysis/south-korea-exceeded-1t-export-mark-driven-by-semiconductors-202612010728"
+        },
+        {
+          "t": "Finimize",
+          "u": "https://finimize.com/content/asia-stocks-rose-as-tech-led-while-china-lagged"
+        }
+      ]
+    },
+    {
+      "activo": "Petróleo WTI",
+      "cambio": "+4,72 % (86,3 $)",
+      "por_que": "==Nuevos ataques de Irán contra petroleros en el estrecho de Ormuz== reavivan el temor a cortes de suministro. Es un rebote tras un ==noviembre de −21 %==, su peor mes desde marzo de 2020, cuando el mercado descontaba exceso de oferta. El Brent de febrero también subió, un +4,2 % según la prensa.",
+      "fuentes": [
+        {
+          "t": "EnergyNow",
+          "u": "https://energynow.ca/2026/12/oil-prices-rebound-on-middle-east-shipping-threats-after-wti-and-brent-suffer-steep-november-losses/"
+        },
+        {
+          "t": "Around Prague (WTI)",
+          "u": "https://aroundprague.cz/en/news/us/why-is-oil-up-today-wti-crude-jumps-4-9-to-86-47-as-iran-attacks-on-hormuz"
+        }
+      ]
+    },
+    {
+      "activo": "Cobre",
+      "cambio": "+2,43 %",
+      "por_que": "Acompaña al apetito por el riesgo y a la demanda ligada a la IA (centros de datos y redes eléctricas); el dólar fuerte no lo frenó. Sin noticia concreta localizada.",
+      "fuentes": []
+    },
+    {
+      "activo": "Trigo",
+      "cambio": "+5,49 %",
+      "por_que": "==Buena parte es cambio de contrato== (diciembre → marzo). El alza real, de alrededor del 1,7 %, viene de las ==expectativas de una cosecha rusa más corta==, en parte compensada por la mejor previsión de Australia.",
+      "fuentes": [
+        {
+          "t": "TipRanks / Reuters",
+          "u": "https://www.tipranks.com/news/the-fly-commod/prospect-of-leaner-russian-harvest-lifts-chicago-wheat"
+        }
+      ]
+    }
+  ],
+  "bajan": [
+    {
+      "activo": "Bovespa (Brasil)",
+      "cambio": "−2,08 %",
+      "por_que": "==Recogida de beneficios tras subir más de un 6 % en noviembre==. El rally venía del optimismo por el nombramiento de Trabuco como ministro de Hacienda, pero ==su discurso no concretó el ajuste fiscal== y una información sobre un plan paralelo del PT metió ruido. Cayeron Vale y los bancos; el real se debilitó (5,58 por dólar).",
+      "fuentes": [
+        {
+          "t": "InfoMoney",
+          "u": "https://www.infomoney.com.br/mercados/ibovespa-primeiro-pregao-dezembro-2026-fala-trabuco/"
+        },
+        {
+          "t": "Jornal do Comércio",
+          "u": "https://www.jornaldocomercio.com/economia/2026/12/1272458-sem-detalhes-sobre-agenda-fiscal-ibovespa-cede-com-realizacao-de-lucros.html"
+        }
+      ]
+    },
+    {
+      "activo": "Oro",
+      "cambio": "−0,94 %",
+      "por_que": "==Dólar en máximos desde marzo de 2025 y subida de la Fed casi segura==: el oro no da intereses, y un dólar fuerte lo encarece fuera de EE. UU. Lleva tres meses seguidos a la baja (−6,4 % en noviembre).",
+      "fuentes": [
+        {
+          "t": "CNBC",
+          "u": "https://www.cnbc.com/2026/12/01/gold-prices-metal-federal-reserve-dollar.html"
+        },
+        {
+          "t": "FinScans",
+          "u": "https://finscans.com/news/2026/12/01/gold-slips-64-in-november-as-december-fed-hike-odds-hit-94"
+        }
+      ]
+    },
+    {
+      "activo": "Hang Seng / Shanghái",
+      "cambio": "−0,57 % / −0,53 %",
+      "por_que": "==Tensiones comerciales==: China puso controles a la exportación de robots humanoides y agencias de EE. UU. advirtieron a sus empresas sobre los riesgos de operar en China. El índice de compras (PMI) manufacturero privado bajó a 51,6, mínimo de tres meses.",
+      "fuentes": [
+        {
+          "t": "The Standard",
+          "u": "https://www.thestandard.com.hk/finance/article/350126/Hang-Seng-closes-down-101-points-Laopu-Gold-drops-6-percent"
+        },
+        {
+          "t": "Finimize",
+          "u": "https://finimize.com/content/asia-stocks-rose-as-tech-led-while-china-lagged"
+        }
+      ]
+    },
+    {
+      "activo": "Sensex (India)",
+      "cambio": "−0,75 %",
+      "por_que": "Sin noticia concreta localizada. Un dólar fuerte y los tipos de EE. UU. en el 5 % restan atractivo a los emergentes con más deuda en dólares y fuga de capital extranjero.",
+      "fuentes": []
+    },
+    {
+      "activo": "Petróleo Brent (nuestra fuente)",
+      "cambio": "−3,76 % (92,1 $)",
+      "por_que": "==Es un efecto del cambio de contrato==, no una bajada: nuestra serie pasó del contrato de enero, que venció el 30 de noviembre, al de febrero, más barato. ==El Brent de febrero subió un 4,2 % (94,2 $)== por los ataques en Ormuz.",
+      "fuentes": [
+        {
+          "t": "EnergyNow",
+          "u": "https://energynow.ca/2026/12/oil-prices-rebound-on-middle-east-shipping-threats-after-wti-and-brent-suffer-steep-november-losses/"
+        }
+      ]
+    },
+    {
+      "activo": "Gas europeo (TTF)",
+      "cambio": "−3,30 %",
+      "por_que": "Bajó pese al repunte del crudo. No hemos localizado una noticia concreta; el gas europeo depende más del tiempo y de los almacenamientos que del petróleo.",
+      "fuentes": []
+    },
+    {
+      "activo": "VIX",
+      "cambio": "−12,3 % (19,3)",
+      "por_que": "==Con la bolsa subiendo y la IA de nuevo en cabeza, cae la demanda de coberturas==. Vuelve por debajo de 20 por primera vez en varios días.",
+      "fuentes": [
+        {
+          "t": "Benzinga",
+          "u": "https://www.benzinga.com/markets/bonds/26/12/63774130/10-year-treasury-yield-breaks-5-percent-again-stocks-rally-growth"
+        }
+      ]
+    }
+  ],
+  "drivers": [
+    {
+      "tema": "Inteligencia artificial (IA): alianza Nvidia–Cerebras",
+      "texto": "==Nvidia integrará los chips de Cerebras en su software Dynamo==: las GPU (unidades de procesamiento gráfico) leen la pregunta y los sistemas de Cerebras generan la respuesta palabra a palabra. Responde al acuerdo de Nvidia con Groq de hace un año y ==despeja dudas sobre la demanda de cómputo para IA==, que había tumbado al sector en noviembre. Mecanismo: más demanda esperada de chips → más beneficios esperados → suben las tecnológicas, que pesan mucho en el S&P 500 y el Nasdaq.",
+      "fuentes": [
+        {
+          "t": "CTV News",
+          "u": "https://ctvnews.ca/sci-tech/article/cerebras-shares-surge-on-nvidia-tie-up-to-speed-up-ai-agents"
+        },
+        {
+          "t": "Yahoo Finance",
+          "u": "https://finance.yahoo.com/markets/stocks/articles/cerebras-soars-18-nvidia-inference-143410219.html"
+        }
+      ]
+    },
+    {
+      "tema": "Reserva Federal (Fed): datos fuertes, subida casi segura",
+      "texto": "==Las ofertas de empleo (JOLTS) subieron a 7,74 millones== (se esperaban unos 7,46) y el ISM de manufacturas (55,4) siguió muy en expansión. Un mercado laboral tan tenso mantiene la presión sobre salarios e inflación, así que ==la Fed casi seguro subirá el 9 de diciembre== (92–94 % según la CME, la bolsa de derivados de Chicago) y gana peso otra subida en enero. El viernes, el informe de empleo lo terminará de decidir.",
+      "fuentes": [
+        {
+          "t": "BLS (JOLTS)",
+          "u": "https://www.bls.gov/news.release/jolts.htm"
+        },
+        {
+          "t": "uCapital (ISM)",
+          "u": "https://ucapital.com/en/news/macro/us-ism-manufacturing-pmi-november-55-4-6b0ee753c884248cf7d0029f"
+        },
+        {
+          "t": "FinScans",
+          "u": "https://finscans.com/news/2026/12/01/gold-slips-64-in-november-as-december-fed-hike-odds-hit-94"
+        }
+      ]
+    },
+    {
+      "tema": "Petróleo: ataques en Ormuz",
+      "texto": "==Nuevos ataques a petroleros en el estrecho de Ormuz== (por donde pasa cerca de una quinta parte del crudo mundial) devolvieron la prima de riesgo al petróleo tras un noviembre de desplome. Mecanismo doble: ==más inflación esperada → tipos más altos==; y mejor tono para las petroleras.",
+      "fuentes": [
+        {
+          "t": "EnergyNow",
+          "u": "https://energynow.ca/2026/12/oil-prices-rebound-on-middle-east-shipping-threats-after-wti-and-brent-suffer-steep-november-losses/"
+        },
+        {
+          "t": "Around Prague (WTI)",
+          "u": "https://aroundprague.cz/en/news/us/why-is-oil-up-today-wti-crude-jumps-4-9-to-86-47-as-iran-attacks-on-hormuz"
+        }
+      ]
+    },
+    {
+      "tema": "Inflación de la zona euro a la baja",
+      "texto": "==El IPC (índice de precios de consumo) adelantado de noviembre bajó al 3,7 %== (previsión 3,8 %), con la energía al 18,1 % interanual desde el 21 %. La subyacente se moderó al 2,4 % y los servicios al 3,1 %. ==España bajó al 4,1 % (4,9 % en octubre)==. Alivia algo, pero el BCE parte de una inflación casi el doble del objetivo y el mercado sigue dando por hecha su subida del 17 de diciembre.",
+      "fuentes": [
+        {
+          "t": "Investing.com",
+          "u": "https://es.investing.com/news/economic-indicators/la-inflacion-de-la-eurozona-se-desacelera-al-37-en-noviembre-la-subyacente-baja-al-24-3947717"
+        },
+        {
+          "t": "El Debate",
+          "u": "https://www.eldebate.com/economia/20261201/inflacion-eurozona-modera-hasta-37-noviembre_487210.html"
+        },
+        {
+          "t": "Admiral Markets",
+          "u": "https://admiralmarkets.com/analytics/traders-blog/ecb-rate-decision-december-2026-preview"
+        }
+      ]
+    },
+    {
+      "tema": "Brasil: dudas fiscales",
+      "texto": "El Bovespa devolvió parte del rally de noviembre porque ==el futuro ministro de Hacienda no concretó el ajuste fiscal== esperado. Recordatorio de que en emergentes la credibilidad fiscal pesa directamente en bolsa y divisa.",
+      "fuentes": [
+        {
+          "t": "InfoMoney",
+          "u": "https://www.infomoney.com.br/mercados/ibovespa-primeiro-pregao-dezembro-2026-fala-trabuco/"
+        },
+        {
+          "t": "Jornal do Comércio",
+          "u": "https://www.jornaldocomercio.com/economia/2026/12/1272458-sem-detalhes-sobre-agenda-fiscal-ibovespa-cede-com-realizacao-de-lucros.html"
+        }
+      ]
+    }
+  ],
+  "tipos": {
+    "texto": "En EE. UU., ==los tipos subieron en toda la curva: el 5 años y el 10 años +13 pb (4,89 % y 5,05 %) y el 30 años +11 pb (5,42 %)==. El 10 años vuelve por encima del 5 % por primera vez desde el 19 de noviembre. Hay tres motivos. ==Primero, los datos: las ofertas de empleo en máximos desde 2024== confirman un mercado laboral tenso, lo que ==afianza la subida de la Fed del 9 de diciembre (92–94 %) y eleva la de enero==. Segundo, ==el repunte del petróleo (+4–5 %) sube la inflación esperada==, y con ella el tipo que piden los inversores a largo plazo. Tercero, con la bolsa al alza ==nadie busca refugio en los bonos==, al contrario que en noviembre. El índice MOVE (volatilidad de los bonos) bajó igualmente (−4 %): fue una subida ordenada. El 2 años del día aún no está en nuestra fuente oficial (FRED, la base de datos de la Fed de San Luis), cuyo último dato es el 4,74 % del lunes; por el movimiento del 5 años, la subida fue general.\n\nEn la zona euro, el BCE aún no ha publicado la curva AAA del día (la última, del lunes: 10 años al 3,31 % y 2 años al 3,02 %). Según la prensa, ==el Bund a 10 años subió unos 4 pb (≈ 3,29–3,30 %) y el Schatz a 2 años unos 3 pb (≈ 3,11 %)==, aunque la inflación bajó más de lo previsto. La razón: ==un 3,7 % sigue lejísimos del 2 % objetivo==, así que no cambia la subida del BCE del 17 de diciembre (descontada casi al 100 %), y el contagio del bono estadounidense y del petróleo pesó más. ==En España el bono a 10 años subió más: de 3,78 % a 3,86 % (+8 pb)==, y la prima de riesgo se amplió de ≈ 52 a ≈ 56–57 pb. Es la otra cara del ajuste del lunes tras las elecciones, cuando la prima bajó con fuerza: hoy hubo algo de recogida de beneficios.",
+    "puntos": [
+      {
+        "bono": "EE. UU. 10 años",
+        "cambio": "+13 pb (5,05 %)",
+        "por_que": "==Empleo fuerte (JOLTS) + petróleo al alza + subida de la Fed casi segura==; sin demanda de refugio con la bolsa subiendo.",
+        "fuentes": [
+          {
+            "t": "Benzinga",
+            "u": "https://www.benzinga.com/markets/bonds/26/12/63774130/10-year-treasury-yield-breaks-5-percent-again-stocks-rally-growth"
+          },
+          {
+            "t": "Trading Economics",
+            "u": "https://tradingeconomics.com/united-states/government-bond-yield/news/605965"
+          }
+        ]
+      },
+      {
+        "bono": "EE. UU. 2 años",
+        "cambio": "Dato de FRED pendiente (lunes: 4,74 %, +5 pb)",
+        "por_que": "Tramo pegado a la Fed: ==con un 92–94 % de probabilidad de subida el 9 de diciembre== y más opciones para enero, la presión es al alza. El 5 años subió 13 pb.",
+        "fuentes": [
+          {
+            "t": "FinScans",
+            "u": "https://finscans.com/news/2026/12/01/gold-slips-64-in-november-as-december-fed-hike-odds-hit-94"
+          }
+        ]
+      },
+      {
+        "bono": "EE. UU. 30 años",
+        "cambio": "+11 pb (5,42 %)",
+        "por_que": "Más inflación esperada por el crudo y prima por plazo: con la deuda pública creciendo, los inversores piden más por prestar a 30 años.",
+        "fuentes": [
+          {
+            "t": "Trading Economics",
+            "u": "https://tradingeconomics.com/united-states/government-bond-yield/news/605965"
+          }
+        ]
+      },
+      {
+        "bono": "Zona euro AAA 10 años (≈ Bund)",
+        "cambio": "≈ +4 pb (≈ 3,29–3,30 %; BCE aún sin dato del día)",
+        "por_que": "==La inflación baja (3,7 %) pero sigue muy alta para el BCE==; el contagio del bono de EE. UU., el petróleo y la bolsa al alza restaron demanda de refugio.",
+        "fuentes": [
+          {
+            "t": "Wisevoter",
+            "u": "https://wisevoter.com/world/2026/12/01/german-bund-yield-climbs-ecb-rate-hike"
+          }
+        ]
+      },
+      {
+        "bono": "Zona euro 2 años (Schatz)",
+        "cambio": "≈ +3 pb (≈ 3,11 %)",
+        "por_que": "==La subida del BCE del 17 de diciembre está casi descontada==; la subyacente al 2,4 % no basta para que el mercado la descarte.",
+        "fuentes": [
+          {
+            "t": "Wisevoter",
+            "u": "https://wisevoter.com/world/2026/12/01/german-bund-yield-climbs-ecb-rate-hike"
+          },
+          {
+            "t": "Admiral Markets",
+            "u": "https://admiralmarkets.com/analytics/traders-blog/ecb-rate-decision-december-2026-preview"
+          }
+        ]
+      },
+      {
+        "bono": "España 10 años y prima de riesgo",
+        "cambio": "+8 pb (3,86 %); prima ≈ 56–57 pb (≈ +4–5 pb)",
+        "por_que": "==Devuelve parte del estrechamiento del lunes tras las elecciones== y amplifica la subida general por su mayor sensibilidad (beta).",
+        "fuentes": [
+          {
+            "t": "Valencia Plaza",
+            "u": "https://valenciaplaza.com/valenciaplaza/bolsas/cuarta-subida-consecutiva-de-un-ibex-35-al-que-se-le-estan-atragantando-los-19500-puntos"
+          }
+        ]
+      }
+    ],
+    "fuentes": [
+      {
+        "t": "Benzinga",
+        "u": "https://www.benzinga.com/markets/bonds/26/12/63774130/10-year-treasury-yield-breaks-5-percent-again-stocks-rally-growth"
+      },
+      {
+        "t": "Trading Economics",
+        "u": "https://tradingeconomics.com/united-states/government-bond-yield/news/605965"
+      },
+      {
+        "t": "Wisevoter",
+        "u": "https://wisevoter.com/world/2026/12/01/german-bund-yield-climbs-ecb-rate-hike"
+      },
+      {
+        "t": "Admiral Markets",
+        "u": "https://admiralmarkets.com/analytics/traders-blog/ecb-rate-decision-december-2026-preview"
+      },
+      {
+        "t": "Valencia Plaza",
+        "u": "https://valenciaplaza.com/valenciaplaza/bolsas/cuarta-subida-consecutiva-de-un-ibex-35-al-que-se-le-estan-atragantando-los-19500-puntos"
+      }
+    ]
+  },
+  "fondos": {
+    "texto": "",
+    "suben": [],
+    "bajan": []
+  },
+  "agenda": [
+    {
+      "fecha": "2026-12-02",
+      "evento": "Empleo privado ADP (noviembre) en EE. UU.",
+      "por_que_importa": "Anticipo del informe de empleo del viernes; uno fuerte reforzaría la subida de la Fed de enero y los tipos al 5 %."
+    },
+    {
+      "fecha": "2026-12-03",
+      "evento": "ISM de servicios de EE. UU. (noviembre)",
+      "por_que_importa": "Los servicios son el grueso de la economía y de la inflación; un dato fuerte presionaría más los bonos."
+    },
+    {
+      "fecha": "2026-12-04",
+      "evento": "Informe de empleo de noviembre en EE. UU. (nóminas no agrícolas y paro)",
+      "por_que_importa": "==Decide la segunda subida de la Fed en enero== y, con ella, el dólar y el 10 años en torno al 5 %."
+    },
+    {
+      "fecha": "2026-12-09",
+      "evento": "Reunión de la Fed",
+      "por_que_importa": "Subida de un cuarto de punto descontada al 92–94 %; importarán las proyecciones y el tono sobre 2027."
+    },
+    {
+      "fecha": "2026-12-17",
+      "evento": "Reunión del BCE (con nuevas proyecciones) e IPC definitivo de noviembre",
+      "por_que_importa": "Subida casi descontada; el mercado mirará si la bajada de la inflación al 3,7 % frena nuevas subidas en 2027."
+    }
+  ],
+  "glosario": [
+    {
+      "sigla": "pb",
+      "def": "Punto básico: una centésima de punto porcentual (0,01 %). Si un bono pasa del 4,92 % al 5,05 %, sube 13 pb."
+    },
+    {
+      "sigla": "TIR",
+      "def": "Tasa interna de rentabilidad: lo que rinde un bono al año si se compra hoy y se mantiene hasta su vencimiento. Cuando sube, el precio del bono baja."
+    },
+    {
+      "sigla": "Fed",
+      "def": "Reserva Federal: el banco central de EE. UU.; fija el tipo de interés oficial del dólar."
+    },
+    {
+      "sigla": "BCE",
+      "def": "Banco Central Europeo: fija los tipos de interés del euro."
+    },
+    {
+      "sigla": "JOLTS",
+      "def": "Job Openings and Labor Turnover Survey: encuesta mensual de EE. UU. sobre ofertas de empleo, contrataciones y bajas. Muchas ofertas = mercado laboral tenso."
+    },
+    {
+      "sigla": "ISM",
+      "def": "Institute for Supply Management: índices de actividad de EE. UU. elaborados con encuestas a directores de compras; por encima de 50 indica expansión."
+    },
+    {
+      "sigla": "PMI",
+      "def": "Purchasing Managers' Index (índice de gestores de compras): encuesta adelantada de actividad; por encima de 50, expansión."
+    },
+    {
+      "sigla": "IPC",
+      "def": "Índice de precios de consumo: mide la inflación. La subyacente excluye energía, alimentos, alcohol y tabaco."
+    },
+    {
+      "sigla": "IA",
+      "def": "Inteligencia artificial."
+    },
+    {
+      "sigla": "GPU",
+      "def": "Graphics Processing Unit (unidad de procesamiento gráfico): el chip que usa Nvidia para entrenar y ejecutar modelos de IA."
+    },
+    {
+      "sigla": "Inferencia",
+      "def": "Uso de un modelo de IA ya entrenado para responder preguntas (frente al entrenamiento, que lo crea)."
+    },
+    {
+      "sigla": "Prima de riesgo",
+      "def": "Diferencia entre lo que paga el bono a 10 años de un país (p. ej. España) y el alemán (Bund). Mide la desconfianza relativa."
+    },
+    {
+      "sigla": "Bund / Schatz",
+      "def": "Bonos del Estado alemán: Bund a 10 años y Schatz a 2 años. Son la referencia sin riesgo de la zona euro."
+    },
+    {
+      "sigla": "VIX",
+      "def": "Índice de volatilidad del S&P 500 («índice del miedo»): mide cuánto movimiento esperan los inversores en 30 días."
+    },
+    {
+      "sigla": "MOVE",
+      "def": "Índice de volatilidad de los bonos del Tesoro de EE. UU."
+    },
+    {
+      "sigla": "DXY",
+      "def": "Índice dólar: valor del dólar frente a una cesta de seis divisas (sobre todo el euro)."
+    },
+    {
+      "sigla": "TTF",
+      "def": "Title Transfer Facility: mercado de referencia del gas natural en Europa (Países Bajos)."
+    },
+    {
+      "sigla": "WTI / Brent",
+      "def": "Las dos referencias del petróleo: West Texas Intermediate (EE. UU.) y Brent (mar del Norte)."
+    },
+    {
+      "sigla": "Cambio de contrato",
+      "def": "Los futuros vencen cada mes; cuando una serie pasa al siguiente vencimiento, puede mostrar un salto que no es un movimiento real del precio."
+    },
+    {
+      "sigla": "CME",
+      "def": "Chicago Mercantile Exchange: bolsa de derivados; su herramienta FedWatch calcula las probabilidades de subida de la Fed."
+    },
+    {
+      "sigla": "FRED",
+      "def": "Federal Reserve Economic Data: base de datos de la Fed de San Luis; publica algunos tipos con un día de retraso."
+    }
+  ],
+  "generado": "2026-12-01T23:09"
+}
