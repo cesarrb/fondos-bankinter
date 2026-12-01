@@ -1,7 +1,7 @@
 {
   "periodo": "diario",
   "clave": "2026-11-30",
-  "fase": "mercado",
+  "fase": "completo",
   "titulo": "Corea +6 % y Nikkei en 60.000; el Ibex digiere plano la victoria de PP y Vox",
   "resumen": "El último día de noviembre volvió a mandar Asia. ==Seúl amplió su fondo estatal de estabilización de bolsa== y empezó a inyectar los 10,76 billones de wones ya comprometidos: ==el Kospi subió un 6,2 % (5.221 puntos)==, con fuertes compras de extranjeros (nuestra fuente recoge un cierre incompleto, +4,9 %). La vuelta del apetito por los chips tras el rebote de Wall Street llevó a ==Taiwán +4,6 % y al Nikkei +2,3 %, que cierra por primera vez por encima de 60.000 puntos==. China (+1,0 %), Hong Kong (+0,6 %) e India (+1,1 %) acompañaron, y el índice de emergentes (ETF EEM) ganó un 2,9 %.\n\nEuropa, en cambio, se quedó quieta: ==Euro Stoxx 50 +0,05 % y Stoxx 600 plano==. En España, ==el Ibex abrió con alzas de más del 1 % (máximo de 19.689) tras la mayoría de PP y Vox en las generales del domingo==, pero las fue soltando y cerró en 19.394 (+0,04 %): el mercado ya daba ese resultado por descontado. Donde sí se notó fue en la deuda, con la ==prima de riesgo española estrechándose a unos 54 puntos básicos (pb)==. El DAX cedió un 0,27 % pese a que ==la inflación alemana se moderó al 2,6 % (2,8 % en octubre)== por la energía; unas ventas minoristas flojas pesaron sobre el consumo y sobre el euro.\n\nEn Wall Street, ==la tecnología siguió recuperando terreno: Nasdaq 100 +1,3 % y S&P 500 +0,65 %==, mientras el Dow (+0,1 %) y el Russell 2000 (plano) apenas se movieron y las minoristas flojearon en el Cyber Monday. Aun así, ==noviembre se cierra en negativo: Nasdaq Composite −3,8 % y S&P 500 −3,1 %==, tras pasar los tres grandes índices por terreno de corrección durante el mes. ==El VIX bajó un 7,8 % (22,0)==.\n\nEl telón de fondo es la Reserva Federal (Fed): ==una subida de tipos el 9 de diciembre se da por hecha (≈ 99 %)== y la de enero ronda el 60–66 %. Eso ==empujó el 2 años de EE. UU. unos 6 pb y fortaleció el dólar (DXY +0,4 %; euro −0,6 % a 1,089)==. El petróleo engaña: ==el Brent «cae» un 7,6 % en pantalla sobre todo por el cambio de contrato== (vence el de enero y pasa a cotizar febrero, unos 4,5 $ más barato), tras una reunión de la OPEP+ que aplazó a junio las cuotas de 2027; el WTI solo cedió un 0,6 %. Trigo (+3,8 %), uranio (+2,3 %) y gas europeo TTF (+2,6 %) subieron; el bitcóin bajó un 1,9 %, castigado por el dólar.",
   "claves": [
@@ -13,63 +13,456 @@
     "Inflación alemana más baja de lo previsto (2,6 %); mañana, la de la zona euro y el ISM de manufacturas de EE. UU."
   ],
   "suben": [
-    {"activo": "Kospi (Corea)", "cambio": "+6,2 % (+4,9 % en nuestra fuente)", "por_que": "==Los reguladores empezaron a inyectar el fondo de estabilización de bolsa== (10,76 billones de wones) y anunciaron que lo ampliarán. Ese comprador público reduce el riesgo de nuevas caídas y ==atrajo compras netas de extranjeros==, sumadas al rebote de los chips (Samsung, SK Hynix). Algunas casas lo ven como rebote técnico, y bancos extranjeros avisan de que la intervención resta previsibilidad.", "fuentes": [{"t": "The Korea Times", "u": "https://www.koreatimes.co.kr/economy/20261127/kospi-surges-over-4-kosdaq-gains-top-8-on-hopes-for-market-stabilization-fund"}, {"t": "The Boston Report", "u": "https://thebostonreport.com/2026/11/30/kospi-jumps-6-percent-stabilization-fund-expansion"}]},
-    {"activo": "Taiwán (TWSE)", "cambio": "+4,6 %", "por_que": "==Vuelven los compradores de semiconductores== tras la recuperación de las tecnológicas en Wall Street la semana pasada; Taiwán es el índice con más peso de chips (TSMC) y amplifica cualquier giro en el sentimiento sobre la inteligencia artificial (IA).", "fuentes": [{"t": "Coin Edition (resumen Asia)", "u": "https://coinedition.com/asia-market-recap-kospi-and-taiwan-lead-as-chip-buyers-return/"}]},
-    {"activo": "Nikkei 225 (Japón)", "cambio": "+2,3 % (60.084)", "por_que": "==Primer cierre de la historia por encima de 60.000 puntos==. Tiran las tecnológicas ligadas a la IA y ayuda un yen algo más débil frente al euro y al dólar, que favorece a los exportadores.", "fuentes": [{"t": "AP (vía Audacy)", "u": "https://www.audacy.com/krld/news/business/stocks-markets-oil-8957deb2d799308d1aeada9f4f2dd158"}]},
-    {"activo": "Nasdaq 100", "cambio": "+1,3 %", "por_que": "==Prolonga el rebote de la tecnología== tras el castigo al sector de IA a mitad de mes, ==pese a la subida de los tipos a corto plazo==. Sin noticia concreta en EE. UU.: compras tras la corrección y cierre de mes. Las minoristas, en cambio, flojearon en el Cyber Monday.", "fuentes": [{"t": "CNBC", "u": "https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html"}, {"t": "investingLive", "u": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-30-nov-ai-stocks-lift-nasdaq-as-the-dollar-and-yields-rise/"}]},
-    {"activo": "Emergentes (ETF EEM)", "cambio": "+2,9 %", "por_que": "Reúne el tirón de Corea, Taiwán, China e India; ==pesan mucho los chips asiáticos==, que fueron los grandes protagonistas del día.", "fuentes": []},
-    {"activo": "Trigo (Chicago)", "cambio": "+3,8 %", "por_que": "Sin noticia concreta localizada; rebote técnico en un mercado muy vendido y con el cierre de mes, a pesar de que un dólar fuerte suele pesar sobre los cereales.", "fuentes": []},
-    {"activo": "Gas europeo (TTF)", "cambio": "+2,6 % (85,3 €/MWh)", "por_que": "Recupera parte del −5 % del viernes al arrancar el invierno, con ==los riesgos para el transporte marítimo en Oriente Próximo (Irán) aún vivos==.", "fuentes": [{"t": "investingLive", "u": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-30-nov-ai-stocks-lift-nasdaq-as-the-dollar-and-yields-rise/"}]}
+    {
+      "activo": "Kospi (Corea)",
+      "cambio": "+6,2 % (+4,9 % en nuestra fuente)",
+      "por_que": "==Los reguladores empezaron a inyectar el fondo de estabilización de bolsa== (10,76 billones de wones) y anunciaron que lo ampliarán. Ese comprador público reduce el riesgo de nuevas caídas y ==atrajo compras netas de extranjeros==, sumadas al rebote de los chips (Samsung, SK Hynix). Algunas casas lo ven como rebote técnico, y bancos extranjeros avisan de que la intervención resta previsibilidad.",
+      "fuentes": [
+        {
+          "t": "The Korea Times",
+          "u": "https://www.koreatimes.co.kr/economy/20261127/kospi-surges-over-4-kosdaq-gains-top-8-on-hopes-for-market-stabilization-fund"
+        },
+        {
+          "t": "The Boston Report",
+          "u": "https://thebostonreport.com/2026/11/30/kospi-jumps-6-percent-stabilization-fund-expansion"
+        }
+      ]
+    },
+    {
+      "activo": "Taiwán (TWSE)",
+      "cambio": "+4,6 %",
+      "por_que": "==Vuelven los compradores de semiconductores== tras la recuperación de las tecnológicas en Wall Street la semana pasada; Taiwán es el índice con más peso de chips (TSMC) y amplifica cualquier giro en el sentimiento sobre la inteligencia artificial (IA).",
+      "fuentes": [
+        {
+          "t": "Coin Edition (resumen Asia)",
+          "u": "https://coinedition.com/asia-market-recap-kospi-and-taiwan-lead-as-chip-buyers-return/"
+        }
+      ]
+    },
+    {
+      "activo": "Nikkei 225 (Japón)",
+      "cambio": "+2,3 % (60.084)",
+      "por_que": "==Primer cierre de la historia por encima de 60.000 puntos==. Tiran las tecnológicas ligadas a la IA y ayuda un yen algo más débil frente al euro y al dólar, que favorece a los exportadores.",
+      "fuentes": [
+        {
+          "t": "AP (vía Audacy)",
+          "u": "https://www.audacy.com/krld/news/business/stocks-markets-oil-8957deb2d799308d1aeada9f4f2dd158"
+        }
+      ]
+    },
+    {
+      "activo": "Nasdaq 100",
+      "cambio": "+1,3 %",
+      "por_que": "==Prolonga el rebote de la tecnología== tras el castigo al sector de IA a mitad de mes, ==pese a la subida de los tipos a corto plazo==. Sin noticia concreta en EE. UU.: compras tras la corrección y cierre de mes. Las minoristas, en cambio, flojearon en el Cyber Monday.",
+      "fuentes": [
+        {
+          "t": "CNBC",
+          "u": "https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html"
+        },
+        {
+          "t": "investingLive",
+          "u": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-30-nov-ai-stocks-lift-nasdaq-as-the-dollar-and-yields-rise/"
+        }
+      ]
+    },
+    {
+      "activo": "Emergentes (ETF EEM)",
+      "cambio": "+2,9 %",
+      "por_que": "Reúne el tirón de Corea, Taiwán, China e India; ==pesan mucho los chips asiáticos==, que fueron los grandes protagonistas del día.",
+      "fuentes": []
+    },
+    {
+      "activo": "Trigo (Chicago)",
+      "cambio": "+3,8 %",
+      "por_que": "Sin noticia concreta localizada; rebote técnico en un mercado muy vendido y con el cierre de mes, a pesar de que un dólar fuerte suele pesar sobre los cereales.",
+      "fuentes": []
+    },
+    {
+      "activo": "Gas europeo (TTF)",
+      "cambio": "+2,6 % (85,3 €/MWh)",
+      "por_que": "Recupera parte del −5 % del viernes al arrancar el invierno, con ==los riesgos para el transporte marítimo en Oriente Próximo (Irán) aún vivos==.",
+      "fuentes": [
+        {
+          "t": "investingLive",
+          "u": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-30-nov-ai-stocks-lift-nasdaq-as-the-dollar-and-yields-rise/"
+        }
+      ]
+    }
   ],
   "bajan": [
-    {"activo": "Brent", "cambio": "−7,6 % en pantalla (88,2 $)", "por_que": "==Casi todo es cambio de contrato==: el de enero vencía hoy y la serie pasa al de febrero, que cotizaba unos 4,5 $ por debajo, sin que el mercado se moviera de verdad en esa cuantía. El fondo es bajista: ==la OPEP+ terminó sin fijar las cuotas de 2027== (las aplaza al 6 de junio; Irak rechazó su revisión de capacidad), y bancos como Goldman y Commerzbank esperan un exceso de oferta en 2027. Noviembre cierra con la primera caída mensual desde junio.", "fuentes": [{"t": "FinanceFeeds", "u": "https://financefeeds.com/brent-crude-oil-price-96-20-monday-opec-plus-defers-2027-quotas-to-june-bull-93-85-bear-89-87/"}, {"t": "FXStreet (Commerzbank)", "u": "https://www.fxstreet.com/news/brent-supply-recovery-could-cap-upside-in-2027-commerzbank-202611300858"}, {"t": "Energynews", "u": "https://energynews.pro/en/brent-and-wti-fall-in-november-as-opec-fails-to-set-2027-policy"}]},
-    {"activo": "VIX (volatilidad del S&P 500)", "cambio": "−7,8 % (22,0)", "por_que": "Con la bolsa estadounidense al alza por segundo día hábil, ==baja la demanda de coberturas==; aun así sigue por encima de 20, señal de que el mercado no ha olvidado las caídas de noviembre.", "fuentes": []},
-    {"activo": "Euro / dólar", "cambio": "−0,6 % (1,089)", "por_que": "==Diferencial de expectativas==: la Fed va a subir tipos en diciembre y quizá en enero, mientras en Europa ==la inflación alemana sorprendió a la baja y las ventas minoristas decepcionaron==. Más rentabilidad esperada en dólares atrae capital al dólar.", "fuentes": [{"t": "investingLive", "u": "https://investinglive.com/stocks/european-stocks-close-mostly-lower-as-german-inflation-cools-and-the-euro-extends-losses/"}]},
-    {"activo": "Gas natural EE. UU. (Henry Hub)", "cambio": "−2,6 %", "por_que": "Sin noticia concreta localizada; suele moverse por las previsiones meteorológicas de diciembre y el nivel de almacenamiento.", "fuentes": []},
-    {"activo": "Bitcóin", "cambio": "−1,9 % (58.829 $)", "por_que": "==Un dólar más fuerte y tipos cortos al alza== encarecen mantener activos sin rendimiento, como el oro y el bitcóin; la subida de las tecnológicas no le contagió.", "fuentes": [{"t": "investingLive", "u": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-30-nov-ai-stocks-lift-nasdaq-as-the-dollar-and-yields-rise/"}]},
-    {"activo": "DAX (Alemania)", "cambio": "−0,27 %", "por_que": "Lideró las caídas en Europa: ==ventas minoristas flojas== y una inflación más baja que confirman la debilidad del consumo alemán, a la espera del dato de la zona euro del martes.", "fuentes": [{"t": "Anadolu", "u": "https://www.aa.com.tr/en/economy/european-stocks-close-mixed-ahead-of-eurozone-inflation-data/4143225"}]}
+    {
+      "activo": "Brent",
+      "cambio": "−7,6 % en pantalla (88,2 $)",
+      "por_que": "==Casi todo es cambio de contrato==: el de enero vencía hoy y la serie pasa al de febrero, que cotizaba unos 4,5 $ por debajo, sin que el mercado se moviera de verdad en esa cuantía. El fondo es bajista: ==la OPEP+ terminó sin fijar las cuotas de 2027== (las aplaza al 6 de junio; Irak rechazó su revisión de capacidad), y bancos como Goldman y Commerzbank esperan un exceso de oferta en 2027. Noviembre cierra con la primera caída mensual desde junio.",
+      "fuentes": [
+        {
+          "t": "FinanceFeeds",
+          "u": "https://financefeeds.com/brent-crude-oil-price-96-20-monday-opec-plus-defers-2027-quotas-to-june-bull-93-85-bear-89-87/"
+        },
+        {
+          "t": "FXStreet (Commerzbank)",
+          "u": "https://www.fxstreet.com/news/brent-supply-recovery-could-cap-upside-in-2027-commerzbank-202611300858"
+        },
+        {
+          "t": "Energynews",
+          "u": "https://energynews.pro/en/brent-and-wti-fall-in-november-as-opec-fails-to-set-2027-policy"
+        }
+      ]
+    },
+    {
+      "activo": "VIX (volatilidad del S&P 500)",
+      "cambio": "−7,8 % (22,0)",
+      "por_que": "Con la bolsa estadounidense al alza por segundo día hábil, ==baja la demanda de coberturas==; aun así sigue por encima de 20, señal de que el mercado no ha olvidado las caídas de noviembre.",
+      "fuentes": []
+    },
+    {
+      "activo": "Euro / dólar",
+      "cambio": "−0,6 % (1,089)",
+      "por_que": "==Diferencial de expectativas==: la Fed va a subir tipos en diciembre y quizá en enero, mientras en Europa ==la inflación alemana sorprendió a la baja y las ventas minoristas decepcionaron==. Más rentabilidad esperada en dólares atrae capital al dólar.",
+      "fuentes": [
+        {
+          "t": "investingLive",
+          "u": "https://investinglive.com/stocks/european-stocks-close-mostly-lower-as-german-inflation-cools-and-the-euro-extends-losses/"
+        }
+      ]
+    },
+    {
+      "activo": "Gas natural EE. UU. (Henry Hub)",
+      "cambio": "−2,6 %",
+      "por_que": "Sin noticia concreta localizada; suele moverse por las previsiones meteorológicas de diciembre y el nivel de almacenamiento.",
+      "fuentes": []
+    },
+    {
+      "activo": "Bitcóin",
+      "cambio": "−1,9 % (58.829 $)",
+      "por_que": "==Un dólar más fuerte y tipos cortos al alza== encarecen mantener activos sin rendimiento, como el oro y el bitcóin; la subida de las tecnológicas no le contagió.",
+      "fuentes": [
+        {
+          "t": "investingLive",
+          "u": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-30-nov-ai-stocks-lift-nasdaq-as-the-dollar-and-yields-rise/"
+        }
+      ]
+    },
+    {
+      "activo": "DAX (Alemania)",
+      "cambio": "−0,27 %",
+      "por_que": "Lideró las caídas en Europa: ==ventas minoristas flojas== y una inflación más baja que confirman la debilidad del consumo alemán, a la espera del dato de la zona euro del martes.",
+      "fuentes": [
+        {
+          "t": "Anadolu",
+          "u": "https://www.aa.com.tr/en/economy/european-stocks-close-mixed-ahead-of-eurozone-inflation-data/4143225"
+        }
+      ]
+    }
   ],
   "drivers": [
-    {"tema": "Corea y Japón: apoyo estatal y chips", "texto": "==Seúl empezó a inyectar su fondo de estabilización y lo ampliará==; con ese «comprador de último recurso», los inversores extranjeros volvieron a comprar. Al mismo tiempo, ==el rebote de las tecnológicas de EE. UU. devolvió el apetito por los chips==, lo que explica Taiwán (+4,6 %) y el récord del Nikkei por encima de 60.000.", "fuentes": [{"t": "The Korea Times", "u": "https://www.koreatimes.co.kr/economy/20261127/kospi-surges-over-4-kosdaq-gains-top-8-on-hopes-for-market-stabilization-fund"}, {"t": "Coin Edition", "u": "https://coinedition.com/asia-market-recap-kospi-and-taiwan-lead-as-chip-buyers-return/"}]},
-    {"tema": "Elecciones generales en España (29-N)", "texto": "==PP y Vox suman mayoría==. El Ibex llegó a subir más de un 1 % (19.689 puntos) por la expectativa de un Gobierno más favorable a bancos y energéticas, pero ==cerró plano porque las encuestas ya lo anticipaban==: se pagó la sorpresa, no el resultado. El efecto más claro fue en la deuda: ==el bono a 10 años bajó a ≈ 3,80 % y la prima de riesgo a ≈ 54 pb==, porque una mayoría clara reduce la incertidumbre de gobernabilidad. En noviembre, el Ibex sube entre un 4 % y un 5 % según la fuente, su mejor mes desde junio.", "fuentes": [{"t": "Bolsamanía", "u": "https://bolsamania.com/noticias/cronica-ibex/ibex-europa-subidas-triunfo-pp-vox-espana--24317394.html"}, {"t": "Investing.com", "u": "https://es.investing.com/news/stock-market-news/el-ibex-35-sube-tras-la-victoria-del-pp-en-las-elecciones-del-29n-que-esperar-3946068"}, {"t": "El Boletín", "u": "https://www.elboletin.com/el-ibex-35-pierde-fuerza-a-media-sesion-tras-la-mayoria-absoluta-de-pp-y-vox/"}]},
-    {"tema": "Reserva Federal (Fed): subidas a la vista", "texto": "Según el FedWatch de CME, ==la subida de un cuarto de punto del 9 de diciembre tiene ≈ 99 % de probabilidad== y la de enero, entre el 60 % y el 66 %. Hoy, ==el PMI (índice de gestores de compras) de Chicago salió mejor de lo esperado== (la encuesta de la Fed de Dallas, peor), lo que reforzó esa idea. Resultado: dólar al alza y tipos cortos arriba. El empleo del viernes decidirá si enero se confirma.", "fuentes": [{"t": "Avalon Capital Research", "u": "https://avaloncapitalresearch.substack.com/p/weekly-playbook-fedwatch-puts-odds"}, {"t": "FinancialMarkets.com", "u": "https://www.financialmarkets.com/article/two-year-treasury-yields-climb-after-a-chicago-beat-and-a-dallas-slump-and-the-d"}]},
-    {"tema": "Petróleo: OPEP+ sin cuotas para 2027", "texto": "La reunión ministerial del domingo ==aplazó al 6 de junio de 2027 el reparto de cuotas== (las actuales siguen en la práctica durante el primer trimestre), tras el rechazo de Irak a su revisión de capacidad. Para 2027 se espera exceso de oferta, lo que limita las subidas. La caída del Brent en pantalla se explica sobre todo por el vencimiento del contrato de enero.", "fuentes": [{"t": "House of Saud", "u": "https://houseofsaud.com/opec-november-quota-deferral/"}, {"t": "FinanceFeeds", "u": "https://financefeeds.com/brent-crude-oil-price-96-20-monday-opec-plus-defers-2027-quotas-to-june-bull-93-85-bear-89-87/"}]}
+    {
+      "tema": "Corea y Japón: apoyo estatal y chips",
+      "texto": "==Seúl empezó a inyectar su fondo de estabilización y lo ampliará==; con ese «comprador de último recurso», los inversores extranjeros volvieron a comprar. Al mismo tiempo, ==el rebote de las tecnológicas de EE. UU. devolvió el apetito por los chips==, lo que explica Taiwán (+4,6 %) y el récord del Nikkei por encima de 60.000.",
+      "fuentes": [
+        {
+          "t": "The Korea Times",
+          "u": "https://www.koreatimes.co.kr/economy/20261127/kospi-surges-over-4-kosdaq-gains-top-8-on-hopes-for-market-stabilization-fund"
+        },
+        {
+          "t": "Coin Edition",
+          "u": "https://coinedition.com/asia-market-recap-kospi-and-taiwan-lead-as-chip-buyers-return/"
+        }
+      ]
+    },
+    {
+      "tema": "Elecciones generales en España (29-N)",
+      "texto": "==PP y Vox suman mayoría==. El Ibex llegó a subir más de un 1 % (19.689 puntos) por la expectativa de un Gobierno más favorable a bancos y energéticas, pero ==cerró plano porque las encuestas ya lo anticipaban==: se pagó la sorpresa, no el resultado. El efecto más claro fue en la deuda: ==el bono a 10 años bajó a ≈ 3,80 % y la prima de riesgo a ≈ 54 pb==, porque una mayoría clara reduce la incertidumbre de gobernabilidad. En noviembre, el Ibex sube entre un 4 % y un 5 % según la fuente, su mejor mes desde junio.",
+      "fuentes": [
+        {
+          "t": "Bolsamanía",
+          "u": "https://bolsamania.com/noticias/cronica-ibex/ibex-europa-subidas-triunfo-pp-vox-espana--24317394.html"
+        },
+        {
+          "t": "Investing.com",
+          "u": "https://es.investing.com/news/stock-market-news/el-ibex-35-sube-tras-la-victoria-del-pp-en-las-elecciones-del-29n-que-esperar-3946068"
+        },
+        {
+          "t": "El Boletín",
+          "u": "https://www.elboletin.com/el-ibex-35-pierde-fuerza-a-media-sesion-tras-la-mayoria-absoluta-de-pp-y-vox/"
+        }
+      ]
+    },
+    {
+      "tema": "Reserva Federal (Fed): subidas a la vista",
+      "texto": "Según el FedWatch de CME, ==la subida de un cuarto de punto del 9 de diciembre tiene ≈ 99 % de probabilidad== y la de enero, entre el 60 % y el 66 %. Hoy, ==el PMI (índice de gestores de compras) de Chicago salió mejor de lo esperado== (la encuesta de la Fed de Dallas, peor), lo que reforzó esa idea. Resultado: dólar al alza y tipos cortos arriba. El empleo del viernes decidirá si enero se confirma.",
+      "fuentes": [
+        {
+          "t": "Avalon Capital Research",
+          "u": "https://avaloncapitalresearch.substack.com/p/weekly-playbook-fedwatch-puts-odds"
+        },
+        {
+          "t": "FinancialMarkets.com",
+          "u": "https://www.financialmarkets.com/article/two-year-treasury-yields-climb-after-a-chicago-beat-and-a-dallas-slump-and-the-d"
+        }
+      ]
+    },
+    {
+      "tema": "Petróleo: OPEP+ sin cuotas para 2027",
+      "texto": "La reunión ministerial del domingo ==aplazó al 6 de junio de 2027 el reparto de cuotas== (las actuales siguen en la práctica durante el primer trimestre), tras el rechazo de Irak a su revisión de capacidad. Para 2027 se espera exceso de oferta, lo que limita las subidas. La caída del Brent en pantalla se explica sobre todo por el vencimiento del contrato de enero.",
+      "fuentes": [
+        {
+          "t": "House of Saud",
+          "u": "https://houseofsaud.com/opec-november-quota-deferral/"
+        },
+        {
+          "t": "FinanceFeeds",
+          "u": "https://financefeeds.com/brent-crude-oil-price-96-20-monday-opec-plus-defers-2027-quotas-to-june-bull-93-85-bear-89-87/"
+        }
+      ]
+    }
   ],
   "tipos": {
     "texto": "En EE. UU., la curva se aplanó: ==el 2 años subió unos 6 pb (hasta ≈ 4,75 %)==, porque el mercado ==da por hecha la subida de la Fed del 9 de diciembre y eleva la de enero==, ayudado por un PMI de Chicago fuerte. El tramo largo apenas se movió: ==el 10 años cerró casi plano (4,92 %, −1 pb en nuestra fuente; la prensa lo sitúa algo más arriba, ≈ 4,95 %)== y el 30 años en ≈ 5,30–5,33 %. La razón: si la Fed sube más ahora, frena más la inflación futura, y eso contiene los tipos largos; además, ==la caída del petróleo rebaja la inflación esperada==. Nuestra fuente oficial (FRED) aún no tiene el 2 años del día; la cifra sale de prensa.\n\nEn la zona euro, el BCE todavía no ha publicado la curva AAA de hoy (la última, del viernes: 10 años al 3,31 %, 2 años al 3,02 %). La señal del día fue ==la inflación alemana más baja de lo esperado (2,6 %)==, que suele aliviar algo la presión sobre el Bund. Lo más destacado fue España: ==el bono a 10 años bajó de 3,84 % a ≈ 3,80 % y la prima de riesgo se estrechó a ≈ 54 pb== tras una mayoría clara en las generales, que reduce la prima por incertidumbre política.",
     "puntos": [
-      {"bono": "EE. UU. 2 años", "cambio": "+≈ 6 pb (≈ 4,75 %, prensa)", "por_que": "==Subida de la Fed del 9-D casi segura== (≈ 99 %) y la de enero en el 60–66 %; el PMI de Chicago fuerte lo reforzó. FRED aún no tiene el dato.", "fuentes": [{"t": "FinancialMarkets.com", "u": "https://www.financialmarkets.com/article/two-year-treasury-yields-climb-after-a-chicago-beat-and-a-dallas-slump-and-the-d"}, {"t": "investingLive", "u": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-30-nov-ai-stocks-lift-nasdaq-as-the-dollar-and-yields-rise/"}]},
-      {"bono": "EE. UU. 10 años", "cambio": "≈ plano (4,92 %, −1 pb; prensa ≈ 4,95 %)", "por_que": "==Aplanamiento==: una Fed más dura contiene la inflación futura y el petróleo bajó; el tramo largo no acompaña la subida del corto.", "fuentes": [{"t": "CNBC", "u": "https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html"}]},
-      {"bono": "EE. UU. 30 años", "cambio": "≈ plano (5,30–5,33 %)", "por_que": "Mismo motivo: sin presión inflacionista nueva y con el crudo a la baja.", "fuentes": []},
-      {"bono": "Zona euro AAA 10 años (≈ Bund)", "cambio": "sin dato del BCE de hoy (viernes: 3,31 %)", "por_que": "El BCE publica con un día de retraso. La inflación alemana más baja (2,6 % frente al 2,7 % esperado) favorece tipos estables o algo más bajos.", "fuentes": [{"t": "investingLive", "u": "https://investinglive.com/stocks/european-stocks-close-mostly-lower-as-german-inflation-cools-and-the-euro-extends-losses/"}]},
-      {"bono": "España 10 años y prima de riesgo", "cambio": "−≈ 4 pb (≈ 3,80 %); prima ≈ 54 pb", "por_que": "==Mayoría clara de PP y Vox: menos incertidumbre de gobernabilidad==, así que los inversores piden menos prima por prestar a España.", "fuentes": [{"t": "El Boletín", "u": "https://www.elboletin.com/el-ibex-35-pierde-fuerza-a-media-sesion-tras-la-mayoria-absoluta-de-pp-y-vox/"}]}
+      {
+        "bono": "EE. UU. 2 años",
+        "cambio": "+≈ 6 pb (≈ 4,75 %, prensa)",
+        "por_que": "==Subida de la Fed del 9-D casi segura== (≈ 99 %) y la de enero en el 60–66 %; el PMI de Chicago fuerte lo reforzó. FRED aún no tiene el dato.",
+        "fuentes": [
+          {
+            "t": "FinancialMarkets.com",
+            "u": "https://www.financialmarkets.com/article/two-year-treasury-yields-climb-after-a-chicago-beat-and-a-dallas-slump-and-the-d"
+          },
+          {
+            "t": "investingLive",
+            "u": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-30-nov-ai-stocks-lift-nasdaq-as-the-dollar-and-yields-rise/"
+          }
+        ]
+      },
+      {
+        "bono": "EE. UU. 10 años",
+        "cambio": "≈ plano (4,92 %, −1 pb; prensa ≈ 4,95 %)",
+        "por_que": "==Aplanamiento==: una Fed más dura contiene la inflación futura y el petróleo bajó; el tramo largo no acompaña la subida del corto.",
+        "fuentes": [
+          {
+            "t": "CNBC",
+            "u": "https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html"
+          }
+        ]
+      },
+      {
+        "bono": "EE. UU. 30 años",
+        "cambio": "≈ plano (5,30–5,33 %)",
+        "por_que": "Mismo motivo: sin presión inflacionista nueva y con el crudo a la baja.",
+        "fuentes": []
+      },
+      {
+        "bono": "Zona euro AAA 10 años (≈ Bund)",
+        "cambio": "sin dato del BCE de hoy (viernes: 3,31 %)",
+        "por_que": "El BCE publica con un día de retraso. La inflación alemana más baja (2,6 % frente al 2,7 % esperado) favorece tipos estables o algo más bajos.",
+        "fuentes": [
+          {
+            "t": "investingLive",
+            "u": "https://investinglive.com/stocks/european-stocks-close-mostly-lower-as-german-inflation-cools-and-the-euro-extends-losses/"
+          }
+        ]
+      },
+      {
+        "bono": "España 10 años y prima de riesgo",
+        "cambio": "−≈ 4 pb (≈ 3,80 %); prima ≈ 54 pb",
+        "por_que": "==Mayoría clara de PP y Vox: menos incertidumbre de gobernabilidad==, así que los inversores piden menos prima por prestar a España.",
+        "fuentes": [
+          {
+            "t": "El Boletín",
+            "u": "https://www.elboletin.com/el-ibex-35-pierde-fuerza-a-media-sesion-tras-la-mayoria-absoluta-de-pp-y-vox/"
+          }
+        ]
+      }
     ],
-    "fuentes": [{"t": "Avalon Capital Research (FedWatch)", "u": "https://avaloncapitalresearch.substack.com/p/weekly-playbook-fedwatch-puts-odds"}, {"t": "investingLive", "u": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-30-nov-ai-stocks-lift-nasdaq-as-the-dollar-and-yields-rise/"}]
+    "fuentes": [
+      {
+        "t": "Avalon Capital Research (FedWatch)",
+        "u": "https://avaloncapitalresearch.substack.com/p/weekly-playbook-fedwatch-puts-odds"
+      },
+      {
+        "t": "investingLive",
+        "u": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-30-nov-ai-stocks-lift-nasdaq-as-the-dollar-and-yields-rise/"
+      }
+    ]
   },
-  "fondos": {"texto": "", "suben": [], "bajan": []},
+  "fondos": {
+    "texto": "El día de los fondos lo explica Asia. ==La renta variable tuvo una mediana de +1,49 %== (1.272 fondos con valor liquidativo del 30-11), frente a +0,17 % en renta fija, +0,65 % en mixtos y +0,02 % en monetarios. ==Los 20 que más suben son todos de bolsa asiática, emergente o tecnológica==: fondos de Corea, Taiwán y Asia sin Japón cargados de Samsung, SK Hynix, TSMC y MediaTek, que recogen el ==Kospi +6,2 % y el Taiex +4,6 %== del lunes. En las clases en dólares sin cubrir se suma un pequeño ==efecto divisa a favor (+0,6 puntos) por la caída del euro== a 1,089.\n\nLas caídas son pequeñas (la peor, −1,3 %) y tienen dos hilos: ==inmobiliario cotizado, sensible a los tipos cortos que subieron en EE. UU.==, y Europa/Reino Unido, donde el DAX (−0,27 %) y el FTSE 100 (plano) no acompañaron. Latinoamérica devuelve parte de dos días muy fuertes. ==Ningún fondo sale por dato dudoso==; solo destaca el +7 % de una minera de metales preciosos que el oro (+0,7 %) no explica. La lectura del resumen se mantiene: ==fue un día de chips asiáticos, no de Europa==.",
+    "suben": [
+      {
+        "isin": "LU1861216510",
+        "por_que": "Tecnología de nueva generación cubierta a euros: Lumentum, NVIDIA, ==Micron, SanDisk e Ibiden (memoria y componentes de IA)== y un 18 % en Asia. Su valor liquidativo (VL) del 30-11 parece recoger ==con un día de desfase el +2,6 % del Nasdaq 100 del viernes== (su serie se movió +6,45 % el 26-11, festivo en EE. UU.), amplificado por valores muy cíclicos; se suma el rebote de los chips asiáticos."
+      },
+      {
+        "isin": "LU0301637293",
+        "por_que": "==Corea pura (99 %): SK Hynix, SK Square y Samsung suman casi el 28 %==. Recoge el ==Kospi +6,2 %== por el fondo estatal de estabilización y la vuelta de compradores extranjeros a la memoria; supera al índice por su sobrepeso en semiconductores (39 % tecnología)."
+      },
+      {
+        "isin": "LU0336299580",
+        "por_que": "Líderes sectoriales de Asia: ==Samsung, TSMC y SK Hynix rondan el 27 %== y la tecnología el 80 % de la cartera. Es la apuesta directa al ==regreso de los compradores de chips== en Corea y Taiwán."
+      },
+      {
+        "isin": "LU0336300933",
+        "por_que": "Emergentes con sesgo asiático de la misma gestora (Mirae): ==el peso de Corea y Taiwán== explica casi todo el día; la gestora coreana suele sobreponderar su mercado local."
+      },
+      {
+        "isin": "LU1381420600",
+        "por_que": "Pese al nombre («gran consumidor»), ==su cartera actual es casi un fondo de chips==: Samsung, TSMC, SK Hynix, MediaTek (≈ 79 % tecnología). Por eso se mueve como los dos anteriores; clase cubierta a euros, sin efecto divisa."
+      },
+      {
+        "isin": "LU1128910137",
+        "por_que": "Mineras de metales preciosos (Baker Steel). ==Llamativo: el oro solo subió un 0,7 % y la plata bajó==, así que el +7 % no lo explica el metal. Puede haber mineras pequeñas muy apalancadas al oro o un desfase de valoración; ==tómese con cautela==."
+      },
+      {
+        "isin": "LU0273689215",
+        "por_que": "Gran China (China, Hong Kong y Taiwán): suma Shanghái (+1,9 % en nuestra fuente), Hong Kong (+0,9 %) y ==sobre todo el +4,6 % de Taiwán==, donde pesan TSMC y la cadena de suministro de la IA."
+      },
+      {
+        "isin": "LU1822773716",
+        "por_que": "Tecnología global cubierta a euros: ==NVIDIA, Microsoft, Apple, Broadcom y TSMC== (79 % EE. UU., 19 % Asia). Como el BGF Next Generation, su VL parece recoger el ==Nasdaq del viernes (+2,6 %)== más el rebote asiático del lunes."
+      }
+    ],
+    "bajan": [
+      {
+        "isin": "LU0523919115",
+        "por_que": "Inmobiliario cotizado global cubierto a euros. ==Las inmobiliarias sufren cuando suben los tipos==: el 2 años de EE. UU. subió ≈ 6 pb por la Fed, lo que encarece su financiación y hace menos atractivo su dividendo frente a los bonos. Falta en los rankings del 26 y 27, así que el dato puede acumular más de una sesión."
+      },
+      {
+        "isin": "LU0248181363",
+        "por_que": "Latinoamérica: ==devuelve algo tras +6,8 % y +5,7 % en las dos sesiones anteriores==. Pesan Petrobras (10,5 %) y Vale, con ==el crudo WTI (−0,8 %) y el cobre (−1 %) a la baja==; el Bovespa subió (+1 %), pero México y las materias primas lastraron."
+      },
+      {
+        "isin": "LU2050860480",
+        "por_que": "Bolsa británica de estilo «situaciones especiales»: ==el FTSE 100 cerró plano y las medianas, más domésticas, flojearon==. Sin noticia concreta: recogida tras la subida de la semana pasada. La libra apenas se movió frente al euro, sin efecto divisa."
+      },
+      {
+        "isin": "IE00BYSRYY24",
+        "por_que": "Pequeñas y medianas británicas de dividendo (Montanaro): ==mismo patrón que el resto del Reino Unido==, sin catalizador propio; las compañías pequeñas de dividendo también compiten con tipos más altos."
+      },
+      {
+        "isin": "LU0216737063",
+        "por_que": "Inmobiliario europeo: ==sensibilidad a los tipos== y una sesión europea plana. Aunque la inflación alemana bajó, el BCE no ha publicado la curva del día y el sector no lo celebró."
+      },
+      {
+        "isin": "IE00BLP59439",
+        "por_que": "Reino Unido de capitalización flexible (Jupiter), cubierto a euros: ==se suma a la debilidad de las medianas británicas==; sin noticia concreta."
+      },
+      {
+        "isin": "LU0252201370",
+        "por_que": "Inmobiliario global (AB): ==tercer fondo inmobiliario entre los diez peores==, señal de que el movimiento fue sectorial y ligado a los tipos, no a una cartera concreta."
+      },
+      {
+        "isin": "LU0518135024",
+        "por_que": "Materias primas diversificadas cubiertas a euros, con mucho peso de energía: ==WTI −0,8 %, gas de EE. UU. −3 % y cobre −1 %==. El −7,6 % del Brent en pantalla es cambio de contrato y no afecta igual a un fondo de futuros, que rota sus posiciones en otras fechas."
+      }
+    ],
+    "por_clase": [
+      {
+        "clase": "Renta variable",
+        "texto": "Mediana +1,49 %: ==Asia y tecnología arriba==, Europa, Reino Unido e inmobiliario ligeramente abajo."
+      },
+      {
+        "clase": "Renta fija",
+        "texto": "Mediana +0,17 %: día tranquilo; la deuda española se benefició de la prima de riesgo más baja."
+      },
+      {
+        "clase": "Monetarios",
+        "texto": "+0,02 %, su ritmo habitual."
+      }
+    ]
+  },
   "agenda": [
-    {"fecha": "2026-12-01", "evento": "IPC adelantado de noviembre en la zona euro", "por_que_importa": "Tras la moderación en Alemania (2,6 %) y España (4,1 %), una inflación más baja aliviaría la presión sobre el BCE y los bonos europeos."},
-    {"fecha": "2026-12-01", "evento": "ISM de manufacturas de EE. UU. (noviembre)", "por_que_importa": "Primer gran dato de la semana para medir si la economía aguanta las subidas de la Fed."},
-    {"fecha": "2026-12-03", "evento": "ISM de servicios de EE. UU. (consenso ≈ 54,5)", "por_que_importa": "Los servicios son el grueso de la economía y de la inflación de EE. UU.; un dato fuerte apoyaría la subida de enero."},
-    {"fecha": "2026-12-04", "evento": "Empleo de noviembre en EE. UU. (nóminas no agrícolas)", "por_que_importa": "==Decidirá la probabilidad de una segunda subida de la Fed en enero== (hoy ≈ 60–66 %) y, con ella, el dólar y los tipos cortos."},
-    {"fecha": "2026-12-09", "evento": "Reunión de la Fed", "por_que_importa": "Subida de un cuarto de punto casi descontada; el mercado mirará las proyecciones y el tono sobre enero."}
+    {
+      "fecha": "2026-12-01",
+      "evento": "IPC adelantado de noviembre en la zona euro",
+      "por_que_importa": "Tras la moderación en Alemania (2,6 %) y España (4,1 %), una inflación más baja aliviaría la presión sobre el BCE y los bonos europeos."
+    },
+    {
+      "fecha": "2026-12-01",
+      "evento": "ISM de manufacturas de EE. UU. (noviembre)",
+      "por_que_importa": "Primer gran dato de la semana para medir si la economía aguanta las subidas de la Fed."
+    },
+    {
+      "fecha": "2026-12-03",
+      "evento": "ISM de servicios de EE. UU. (consenso ≈ 54,5)",
+      "por_que_importa": "Los servicios son el grueso de la economía y de la inflación de EE. UU.; un dato fuerte apoyaría la subida de enero."
+    },
+    {
+      "fecha": "2026-12-04",
+      "evento": "Empleo de noviembre en EE. UU. (nóminas no agrícolas)",
+      "por_que_importa": "==Decidirá la probabilidad de una segunda subida de la Fed en enero== (hoy ≈ 60–66 %) y, con ella, el dólar y los tipos cortos."
+    },
+    {
+      "fecha": "2026-12-09",
+      "evento": "Reunión de la Fed",
+      "por_que_importa": "Subida de un cuarto de punto casi descontada; el mercado mirará las proyecciones y el tono sobre enero."
+    }
   ],
   "glosario": [
-    {"sigla": "pb", "def": "Punto básico: 0,01 puntos porcentuales; 6 pb = 0,06 %."},
-    {"sigla": "Fed", "def": "Reserva Federal, el banco central de EE. UU."},
-    {"sigla": "BCE", "def": "Banco Central Europeo."},
-    {"sigla": "TIR", "def": "Tasa interna de rentabilidad: lo que rinde un bono si se compra hoy y se mantiene hasta su vencimiento."},
-    {"sigla": "Prima de riesgo", "def": "Diferencia entre lo que paga el bono español a 10 años y el alemán al mismo plazo."},
-    {"sigla": "OPEP+", "def": "Organización de Países Exportadores de Petróleo y sus aliados (Rusia, entre otros)."},
-    {"sigla": "PMI", "def": "Índice de gestores de compras (Purchasing Managers' Index): encuesta de actividad; por encima de 50 indica expansión."},
-    {"sigla": "ISM", "def": "Institute for Supply Management: organismo que publica los PMI de referencia de EE. UU."},
-    {"sigla": "IPC", "def": "Índice de precios de consumo: mide la inflación."},
-    {"sigla": "VIX", "def": "Índice de volatilidad implícita del S&P 500 (el «índice del miedo»)."},
-    {"sigla": "DXY", "def": "Índice del dólar frente a una cesta de seis grandes divisas."},
-    {"sigla": "TTF", "def": "Title Transfer Facility: mercado de referencia del gas natural en Europa (Países Bajos)."},
-    {"sigla": "EEM", "def": "Fondo cotizado (ETF) de iShares que replica el índice MSCI de mercados emergentes."},
-    {"sigla": "IA", "def": "Inteligencia artificial."},
-    {"sigla": "FRED", "def": "Federal Reserve Economic Data: base de datos de la Fed de San Luis."}
+    {
+      "sigla": "pb",
+      "def": "Punto básico: 0,01 puntos porcentuales; 6 pb = 0,06 %."
+    },
+    {
+      "sigla": "Fed",
+      "def": "Reserva Federal, el banco central de EE. UU."
+    },
+    {
+      "sigla": "BCE",
+      "def": "Banco Central Europeo."
+    },
+    {
+      "sigla": "TIR",
+      "def": "Tasa interna de rentabilidad: lo que rinde un bono si se compra hoy y se mantiene hasta su vencimiento."
+    },
+    {
+      "sigla": "Prima de riesgo",
+      "def": "Diferencia entre lo que paga el bono español a 10 años y el alemán al mismo plazo."
+    },
+    {
+      "sigla": "OPEP+",
+      "def": "Organización de Países Exportadores de Petróleo y sus aliados (Rusia, entre otros)."
+    },
+    {
+      "sigla": "PMI",
+      "def": "Índice de gestores de compras (Purchasing Managers' Index): encuesta de actividad; por encima de 50 indica expansión."
+    },
+    {
+      "sigla": "ISM",
+      "def": "Institute for Supply Management: organismo que publica los PMI de referencia de EE. UU."
+    },
+    {
+      "sigla": "IPC",
+      "def": "Índice de precios de consumo: mide la inflación."
+    },
+    {
+      "sigla": "VIX",
+      "def": "Índice de volatilidad implícita del S&P 500 (el «índice del miedo»)."
+    },
+    {
+      "sigla": "DXY",
+      "def": "Índice del dólar frente a una cesta de seis grandes divisas."
+    },
+    {
+      "sigla": "TTF",
+      "def": "Title Transfer Facility: mercado de referencia del gas natural en Europa (Países Bajos)."
+    },
+    {
+      "sigla": "EEM",
+      "def": "Fondo cotizado (ETF) de iShares que replica el índice MSCI de mercados emergentes."
+    },
+    {
+      "sigla": "IA",
+      "def": "Inteligencia artificial."
+    },
+    {
+      "sigla": "FRED",
+      "def": "Federal Reserve Economic Data: base de datos de la Fed de San Luis."
+    },
+    {
+      "sigla": "VL",
+      "def": "Valor liquidativo: precio de una participación de un fondo, que se calcula una vez al día."
+    }
   ],
-  "generado": "2026-11-30T23:20"
+  "generado": "2026-12-01T09:42"
 }
