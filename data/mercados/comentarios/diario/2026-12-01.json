@@ -1,16 +1,17 @@
 {
   "periodo": "diario",
   "clave": "2026-12-01",
-  "fase": "mercado",
+  "fase": "completo",
   "titulo": "El 10 años de EE. UU. vuelve al 5 % y la bolsa sube igual: Nvidia y Cerebras tiran del Nasdaq",
-  "resumen": "El primer día de diciembre rompió una regla de noviembre. Hace dos semanas, ==un bono a 10 años de EE. UU. por encima del 5 % hundía a las tecnológicas==; hoy ese bono ==volvió al 5,05 % (+13 pb en nuestra fuente)== y aun así ==el Nasdaq 100 ganó un 1,7 % y el S&P 500 un 0,8 %==. El motor fue la inteligencia artificial (IA): ==Nvidia (+3 %) firmó una alianza de inferencia con Cerebras (+20–26 %)==, que reparte el trabajo entre las dos arquitecturas de chips y renueva la confianza en el negocio de la IA. El Dow Jones (+0,2 %) y el Russell 2000 (+0,5 %) subieron menos: a las empresas pequeñas, más endeudadas, les pesan más los tipos altos. El miedo bajó con fuerza: ==el VIX cayó un 12 %, hasta 19,3==.\n\nLos tipos subieron por buenas noticias económicas. ==Las ofertas de empleo (JOLTS) saltaron a 7,74 millones, máximo desde mayo de 2024==, y el ISM de manufacturas siguió en expansión (55,4). Con eso, ==el mercado da ya un 92–94 % de probabilidad a la subida de la Reserva Federal (Fed) del 9 de diciembre==. Sumado al ==repunte del petróleo por nuevos ataques a petroleros en Ormuz==, que eleva la inflación esperada, el bono se vendió en todos los plazos. El dólar se fortaleció (DXY +0,3 %, máximo desde marzo de 2025) y eso, con los tipos al alza, ==empujó el oro a la baja (−0,9 %)==.\n\nEuropa acompañó con subidas cercanas al 0,8 % (Euro Stoxx 50 +0,7 %, CAC +0,8 %, DAX +0,7 %) y ==el FTSE MIB italiano a la cabeza (+1,3 %)==. ==La inflación de la zona euro bajó al 3,7 % (4,0 % en octubre) y la subyacente al 2,4 %==, por la energía, pero no cambia la apuesta por una subida del Banco Central Europeo (BCE) el 17 de diciembre. El Ibex subió un 0,39 % (19.469), su cuarta sesión al alza, pero ==se le resisten los 19.500 puntos==; el bono español subió más que el alemán.\n\nEn Asia, ==Corea (+1,8 %) y Taiwán (+1,0 %) siguieron con los chips== y Japón sumó un 0,6 %, mientras ==China (−0,5 %) y Hong Kong (−0,6 %) cayeron por las tensiones comerciales con EE. UU.== India cedió un 0,75 %. ==Brasil fue el peor (−2,1 %)==: recogida de beneficios tras un noviembre de +6 %, al no concretar el futuro ministro de Hacienda su plan fiscal.",
+  "resumen": "El primer día de diciembre rompió una regla de noviembre. Hace dos semanas, ==un bono a 10 años de EE. UU. por encima del 5 % hundía a las tecnológicas==; hoy ese bono ==volvió al 5,05 % (+13 pb en nuestra fuente)== y aun así ==el Nasdaq 100 ganó un 1,7 % y el S&P 500 un 0,8 %==. El motor fue la inteligencia artificial (IA): ==Nvidia (+3 %) firmó una alianza de inferencia con Cerebras (+20–26 %)==, que reparte el trabajo entre las dos arquitecturas de chips y renueva la confianza en el negocio de la IA. El Dow Jones (+0,2 %) y el Russell 2000 (+0,5 %) subieron menos: a las empresas pequeñas, más endeudadas, les pesan más los tipos altos. El miedo bajó con fuerza: ==el VIX cayó un 12 %, hasta 19,3==.\n\nLos tipos subieron por buenas noticias económicas. ==Las ofertas de empleo (JOLTS) saltaron a 7,74 millones, máximo desde mayo de 2024==, y el ISM de manufacturas siguió en expansión (55,4). Con eso, ==el mercado da ya un 92–94 % de probabilidad a la subida de la Reserva Federal (Fed) del 9 de diciembre==. Sumado al ==repunte del petróleo por nuevos ataques a petroleros en Ormuz==, que eleva la inflación esperada, el bono se vendió en todos los plazos. El dólar se fortaleció (DXY +0,3 %, máximo desde marzo de 2025) y eso, con los tipos al alza, ==empujó el oro a la baja (−0,9 %)==.\n\nEuropa acompañó con subidas cercanas al 0,8 % (Euro Stoxx 50 +0,7 %, CAC +0,8 %, DAX +0,7 %) y ==el FTSE MIB italiano a la cabeza (+1,3 %)==. ==La inflación de la zona euro bajó al 3,7 % (4,0 % en octubre) y la subyacente al 2,4 %==, por la energía, pero no cambia la apuesta por una subida del Banco Central Europeo (BCE) el 17 de diciembre. El Ibex subió un 0,39 % (19.469), su cuarta sesión al alza, pero ==se le resisten los 19.500 puntos==; el bono español subió más que el alemán.\n\nEn Asia, ==Corea (+1,8 %) y Taiwán (+1,0 %) siguieron con los chips== y Japón sumó un 0,6 %, mientras ==China (−0,5 %) y Hong Kong (−0,6 %) cayeron por las tensiones comerciales con EE. UU.== India cedió un 0,75 %. ==Brasil fue el peor (−2,1 %)==: recogida de beneficios tras un noviembre de +6 %, al no concretar el futuro ministro de Hacienda su plan fiscal.\n\nEn los fondos, el día se ve igual: ==los mejores son de tecnología e IA (hasta un +5 %)== y los peores, de India, China y Latinoamérica (entre −1 % y −1,7 %). ==La renta fija bajó de mediana un 0,1 %== por el repunte de los tipos.",
   "claves": [
     "==El 10 años de EE. UU. vuelve al 5,05 %== (+13 pb) por empleo fuerte y petróleo, pero esta vez la bolsa lo ignora.",
     "==Alianza Nvidia–Cerebras en inferencia==: Nasdaq 100 +1,7 %, Nvidia +3 % y Cerebras +20–26 %; VIX −12 %.",
     "==Subida de la Fed del 9 de diciembre al 92–94 %== tras unas ofertas de empleo (JOLTS) en máximos desde 2024; dólar en máximos de 20 meses y oro −0,9 %.",
     "==Inflación de la zona euro: 3,7 % (subyacente 2,4 %)==, por debajo de lo previsto; el BCE sigue camino de subir el 17 de diciembre y el Bund repunta igualmente.",
     "==Petróleo al alza por ataques a petroleros en Ormuz== (WTI +4,7 %); el −3,8 % del Brent en nuestra fuente es un cambio de contrato, no una caída real.",
-    "Brasil −2,1 % por recogida de beneficios y dudas fiscales; China y Hong Kong a la baja por tensiones comerciales."
+    "Brasil −2,1 % por recogida de beneficios y dudas fiscales; China y Hong Kong a la baja por tensiones comerciales.",
+    "Fondos: ==ganan los de chips e infraestructura de IA (+3 % a +5 %)==; pierden India, China, Latinoamérica y la deuda euro a muy largo plazo."
   ],
   "suben": [
     {
@@ -388,9 +389,89 @@
     ]
   },
   "fondos": {
-    "texto": "",
-    "suben": [],
-    "bajan": []
+    "texto": "Los fondos calcan el día de mercado: ==ganó la tecnología ligada a la IA y perdieron China, India y Latinoamérica==. La renta variable subió de mediana un 0,56 % (687 clases), los mixtos un 0,27 % y ==la renta fija bajó un 0,10 % por el repunte de las TIR== a ambos lados del Atlántico. Los 20 que más suben son todos de bolsa y casi todos de tecnología o crecimiento de EE. UU.: ==chips, memoria y redes ópticas, justo lo que impulsó la alianza Nvidia–Cerebras==. Varios son clases cubiertas a euros (H), así que su subida es la de las acciones sin efecto divisa. Abajo dominan ==India (el Sensex cayó el 1 y volvió a caer el 2), China continental y Latinoamérica==, más un fondo de deuda pública euro a muy largo plazo. En las clases en dólares, ==el euro subió un 0,12 % frente al dólar== (cambio del BCE: de 1,0894 a 1,0907), y por eso en euros pierden algo más que en su divisa. Dos datos raros: los fondos de emergentes de Raiffeisen y DWS suben casi un 5 %, mucho más que su índice, y un bono de Muzinich de reparto baja un 2,6 %, probablemente por el pago del cupón (ver «dudosos»).",
+    "suben": [
+      {
+        "isin": "LU1861216510",
+        "por_que": "==Cartera de pura infraestructura de IA==: Lumentum (redes ópticas), Nvidia, Micron, SanDisk, Tower Semiconductor y AMD. Justo los valores que más ganaron con la ==alianza Nvidia–Cerebras==. Su sesgo a compañías medianas y su gran concentración (89 % tecnología) explican que suba el triple que el Nasdaq. Al estar cubierta a euros (H), el dólar no le afecta."
+      },
+      {
+        "isin": "AT0000745872",
+        "por_que": "==Dato a vigilar==: +5 % cuando el ETF de emergentes (EEM) subió un 1,1 % y China e India cayeron. En los últimos días este fondo amplifica mucho los movimientos (−3,5 % el 26 y +2,1 % el 30). Lo más probable es un gran peso en ==chips de Corea y Taiwán (Kospi +1,8 %)== y quizá precios de valoración desfasados. No tenemos su cartera; no lo tomes como tendencia sin confirmarlo."
+      },
+      {
+        "isin": "DE0009773010",
+        "por_que": "El mismo patrón que el de Raiffeisen: ==+4,6 %, el cuádruple que su índice==, tras un +3,1 % el día anterior. Apunta a una cartera muy cargada de ==semiconductores asiáticos== en un día de Kospi y Taiex al alza; no hay cartera en nuestros datos para confirmarlo."
+      },
+      {
+        "isin": "LU2484078832",
+        "por_que": "==Nvidia (9,4 %), TSMC (9 %), SK hynix, Micron, Broadcom, Marvell y AMD==: casi un tercio de la cartera en chips de IA, el sector que lideró el día. Clase en euros sin cobertura: el euro algo más fuerte le restó unas décimas."
+      },
+      {
+        "isin": "IE00BJM0B969",
+        "por_que": "==Muy concentrado en equipos de fabricación de chips y memoria==: Lam Research (10 %), Applied Materials (9,5 %), SK hynix (8,8 %) y Nvidia (7,3 %). Más demanda de cómputo de IA significa más fábricas y más memoria, por eso este tipo de valores se dispara en días como hoy."
+      },
+      {
+        "isin": "LU0401357313",
+        "por_que": "==El Taiex subió un 1,0 % con los chips== y el fondo, con TSMC, MediaTek, ASE y otros proveedores de hardware de IA (74 % tecnología), subió algo más. El índice local no recoge del todo el empuje del día en los fabricantes de componentes."
+      },
+      {
+        "isin": "LU1822773716",
+        "por_que": "Nvidia (8,9 %), Microsoft, Apple, Broadcom, TSMC y AMD; ==88 % en tecnología y cubierto a euros==. Sube el doble que el Nasdaq 100 por su mayor peso en semiconductores y empresas no cotizadas de IA (SpaceX y Anthropic en cartera)."
+      },
+      {
+        "isin": "LU2286300988",
+        "por_que": "Ciberseguridad (Rubrik, CrowdStrike, Palo Alto, Cloudflare, Netskope): ==el software de crecimiento subió con el apetito por la IA==, ya que cada agente de IA amplía lo que hay que proteger. 92 % en EE. UU."
+      }
+    ],
+    "bajan": [
+      {
+        "isin": "LU1760778917",
+        "por_que": "==Bolsa china a la baja (Shanghái −0,5 %, Hang Seng −0,6 %)== por las nuevas tensiones comerciales con EE. UU. y un PMI privado en mínimos de tres meses. Un fondo de crecimiento cae más que el índice general, que tiene más bancos y empresas estables."
+      },
+      {
+        "isin": "IE00BK8V7R07",
+        "por_que": "==El Sensex cayó un 0,75 % el día 1 y otro 1,3 % el 2==: los fondos de India con valor liquidativo tardío recogen parte de las dos caídas. Dólar fuerte y bono de EE. UU. al 5 % provocan salidas de capital extranjero. Efecto divisa: −1,42 % en dólares y ==−1,54 % en euros==, por la leve subida del euro."
+      },
+      {
+        "isin": "IE0008548988",
+        "por_que": "==Brasil (−2,1 %) arrastra a Latinoamérica==: recogida de beneficios y dudas por un plan fiscal sin concretar. El real se debilitó. Cae menos que el Bovespa porque también tiene México, Chile y otros. Pierde 0,12 puntos más en euros (−1,50 %) que en dólares (−1,38 %)."
+      },
+      {
+        "isin": "LU0252216055",
+        "por_que": "India: ==mismo motivo que el resto de fondos indios== (salidas de capital extranjero con el dólar fuerte y los tipos de EE. UU. al 5 %). Clase en euros, sin efecto divisa extra."
+      },
+      {
+        "isin": "LU1997244873",
+        "por_que": "Acciones A chinas (Zijin Mining, Kweichow Moutai, CITIC Securities, CATL). Cayeron con la bolsa continental por las ==tensiones comerciales==. Además, ==su mayor posición, Zijin, es una minera de oro==, y el oro bajó un 0,9 %."
+      },
+      {
+        "isin": "IE00B246KL88",
+        "por_que": "==Bonos del Estado euro a más de 20 años: una duración de unos 20 años convierte cada pb de subida en ≈ −0,2 %==. Con el Bund y el bono español repuntando entre 4 y 8 pb, cae cerca de un 1 %. Es el fondo de renta fija más sensible a los tipos."
+      },
+      {
+        "isin": "LU0329070915",
+        "por_que": "India con sesgo a bancos (SBI, HDFC), telecos (Bharti) y consumo. ==Cayó con el Sensex== sin una noticia propia; clase en euros."
+      },
+      {
+        "isin": "LU0522352607",
+        "por_que": "China: Tencent, Alibaba, NetEase y bancos de Hong Kong. ==El Hang Seng bajó un 0,6 %== y las grandes tecnológicas chinas no se sumaron al rally de chips de EE. UU. por el riesgo comercial. (Nuestra ficha de cartera muestra un 59 % en liquidez, probable error de datos.)"
+      }
+    ],
+    "por_clase": [
+      {
+        "clase": "Renta variable",
+        "texto": "Mediana +0,56 %: tecnología y crecimiento de EE. UU. arriba, China, India y Latinoamérica abajo."
+      },
+      {
+        "clase": "Renta fija",
+        "texto": "Mediana −0,10 %: ==subida de TIR en EE. UU. (+13 pb a 10 años) y en la zona euro==; cuanto más largo el plazo, peor."
+      },
+      {
+        "clase": "Mixtos",
+        "texto": "Mediana +0,27 %: la bolsa compensa de sobra lo que pierden los bonos."
+      }
+    ]
   },
   "agenda": [
     {
@@ -503,7 +584,19 @@
     {
       "sigla": "FRED",
       "def": "Federal Reserve Economic Data: base de datos de la Fed de San Luis; publica algunos tipos con un día de retraso."
+    },
+    {
+      "sigla": "Duración",
+      "def": "Sensibilidad del precio de un bono (o de un fondo de bonos) a los tipos: con duración 20, si la TIR sube 0,05 puntos, el precio baja ≈ 1 %."
+    },
+    {
+      "sigla": "Clase cubierta (H)",
+      "def": "Clase de un fondo que neutraliza la divisa (hedged): en euros gana o pierde lo que hacen los activos, sin el efecto del dólar."
+    },
+    {
+      "sigla": "EEM",
+      "def": "ETF (fondo cotizado) iShares MSCI Emerging Markets: referencia de la bolsa de emergentes, en dólares."
     }
   ],
-  "generado": "2026-12-01T23:09"
+  "generado": "2026-12-02T08:50"
 }
