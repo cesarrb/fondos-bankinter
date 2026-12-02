@@ -1,0 +1,185 @@
+{
+  "periodo": "diario",
+  "clave": "2026-12-02",
+  "fase": "mercado",
+  "titulo": "Europa sube más del 1 % con Airbus y Defensa; Nvidia cae en EE. UU. por China",
+  "resumen": "Día de dos velocidades. ==Europa subió con fuerza: Stoxx 600 +1,1 %, Euro Stoxx 50 +1,2 %== y ==el CAC francés +1,7 %, su mejor sesión desde el 4 de noviembre==. Lo empujó ==Airbus (+6,4 %), tras conocerse unas ~90 entregas de aviones en noviembre==: más entregas son más ingresos cobrados y despejan la duda de los cuellos de botella de motores. ==La Defensa subió cerca de un 3 %== (Thales +3,3 %, Leonardo +1,8 %) y la griega Theon se disparó un 44 % por un posible control de Safran. ==El FTSE 100 británico (+1,3 %) cerró en máximo histórico== y el suizo SMI ganó un 1,2 %. El Ibex sumó un 0,91 % (19.647), ==quinta sesión seguida al alza y por fin por encima de los 19.600==, con Inditex (+1,8 %) tras ganar un 7,8 % más en nueve meses; ==Grifols se hundió un 9,2 %== por la salida anunciada de su consejero delegado (y el descuento de su dividendo).\n\nEn EE. UU. el día fue mixto: ==el Dow Jones +0,6 % y el Russell 2000 +0,55 %, pero el Nasdaq 100 −0,6 %== y el S&P 500 plano (−0,04 %). La diferencia la marcó ==Nvidia (−3 %), presionada por el escrutinio político a su consejero delegado== tras rectificar ante el Congreso sobre el contrabando de sus chips a China; el jueves comparece en el Senado. El dinero rotó hacia salud y bancos, que pesan más en el Dow. ==El empleo privado ADP (+76.000) salió en línea con lo previsto== y no movió la apuesta por la Reserva Federal (Fed): ==subida del 9 de diciembre al ~91 %==. El miedo siguió bajando (VIX −4,6 %, a 18,4).\n\nLas materias primas fueron protagonistas. ==El petróleo siguió al alza por dos petroleros más alcanzados por minas en Ormuz== (WTI +1,3 %, a 87,5 $; en prensa el Brent rondó los 95–96 $), y ==el gas europeo TTF saltó un 4,4 %==. Los metales subieron en bloque: ==plata +4,6 %, cobre +2,8 % y oro +1,6 % (3.687 $)==, pese a un dólar algo más firme (euro −0,5 %, a 1,086). ==El trigo se disparó un 5,4 %==, sin una noticia concreta que lo explique en la prensa consultada. Bitcoin cedió un 0,8 %.\n\nEn Asia, ==Corea (+1,2 %) siguió al alza== y Japón (+0,5 %) y Shanghái (+0,6 %) acompañaron, pero ==Taiwán (−0,7 %) y Hong Kong (−0,7 %) acusaron el frente Nvidia–China==. India (−1,3 %) y Brasil (−1,15 %) volvieron a ser los peores, con los emergentes (EEM) −0,8 %.",
+  "claves": [
+    "==Europa +1,1 % (Stoxx 600) y CAC +1,7 %==, empujados por ==Airbus (+6,4 %) por las entregas de noviembre== y la Defensa (+3 %); FTSE 100 en máximo histórico.",
+    "==Ibex +0,91 % a 19.647: quinta subida seguida==; Inditex +1,8 % por resultados y Grifols −9,2 % por la salida de su consejero delegado.",
+    "==Nvidia −3 % por el escrutinio sobre sus chips en China== lastra el Nasdaq 100 (−0,6 %) mientras el Dow sube un 0,6 % por salud y bancos.",
+    "==Empleo ADP +76.000, en línea==: la subida de la Fed del 9 de diciembre sigue al ~91 % y el 10 años de EE. UU. sube 2 pb, al 5,08 %.",
+    "==Ormuz: dos petroleros más tocados por minas==; WTI +1,3 %, gas TTF +4,4 %.",
+    "Metales en bloque al alza: ==plata +4,6 %, cobre +2,8 %, oro +1,6 %==; el trigo salta un 5,4 %."
+  ],
+  "suben": [
+    {
+      "activo": "CAC 40 (Francia)",
+      "cambio": "+1,72 %",
+      "por_que": "==Airbus (+6,4 %) lideró tras publicarse ~90 entregas en noviembre==: el fabricante cobra el grueso del avión al entregarlo, así que más entregas anticipan más caja y alejan el riesgo de no cumplir el objetivo anual. Thales (+3,3 %) y Safran sumaron con la Defensa. Mejor sesión desde el 4 de noviembre.",
+      "fuentes": [
+        {"t": "Boursorama", "u": "https://www.boursorama.com/bourse/actualites/l-europe-prolonge-son-rebond-le-cac-40-en-tete-745d136fe1a439001ef5200433dd418b"},
+        {"t": "BFM Bourse", "u": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-catapulte-par-airbus-le-cac-40-se-reconcilie-avec-les-8300-points-1174856.html"}
+      ]
+    },
+    {
+      "activo": "FTSE 100 (Reino Unido)",
+      "cambio": "+1,29 %",
+      "por_que": "==Cierre en máximo histórico==, ayudado por mineras y petroleras (con el cobre +2,8 % y el crudo al alza) y por la Defensa. Es un índice con mucho peso en materias primas, que hoy fueron las grandes ganadoras.",
+      "fuentes": [{"t": "El Folio", "u": "https://elfolio.es/bolsa-hoy-2-diciembre-2026/"}]
+    },
+    {
+      "activo": "Ibex 35",
+      "cambio": "+0,91 %",
+      "por_que": "==Quinta sesión al alza y por encima de los 19.600 puntos==. Inditex (+1,8 %) presentó un beneficio récord de nueve meses (4.982 M€, +7,8 %) y llegó a subir un 4 %; Indra (+3,3 %) con la Defensa. ==Grifols (−9,2 %) restó== por la no renovación de su consejero delegado y el descuento de un dividendo de 0,15 €.",
+      "fuentes": [
+        {"t": "El Folio", "u": "https://elfolio.es/bolsa-hoy-2-diciembre-2026/"},
+        {"t": "Capital", "u": "https://capital.es/economia/mercados-e-inversion/el-ibex-35-sube-un-091-y-mantiene-los-19-600-puntos-tras-los-resultados-de-inditex/240168/"}
+      ]
+    },
+    {
+      "activo": "Dow Jones",
+      "cambio": "+0,63 %",
+      "por_que": "==Rotación hacia salud y bancos==, que pesan mucho en este índice y poco en el Nasdaq. Con el bono estable y la Fed ya descontada, el dinero salió de los chips (Nvidia) hacia sectores menos expuestos a la IA.",
+      "fuentes": [{"t": "IBTimes", "u": "https://www.ibtimes.com/stocks-mixed-nvidia-fed-rate-hike-expectations-3810449"}]
+    },
+    {
+      "activo": "Plata / cobre / oro",
+      "cambio": "+4,6 % / +2,8 % / +1,6 %",
+      "por_que": "==Subida en bloque de los metales== pese a un dólar algo más firme. El oro gana como refugio ante la tensión en Ormuz; la plata y el cobre, con uso industrial, amplifican el movimiento. No hubo una noticia concreta de oferta en la prensa consultada: parte es rebote tras la caída del oro de los dos días anteriores.",
+      "fuentes": [{"t": "Business Standard", "u": "https://www.business-standard.com/amp/markets/commodities/gold-falls-on-stronger-dollar-us-fed-rate-hike-fears-silver-mixed-126120100276_1.html"}]
+    },
+    {
+      "activo": "Gas TTF (Europa) y WTI",
+      "cambio": "+4,4 % / +1,3 %",
+      "por_que": "==La Guardia Revolucionaria iraní informó de dos petroleros más alcanzados por minas en Ormuz==, por donde pasa una parte clave del crudo y del gas natural licuado (GNL) del Golfo. Más riesgo de corte = prima en el precio. La OPEP+ mantiene cuotas, pero sus miembros producen muy por debajo de ellas por la navegación limitada.",
+      "fuentes": [
+        {"t": "Oilprice.com", "u": "https://oilprice.com/Latest-Energy-News/World-News/Brent-Tops-96-as-Iran-Reports-Two-More-Tanker-Mine-Strikes.html"},
+        {"t": "EnergyNow", "u": "https://energynow.com/2026/12/oil-prices-extend-rally-as-strait-of-hormuz-shipping-attacks-push-wti-above-87-and-brent-above-96/"}
+      ]
+    },
+    {
+      "activo": "Trigo",
+      "cambio": "+5,36 %",
+      "por_que": "==Sin noticia concreta en la prensa consultada==; a media sesión europea solo subía en torno al 1,7 %, así que el grueso llegó por la tarde. Puede influir el encarecimiento de la energía y los fertilizantes, pero no lo hemos confirmado.",
+      "fuentes": []
+    }
+  ],
+  "bajan": [
+    {
+      "activo": "Nasdaq 100",
+      "cambio": "−0,57 %",
+      "por_que": "==Nvidia (−3 %) lastró a los chips== por el escrutinio político a Jensen Huang tras rectificar ante el Congreso sobre el contrabando de sus chips a China; el jueves comparece en el Comité Bancario del Senado. El riesgo es regulatorio: más controles a la exportación reducirían ventas.",
+      "fuentes": [
+        {"t": "IBTimes", "u": "https://www.ibtimes.com/stocks-mixed-nvidia-fed-rate-hike-expectations-3810449"},
+        {"t": "Boursorama", "u": "https://www.boursorama.com/bourse/actualites/le-cac-40-poursuit-son-ascension-nvidia-toujours-en-toile-de-fond-08e55e1dab72d1d5b5bbbbbd76dd0db9"}
+      ]
+    },
+    {
+      "activo": "Sensex (India)",
+      "cambio": "−1,29 %",
+      "por_que": "==Tercer día de caídas== en un mercado que sufre con el petróleo caro (India importa casi todo su crudo) y con un dólar fuerte que encarece la financiación. Sin noticia local concreta en la prensa consultada.",
+      "fuentes": []
+    },
+    {
+      "activo": "Bovespa (Brasil)",
+      "cambio": "−1,15 %",
+      "por_que": "Prolonga la recogida de beneficios tras el +6 % de noviembre, ==con las dudas fiscales aún sin despejar==. Sin noticia nueva concreta en la prensa consultada.",
+      "fuentes": []
+    },
+    {
+      "activo": "Taiwán / Hong Kong",
+      "cambio": "−0,69 % / −0,68 %",
+      "por_que": "==El frente Nvidia–China pesa en los proveedores de chips asiáticos== (Taiwán) y las tensiones comerciales con EE. UU., en Hong Kong. Corea, en cambio, subió un 1,2 %.",
+      "fuentes": [{"t": "El Folio", "u": "https://elfolio.es/bolsa-hoy-2-diciembre-2026/"}]
+    },
+    {
+      "activo": "Euro frente al dólar",
+      "cambio": "−0,47 % (1,086)",
+      "por_que": "==El dólar se apoya en la subida casi segura de la Fed== y en un 10 años al 5 %; la del Banco Central Europeo (BCE) también está descontada, así que no compensa. Frente al franco suizo, en cambio, el euro subió un 0,3 %: con las bolsas al alza, el refugio suizo perdió atractivo.",
+      "fuentes": [{"t": "El Folio", "u": "https://elfolio.es/bolsa-hoy-2-diciembre-2026/"}]
+    },
+    {
+      "activo": "Brent (en nuestra fuente)",
+      "cambio": "−1,84 %",
+      "por_que": "==No es una caída real: es un cambio de contrato de referencia== en nuestra fuente (igual que el lunes). En prensa, el Brent subió hacia 95–96 $ por los ataques en Ormuz, en línea con el WTI (+1,3 %).",
+      "fuentes": [{"t": "Oilprice.com", "u": "https://oilprice.com/Latest-Energy-News/World-News/Brent-Tops-96-as-Iran-Reports-Two-More-Tanker-Mine-Strikes.html"}]
+    }
+  ],
+  "drivers": [
+    {
+      "tema": "Airbus y la Defensa europea",
+      "texto": "==Unas ~90 entregas de Airbus en noviembre== reactivaron al sector aeroespacial y, con él, al CAC. La Defensa (+3 %) siguió de moda: ==Theon +44 % por el interés de Safran==, Thales +3,3 %, Leonardo +1,8 %, Indra +3,3 %. Europa sigue recuperándose de la venta por la IA de noviembre apoyada en sectores ajenos a los chips.",
+      "fuentes": [
+        {"t": "BFM Bourse", "u": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-catapulte-par-airbus-le-cac-40-se-reconcilie-avec-les-8300-points-1174856.html"},
+        {"t": "El Folio", "u": "https://elfolio.es/bolsa-hoy-2-diciembre-2026/"}
+      ]
+    },
+    {
+      "tema": "Nvidia y China",
+      "texto": "==Jensen Huang rectificó ante el Congreso== sobre la ausencia de pruebas de contrabando de chips a China y afronta críticas de ambos partidos. ==Nvidia cayó un 3 %== y arrastró al Nasdaq y a Taiwán. El jueves comparece en el Senado: el mercado teme más restricciones a la exportación.",
+      "fuentes": [{"t": "IBTimes", "u": "https://www.ibtimes.com/stocks-mixed-nvidia-fed-rate-hike-expectations-3810449"}]
+    },
+    {
+      "tema": "Empleo ADP y Reserva Federal (Fed)",
+      "texto": "==El sector privado creó 76.000 empleos en noviembre==, casi lo previsto (≈ 75.000–80.000); octubre se revisó a 67.000 y los salarios de quien no cambia de empleo suben un 3,3 % anual. No cambia nada: ==subida del 9 de diciembre al ~91 % en el CME== y los 93 economistas de un sondeo de Reuters la esperan; más de la mitad prevén otra antes de abril.",
+      "fuentes": [
+        {"t": "CNBC", "u": "https://www.cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html"},
+        {"t": "IBTimes", "u": "https://www.ibtimes.com/stocks-mixed-nvidia-fed-rate-hike-expectations-3810449"}
+      ]
+    },
+    {
+      "tema": "Estrecho de Ormuz",
+      "texto": "==Dos petroleros más alcanzados por minas== según la Guardia Revolucionaria iraní. El crudo sube por tercer día y ==Goldman Sachs eleva su previsión de Brent para diciembre a 105 $==. Más petróleo caro significa más inflación esperada, lo que sostiene los tipos altos.",
+      "fuentes": [
+        {"t": "Oilprice.com", "u": "https://oilprice.com/Latest-Energy-News/World-News/Brent-Tops-96-as-Iran-Reports-Two-More-Tanker-Mine-Strikes.html"},
+        {"t": "Investing.com (Reuters)", "u": "https://investing.com/news/commodities-news/oil-prices-extend-gains-on-shipping-attacks-in-strait-of-hormuz-5060200"}
+      ]
+    }
+  ],
+  "tipos": {
+    "texto": "En EE. UU. ==los tipos apenas se movieron: el 10 años +2 pb (5,08 %), el 5 años +3 pb (4,92 %) y el 30 años +1 pb (5,43 %)==. Por la mañana bajaban, pero ==giraron al alza tras el ADP==: un dato normal, sin sorpresa a la baja, confirma que el empleo aguanta y que ==la subida de la Fed del 9 de diciembre (~91 %) sigue en pie==. El petróleo al alza también sostiene la inflación esperada (la de 10 años implícita en los bonos ligados a la inflación, TIPS, ronda el 2,18 %). A cambio, con la bolsa tranquila no hubo ni huida a refugio ni ventas fuertes: ==el índice MOVE de volatilidad de los bonos bajó un 1,2 %==. El dato oficial del 2 años del día aún no está en FRED (la base de datos de la Fed de San Luis): ==el último, del martes, subió 10 pb hasta el 4,84 %== por las ofertas de empleo, y la prensa indica que hoy encadenó su cuarta subida, aunque pequeña.\n\nEn la zona euro, el BCE aún no ha publicado la curva AAA de hoy (la del martes: 10 años al 3,35 %, +4 pb, y 2 años al 3,07 %, +5 pb). Según la prensa, ==el Bund a 10 años se mantuvo en torno al 3,34 % y el Schatz a 2 años cerca del 3,16 %==, tras el salto del martes. El mercado da por hecha ==la subida del BCE del 17 de diciembre (tipo de depósito al 2,75 %)== y algo de riesgo de otra en el primer semestre de 2027, porque la inflación, aunque bajó al 3,7 %, casi dobla el objetivo. ==El bono español a 10 años quedó en el 3,82 %, con una prima de riesgo de unos 54 pb==, estable: la subida de la bolsa no se tradujo en compras de deuda periférica ni en ventas.",
+    "puntos": [
+      {"bono": "EE. UU. 2 años", "cambio": "+10 pb el martes (4,84 %); hoy, leve alza según prensa", "por_que": "Es el plazo que sigue a la Fed: ==subida del 9 de diciembre al ~91 % y más de la mitad de economistas esperan otra antes de abril==. El ADP en línea no cambia esa apuesta.", "fuentes": [{"t": "Wisevoter", "u": "https://wisevoter.com/world/us/2026/12/02/treasury-yields-rise-adp-november-payrolls"}]},
+      {"bono": "EE. UU. 10 años", "cambio": "+2 pb (5,08 %)", "por_que": "==Giro al alza tras el ADP== y apoyo del petróleo a la inflación esperada; sin presión de refugio porque la bolsa estuvo tranquila.", "fuentes": [{"t": "Wisevoter", "u": "https://wisevoter.com/world/us/2026/12/02/treasury-yields-rise-adp-november-payrolls"}]},
+      {"bono": "EE. UU. 30 años", "cambio": "+1 pb (5,43 %)", "por_que": "El tramo largo apenas se movió: la curva entre 2 y 10 años sigue muy plana (~22 pb), señal de que el mercado ve la Fed subiendo pero sin gran prima por plazo nueva hoy."},
+      {"bono": "Zona euro AAA 10 años (≈ Bund)", "cambio": "≈ estable (3,34 % en prensa; BCE sin dato de hoy)", "por_que": "==Pausa tras el mayor salto en dos meses del martes==; la subida del BCE del 17 de diciembre ya está en el precio.", "fuentes": [{"t": "Investing.com", "u": "https://www.investing.com/news/forex-news/german-bund-yields-pause-after-sharpest-jump-in-over-two-months-5060456"}]},
+      {"bono": "Zona euro 2 años (Schatz)", "cambio": "≈ 3,16 % en prensa", "por_que": "Refleja el BCE: depósito al 2,75 % tras la subida de diciembre y cierta probabilidad de otra en 2027.", "fuentes": [{"t": "Investing.com", "u": "https://www.investing.com/news/forex-news/german-bund-yields-pause-after-sharpest-jump-in-over-two-months-5060456"}]},
+      {"bono": "Diferencial España–Alemania", "cambio": "≈ 54 pb (bono español al 3,82 %)", "por_que": "Estable: ni el buen tono de la bolsa ni el petróleo alteraron la percepción de riesgo de la deuda española.", "fuentes": [{"t": "El Folio", "u": "https://elfolio.es/bolsa-hoy-2-diciembre-2026/"}]}
+    ],
+    "fuentes": [
+      {"t": "Wisevoter", "u": "https://wisevoter.com/world/us/2026/12/02/treasury-yields-rise-adp-november-payrolls"},
+      {"t": "Investing.com", "u": "https://www.investing.com/news/forex-news/german-bund-yields-pause-after-sharpest-jump-in-over-two-months-5060456"}
+    ]
+  },
+  "fondos": {"texto": "", "suben": [], "bajan": []},
+  "agenda": [
+    {"fecha": "2026-12-03", "evento": "ISM de servicios de EE. UU. (noviembre) y comparecencia de Jensen Huang (Nvidia) en el Senado", "por_que_importa": "Los servicios pesan más en la inflación; ==un dato fuerte presionaría los bonos==. La comparecencia puede volver a mover a Nvidia y a los chips."},
+    {"fecha": "2026-12-04", "evento": "Informe de empleo de noviembre en EE. UU. (previsión +86.000; paro 4,1 %)", "por_que_importa": "==Decide si la Fed sube también en enero==, y con ello el dólar y el 10 años en torno al 5 %."},
+    {"fecha": "2026-12-09", "evento": "Reunión de la Fed", "por_que_importa": "Subida de un cuarto de punto (a 4,00–4,25 %) descontada al ~91 %; importarán las proyecciones para 2027."},
+    {"fecha": "2026-12-17", "evento": "Reunión del BCE con nuevas proyecciones", "por_que_importa": "Subida casi segura al 2,75 %; la clave es si deja la puerta abierta a más en 2027."}
+  ],
+  "glosario": [
+    {"sigla": "pb", "def": "Punto básico: una centésima de punto porcentual (0,01 %)."},
+    {"sigla": "TIR", "def": "Tasa interna de rentabilidad: el rendimiento anual que obtiene quien compra hoy un bono y lo mantiene hasta su vencimiento."},
+    {"sigla": "Fed", "def": "Reserva Federal, el banco central de EE. UU."},
+    {"sigla": "BCE", "def": "Banco Central Europeo."},
+    {"sigla": "ADP", "def": "Automatic Data Processing: empresa de nóminas que publica cada mes una estimación del empleo privado en EE. UU., dos días antes del dato oficial."},
+    {"sigla": "CME", "def": "Chicago Mercantile Exchange: mercado de futuros cuya herramienta FedWatch calcula la probabilidad implícita de cada decisión de la Fed."},
+    {"sigla": "FRED", "def": "Federal Reserve Economic Data: base de datos de la Fed de San Luis; publica la TIR de cada día con un día de retraso."},
+    {"sigla": "ISM", "def": "Institute for Supply Management: encuestas mensuales a empresas de EE. UU.; por encima de 50 indica expansión."},
+    {"sigla": "IA", "def": "Inteligencia artificial."},
+    {"sigla": "Bund / Schatz", "def": "Bonos del Estado alemán a 10 años (Bund) y a 2 años (Schatz), referencia de la zona euro."},
+    {"sigla": "Prima de riesgo", "def": "Diferencia entre la TIR del bono a 10 años de un país (p. ej. España) y la del Bund alemán."},
+    {"sigla": "TIPS", "def": "Treasury Inflation-Protected Securities: bonos de EE. UU. ligados a la inflación; su diferencia con el bono normal da la inflación esperada."},
+    {"sigla": "VIX", "def": "Índice de volatilidad implícita del S&P 500, conocido como «índice del miedo»."},
+    {"sigla": "MOVE", "def": "Índice de volatilidad implícita de los bonos del Tesoro de EE. UU."},
+    {"sigla": "TTF", "def": "Title Transfer Facility: mercado de referencia del gas natural en Europa (Países Bajos)."},
+    {"sigla": "GNL", "def": "Gas natural licuado, transportado en barco."},
+    {"sigla": "OPEP+", "def": "Organización de Países Exportadores de Petróleo y sus aliados (Rusia, entre otros)."},
+    {"sigla": "WTI / Brent", "def": "West Texas Intermediate (EE. UU.) y Brent (mar del Norte): los dos crudos de referencia mundial."},
+    {"sigla": "Cambio de contrato", "def": "Cuando vence el futuro más cercano y la serie pasa al siguiente vencimiento, que puede cotizar a otro precio: genera un salto que no es un movimiento real."},
+    {"sigla": "EEM", "def": "Fondo cotizado (ETF) de iShares que replica la bolsa de los mercados emergentes."}
+  ],
+  "generado": "2026-12-02T23:20"
+}
