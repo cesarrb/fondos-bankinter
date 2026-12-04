@@ -444,6 +444,14 @@
   {
    "sigla": "Liquidación",
    "def": "Cierre forzoso de una posición apalancada cuando las pérdidas agotan la garantía."
+  },
+  {
+   "sigla": "VL",
+   "def": "Valor liquidativo: precio de una participación del fondo, calculado una vez al día."
+  },
+  {
+   "sigla": "MLP",
+   "def": "Master Limited Partnership: sociedades cotizadas de EE. UU. que poseen oleoductos e infraestructura energética."
   }
  ],
  "generado": "2026-12-04T09:41"
