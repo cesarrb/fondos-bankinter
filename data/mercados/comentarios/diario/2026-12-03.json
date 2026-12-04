@@ -1,81 +1,450 @@
 {
-  "periodo": "diario",
-  "clave": "2026-12-03",
-  "fase": "mercado",
-  "titulo": "Bitcoin se hunde un 9 % por el miedo cuántico; el oro sube y el petróleo cede",
-  "resumen": "Día tranquilo en las bolsas y movido en todo lo demás. ==El gran protagonista fue bitcoin: −8,7 %, hasta unos 53.700 $==, con un mínimo cercano a 50.700 $, el nivel más bajo desde 2024. El detonante: ==la NSA (Agencia de Seguridad Nacional de EE. UU.) pidió acelerar el paso a la criptografía poscuántica== tras avances de laboratorios de inteligencia artificial (IA), y ocho grandes tecnológicas respaldaron el aviso. Ninguno citaba a bitcoin y ambos dijeron que la amenaza no es inmediata, pero ==el mercado leyó que las firmas que protegen las carteras podrían romperse antes de lo previsto==. Se sumaron cuatro carteras dormidas desde 2010 que movieron monedas y ==más de 1.400 millones $ de posiciones apalancadas liquidadas== (casi todas alcistas). Los desarrolladores de Bitcoin Core prometieron propuestas poscuánticas para finales de enero, y eso frenó la caída. Strategy (MSTR), la mayor tenedora cotizada, se dejó un 15,5 %.\n\nEn EE. UU. ==el Nasdaq 100 ganó un 0,9 % gracias a los chips de memoria== (SanDisk +12 %, AMD +7 %, Micron +6 %) y a la ciberseguridad (Palo Alto, CrowdStrike), ==la gran beneficiada del susto cuántico==: si hay que cambiar el cifrado, alguien lo vende. El S&P 500 quedó plano (+0,06 %) y el Dow cedió un 0,2 %: ==Salesforce cayó un 4,8 % (llegó a −10 %) por unas previsiones de ingresos flojas== y Nvidia perdió un 0,8 % mientras su consejero delegado era interrogado en el Senado por el desvío de sus chips a China. El VIX apenas se movió (18,5).\n\nEuropa encadenó ==la sexta subida seguida del Stoxx 600 (+0,1 %), su mejor racha desde agosto==, con Defensa (+2,1 %) y tecnología arriba y ==bancos abajo, lo que hundió al FTSE MIB italiano (−0,66 %) y al Ibex (−0,29 %, 19.590)==, que rompió cinco sesiones al alza. En Asia, ==Corea se disparó un 3,3 % (5.518) por los fabricantes de equipos eléctricos y SK Hynix==, Japón ganó un 1,6 % con SoftBank (+9 %) y Taiwán un 1,9 %; Hong Kong (−0,9 %) y Brasil (−1,1 %) bajaron.\n\nEn materias primas, ==el oro subió un 2,1 % (3.758 $) y la plata un 4,3 %== como refugio frente a la caída de las criptomonedas. ==El petróleo cayó pese a nuevos ataques en Ormuz==: el Brent cerró en 92,94 $ (−2,5 %) y el WTI en 84,36 $ (−3,1 %) por un aumento de inventarios en EE. UU.; nuestra fuente muestra el Brent aún más abajo en la negociación nocturna (90,1 $, −5,5 %), sin noticia concreta que lo explique. ==El gas europeo TTF se desplomó un 6,7 % por la llegada de más barcos de gas natural licuado (GNL)==. El trigo saltó un 4,4 % sin causa clara en la prensa consultada.",
-  "claves": [
-    "==Bitcoin −8,7 % (≈ 53.700 $)== por el aviso de la NSA sobre criptografía poscuántica y 1.400 millones $ en liquidaciones.",
-    "==El oro (+2,1 %) y la plata (+4,3 %) actuaron de refugio==; el franco suizo y el yen también se apreciaron.",
-    "Nasdaq 100 +0,9 % con memorias y ciberseguridad; ==Salesforce y Nvidia frenaron al Dow y al S&P 500==.",
-    "==Petróleo a la baja pese a Ormuz== (Brent 92,94 $ al cierre) por inventarios; gas TTF −6,7 % por más GNL.",
-    "Corea +3,3 % y Japón +1,6 %; ==Europa plana, con bancos lastrando a Italia y España==.",
-    "==Paro semanal en mínimos desde 1969== reaviva la apuesta por una subida de la Fed, incluso de medio punto."
+ "periodo": "diario",
+ "clave": "2026-12-03",
+ "fase": "completo",
+ "titulo": "Bitcoin se hunde un 9 % por el miedo cuántico; el oro sube y el petróleo cede",
+ "resumen": "Día tranquilo en las bolsas y movido en todo lo demás. ==El gran protagonista fue bitcoin: −8,7 %, hasta unos 53.700 $==, con un mínimo cercano a 50.700 $, el nivel más bajo desde 2024. El detonante: ==la NSA (Agencia de Seguridad Nacional de EE. UU.) pidió acelerar el paso a la criptografía poscuántica== tras avances de laboratorios de inteligencia artificial (IA), y ocho grandes tecnológicas respaldaron el aviso. Ninguno citaba a bitcoin y ambos dijeron que la amenaza no es inmediata, pero ==el mercado leyó que las firmas que protegen las carteras podrían romperse antes de lo previsto==. Se sumaron cuatro carteras dormidas desde 2010 que movieron monedas y ==más de 1.400 millones $ de posiciones apalancadas liquidadas== (casi todas alcistas). Los desarrolladores de Bitcoin Core prometieron propuestas poscuánticas para finales de enero, y eso frenó la caída. Strategy (MSTR), la mayor tenedora cotizada, se dejó un 15,5 %.\n\nEn EE. UU. ==el Nasdaq 100 ganó un 0,9 % gracias a los chips de memoria== (SanDisk +12 %, AMD +7 %, Micron +6 %) y a la ciberseguridad (Palo Alto, CrowdStrike), ==la gran beneficiada del susto cuántico==: si hay que cambiar el cifrado, alguien lo vende. El S&P 500 quedó plano (+0,06 %) y el Dow cedió un 0,2 %: ==Salesforce cayó un 4,8 % (llegó a −10 %) por unas previsiones de ingresos flojas== y Nvidia perdió un 0,8 % mientras su consejero delegado era interrogado en el Senado por el desvío de sus chips a China. El VIX apenas se movió (18,5).\n\nEuropa encadenó ==la sexta subida seguida del Stoxx 600 (+0,1 %), su mejor racha desde agosto==, con Defensa (+2,1 %) y tecnología arriba y ==bancos abajo, lo que hundió al FTSE MIB italiano (−0,66 %) y al Ibex (−0,29 %, 19.590)==, que rompió cinco sesiones al alza. En Asia, ==Corea se disparó un 3,3 % (5.518) por los fabricantes de equipos eléctricos y SK Hynix==, Japón ganó un 1,6 % con SoftBank (+9 %) y Taiwán un 1,9 %; Hong Kong (−0,9 %) y Brasil (−1,1 %) bajaron.\n\nEn materias primas, ==el oro subió un 2,1 % (3.758 $) y la plata un 4,3 %== como refugio frente a la caída de las criptomonedas. ==El petróleo cayó pese a nuevos ataques en Ormuz==: el Brent cerró en 92,94 $ (−2,5 %) y el WTI en 84,36 $ (−3,1 %) por un aumento de inventarios en EE. UU.; nuestra fuente muestra el Brent aún más abajo en la negociación nocturna (90,1 $, −5,5 %), sin noticia concreta que lo explique. ==El gas europeo TTF se desplomó un 6,7 % por la llegada de más barcos de gas natural licuado (GNL)==. El trigo saltó un 4,4 % sin causa clara en la prensa consultada.",
+ "claves": [
+  "==Bitcoin −8,7 % (≈ 53.700 $)== por el aviso de la NSA sobre criptografía poscuántica y 1.400 millones $ en liquidaciones.",
+  "==El oro (+2,1 %) y la plata (+4,3 %) actuaron de refugio==; el franco suizo y el yen también se apreciaron.",
+  "Nasdaq 100 +0,9 % con memorias y ciberseguridad; ==Salesforce y Nvidia frenaron al Dow y al S&P 500==.",
+  "==Petróleo a la baja pese a Ormuz== (Brent 92,94 $ al cierre) por inventarios; gas TTF −6,7 % por más GNL.",
+  "Corea +3,3 % y Japón +1,6 %; ==Europa plana, con bancos lastrando a Italia y España==.",
+  "==Paro semanal en mínimos desde 1969== reaviva la apuesta por una subida de la Fed, incluso de medio punto.",
+  "Fondos: ==Japón (con el yen +0,9 % frente al euro), Asia tecnológica y ciberseguridad lideran==; financieras, energía y Europa emergente cierran el ranking."
+ ],
+ "suben": [
+  {
+   "activo": "Kospi (Corea)",
+   "cambio": "+3,28 %",
+   "por_que": "==Sexta subida seguida y vuelta sobre los 5.518 puntos==, impulsada por los fabricantes de equipos eléctricos (la demanda de energía de los centros de datos de IA) y por SK Hynix (+3,6 %) y Samsung (+2,8 %), arrastradas por el tirón de las memorias en EE. UU.",
+   "fuentes": [
+    {
+     "t": "Korea Times",
+     "u": "https://www.koreatimes.co.kr/economy/20261203/kospi-rises-for-6th-day-to-hit-5500"
+    },
+    {
+     "t": "MLQ",
+     "u": "https://mlq.ai/news/kospi-jumps-32-to-5518-as-power-equipment-stocks-surge-nikkei-up-16/"
+    }
+   ]
+  },
+  {
+   "activo": "Plata",
+   "cambio": "+4,29 %",
+   "por_que": "Doble motor: ==refugio junto al oro== ante la caída de las criptomonedas y ==uso industrial en electrónica y chips==, que tuvieron buen día. Acumula +10,5 % en una semana.",
+   "fuentes": [
+    {
+     "t": "TradingNEWS",
+     "u": "https://www.tradingnews.com/news/wall-street-slips-as-bitcoin-crashes-on-quantum-warning-and-salesforce-sinks-10-sp-500-eyes-7500-usd"
+    }
+   ]
+  },
+  {
+   "activo": "Oro",
+   "cambio": "+2,13 % (3.758 $)",
+   "por_que": "==Parte del dinero que salió de bitcoin buscó el refugio clásico==: el susto cuántico golpea la idea de bitcoin como «oro digital» y favorece al oro físico. Sube pese a un dólar algo más firme.",
+   "fuentes": [
+    {
+     "t": "El Constitucional",
+     "u": "https://elconstitucional.es/es/mqm/bolsa/bitcoin-se-desploma-9-oro-se-dispara-mientras-ibex-35-cierra-en-rojo-claves-jornada-negra-criptomonedas_11408_102.html"
+    }
+   ]
+  },
+  {
+   "activo": "Nikkei 225 (Japón)",
+   "cambio": "+1,60 %",
+   "por_que": "SoftBank (+9 %) y Kioxia (+7 %), ligadas a la IA y a las memorias, tiraron del índice; ==la tecnología asiática se desmarcó del frente Nvidia–China==.",
+   "fuentes": [
+    {
+     "t": "TradingKey",
+     "u": "https://www.tradingkey.com/analysis/stocks/more/262332781-japan-south-korea-stocks-kospi-nikkei-softbank-sk-hynix-samsung-kioxia-tradingkey"
+    }
+   ]
+  },
+  {
+   "activo": "Taiex (Taiwán)",
+   "cambio": "+1,92 %",
+   "por_que": "Mismo motor que Corea: ==demanda de chips de memoria y semiconductores para IA==, que compensó las dudas por las exportaciones a China."
+  },
+  {
+   "activo": "Nasdaq 100",
+   "cambio": "+0,89 %",
+   "por_que": "==Memorias (SanDisk +12 %, AMD +7 %, Micron +6 %) y ciberseguridad== tras el aviso cuántico (más gasto en cifrado nuevo). Compensó la caída de Nvidia (−0,8 %) por su comparecencia en el Senado.",
+   "fuentes": [
+    {
+     "t": "investingLive",
+     "u": "https://investinglive.com/stocks/nasdaq-leads-mixed-us-stock-close-as-nvidia-slips/"
+    },
+    {
+     "t": "Investing.com",
+     "u": "https://investing.com/news/stock-market-news/us-stock-futures-fall-as-nvidia-faces-more-scrutiny-rate-hike-jitters-grow-5062959"
+    }
+   ]
+  },
+  {
+   "activo": "Trigo",
+   "cambio": "+4,43 %",
+   "por_que": "Sin noticia concreta en la prensa consultada; posible cobertura de posiciones bajistas tras semanas planas."
+  }
+ ],
+ "bajan": [
+  {
+   "activo": "Bitcoin (USD)",
+   "cambio": "−8,74 %",
+   "por_que": "==Aviso de la NSA para acelerar el cifrado poscuántico==, respaldado por ocho tecnológicas, tras avances de OpenAI y Anthropic. El mercado temió por las firmas digitales de bitcoin; ==el apalancamiento amplificó la caída== (más de 1.400 millones $ liquidados). Rebotó algo con el compromiso de Bitcoin Core de presentar una solución en enero.",
+   "fuentes": [
+    {
+     "t": "CoinDesk",
+     "u": "https://www.coindesk.com/markets/2026/12/03/live-updates-bitcoin-nosedives-below-usd53-000-as-quantum-fears-grip-crypto"
+    }
+   ]
+  },
+  {
+   "activo": "Gas natural europeo (TTF)",
+   "cambio": "−6,73 %",
+   "por_que": "==Más cargamentos de GNL se desvían hacia Europa==, donde se paga prima, y los flujos noruegos se recuperan. Borra el salto del miércoles, aunque ==los almacenes (≈ 64 % frente al 83 % habitual) mantienen el riesgo invernal==.",
+   "fuentes": [
+    {
+     "t": "Investing.com",
+     "u": "https://www.investing.com/news/commodities-news/european-gas-slides-nearly-4-thinning-reserves-keep-winter-risk-alive-5063779"
+    },
+    {
+     "t": "piQ",
+     "u": "https://piqmarkets.com/story/european-gas-price-falls-4-5-as-lng-cargoes-turn-toward-europe"
+    }
+   ]
+  },
+  {
+   "activo": "Petróleo Brent",
+   "cambio": "−2,5 % al cierre (92,94 $); −5,5 % en nuestra fuente nocturna (90,1 $)",
+   "por_que": "==Cuarta semana seguida de aumento de inventarios en EE. UU.== (+3,3 millones de barriles) y recogida de beneficios tras tres días al alza: ==el mercado ya descontaba el riesgo de Ormuz== y no reaccionó a los nuevos ataques. La caída extra tras el cierre oficial no tiene una causa identificada.",
+   "fuentes": [
+    {
+     "t": "Newsquawk",
+     "u": "https://www.newsquawk.com/headlines/crude-wrap-wti-f7-settles-usd-263-lower-at-usd-8436bbl-brent-g7-settles-usd-239-lower-at-usd-9294bbl"
+    },
+    {
+     "t": "piQ",
+     "u": "https://piqmarkets.com/story/brent-falls-2-19-to-93-24-as-us-crude-stockpiles-rise-a-fourth-week"
+    }
+   ]
+  },
+  {
+   "activo": "Petróleo WTI",
+   "cambio": "−3,09 % (84,3 $)",
+   "por_que": "Los mismos inventarios de la EIA (Administración de Información Energética de EE. UU.), que pesan más sobre el crudo estadounidense."
+  },
+  {
+   "activo": "Bovespa (Brasil)",
+   "cambio": "−1,11 %",
+   "por_que": "Sin noticia concreta encontrada; ==la caída del petróleo pesa sobre Petrobras== y el índice sigue en racha negativa (−3,5 % en la semana)."
+  },
+  {
+   "activo": "Hang Seng (Hong Kong)",
+   "cambio": "−0,87 %",
+   "por_que": "==La investigación del Senado de EE. UU. sobre el desvío de chips a China== mantiene el riesgo de más restricciones a la tecnología china.",
+   "fuentes": [
+    {
+     "t": "Business Standard",
+     "u": "https://www.business-standard.com/amp/markets/news/asian-stocks-mixed-as-nvidia-inquiry-widens-japan-s-nikkei-gains-1-6-126120300314_1.html"
+    }
+   ]
+  },
+  {
+   "activo": "FTSE MIB (Italia)",
+   "cambio": "−0,66 %",
+   "por_que": "==El peso de la banca, el sector más castigado del día en Europa==, tras subir con fuerza en las sesiones previas.",
+   "fuentes": [
+    {
+     "t": "MLQ",
+     "u": "https://mlq.ai/news/european-stocks-end-flat-as-banks-slide-and-chipmakers-rally/"
+    }
+   ]
+  },
+  {
+   "activo": "IBEX 35 (España)",
+   "cambio": "−0,29 % (19.590)",
+   "por_que": "==Rompe cinco sesiones al alza por la banca y Telefónica==; Indra lideró las subidas con la Defensa.",
+   "fuentes": [
+    {
+     "t": "Capital",
+     "u": "https://capital.es/economia/mercados-e-inversion/el-ibex-35-cae-un-029-hasta-los-19-590-puntos-ante-los-riesgos-de-la-ia-para-el-cifrado/240484/"
+    }
+   ]
+  }
+ ],
+ "drivers": [
+  {
+   "tema": "Miedo cuántico y criptomonedas",
+   "texto": "La NSA pidió a los operadores de redes sensibles ==acelerar la migración a cifrado resistente a ordenadores cuánticos==, tras hallazgos de laboratorios de IA que afectan a parte de la criptografía en uso. Bitcoin depende de firmas digitales que, en teoría, un ordenador cuántico potente podría falsificar. Aunque los expertos recuerdan que haría falta ==más de 1.200 cúbits corregidos de errores==, el temor y el apalancamiento provocaron la peor caída en meses. ==Ganaron la ciberseguridad, el oro y la plata==.",
+   "fuentes": [
+    {
+     "t": "CoinDesk",
+     "u": "https://www.coindesk.com/markets/2026/12/03/live-updates-bitcoin-nosedives-below-usd53-000-as-quantum-fears-grip-crypto"
+    },
+    {
+     "t": "TradingNEWS",
+     "u": "https://www.tradingnews.com/news/wall-street-slips-as-bitcoin-crashes-on-quantum-warning-and-salesforce-sinks-10-sp-500-eyes-7500-usd"
+    }
+   ]
+  },
+  {
+   "tema": "Reserva Federal (Fed) y empleo",
+   "texto": "==Las peticiones de subsidio por desempleo bajaron a 181.000, mínimo desde 1969== (se esperaban 193.000). Un mercado laboral tan tenso sostiene ==la subida del 9 de diciembre (≈ 89 % descontada) y reabre la opción de medio punto (≈ 11 %)== si el informe de empleo del viernes sale fuerte.",
+   "fuentes": [
+    {
+     "t": "Investing.com",
+     "u": "https://investing.com/news/stock-market-news/us-stock-futures-fall-as-nvidia-faces-more-scrutiny-rate-hike-jitters-grow-5062959"
+    }
+   ]
+  },
+  {
+   "tema": "Nvidia en el Senado",
+   "texto": "Jensen Huang admitió ==fugas de sus chips hacia China a través de la cadena de suministro==, aunque defendió que la empresa cumple los controles. El comité le exige conservar documentos desde 2023 y amenaza con citar al secretario de Comercio. ==Nvidia −0,8 %; Hong Kong lo acusó más==.",
+   "fuentes": [
+    {
+     "t": "investingLive",
+     "u": "https://investinglive.com/stocks/nasdaq-leads-mixed-us-stock-close-as-nvidia-slips/"
+    }
+   ]
+  },
+  {
+   "tema": "Energía: Ormuz descontado",
+   "texto": "==Nuevos ataques a petroleros no bastaron para sostener el crudo==: con los inventarios de EE. UU. subiendo y la prima de riesgo ya en precio, el petróleo cayó. ==El gas cae por la llegada de GNL==, pero las reservas europeas siguen bajas.",
+   "fuentes": [
+    {
+     "t": "piQ",
+     "u": "https://piqmarkets.com/story/brent-falls-2-19-to-93-24-as-us-crude-stockpiles-rise-a-fourth-week"
+    }
+   ]
+  }
+ ],
+ "tipos": {
+  "texto": "==En EE. UU. los tipos terminaron casi planos tras un día de ida y vuelta==: el 10 años quedó en el 5,08 % (sin cambio), el 5 años en el 4,92 % (+0,4 pb) y el 30 años en el 5,42 % (−0,7 pb). Dos fuerzas se anularon. Al alza, ==el paro semanal en mínimos desde 1969 refuerza la subida de la Fed del día 9== y reavivó la idea de medio punto. A la baja, ==la huida a refugio por el desplome de bitcoin y la caída del petróleo== (menos inflación esperada) atrajeron compras de bonos. El dato oficial del 2 años de hoy aún no está en FRED (la base de datos de la Fed de San Luis); ==según la prensa cerró en torno al 4,85 %==, estable, a la espera del informe de empleo del viernes. ==La volatilidad de los bonos (índice MOVE) subió un 3,7 %==, reflejo de esa espera.\n\nEn la zona euro, el BCE aún no ha publicado la curva AAA de hoy (la del miércoles: 10 años al 3,35 % y 2 años al 3,09 %). Según la prensa, ==el Bund a 10 años bajó alrededor de 1 pb==, contagiado por el tono refugio. Pero ==los mensajes de Rehn y Stournaras, del Consejo del BCE, apuntan a una subida en diciembre==, lo que impide caídas mayores en el tramo corto. ==No hubo movimientos destacados en las primas de riesgo de Francia, Italia o España==, pese a que la banca italiana y española cayó en bolsa.",
+  "puntos": [
+   {
+    "bono": "EE. UU. 10 años",
+    "cambio": "0 pb (5,08 %)",
+    "por_que": "Paro semanal muy bajo (presiona al alza) frente a ==compras de refugio por bitcoin y petróleo más barato== (presionan a la baja).",
+    "fuentes": [
+     {
+      "t": "MarketScreener",
+      "u": "https://www.marketscreener.com/news/treasuries-us-yields-down-slightly-while-investors-await-november-jobs-report-ce7851dddf8df421"
+     }
+    ]
+   },
+   {
+    "bono": "EE. UU. 2 años",
+    "cambio": "≈ 0 pb (≈ 4,85 %, prensa; FRED con retraso)",
+    "por_que": "==Anclado por la subida de la Fed del día 9 casi descontada==; el mercado espera al empleo del viernes para decidir si habrá otra en enero."
+   },
+   {
+    "bono": "EE. UU. 30 años",
+    "cambio": "−0,7 pb (5,42 %)",
+    "por_que": "El petróleo a la baja reduce la inflación esperada a largo plazo, lo que ==alivia algo la prima por plazo=="
+   },
+   {
+    "bono": "Zona euro AAA 10 años (≈ Bund)",
+    "cambio": "≈ −1 pb (prensa; dato BCE del día pendiente)",
+    "por_que": "==Contagio del tono refugio== y gas más barato (menos inflación esperada), compensado por el BCE inclinado a subir.",
+    "fuentes": [
+     {
+      "t": "Investing.com",
+      "u": "https://www.investing.com/news/commodities-news/european-gas-slides-nearly-4-thinning-reserves-keep-winter-risk-alive-5063779"
+     }
+    ]
+   },
+   {
+    "bono": "Zona euro AAA 2 años",
+    "cambio": "sin dato del día (miércoles: 3,09 %, +1,6 pb)",
+    "por_que": "==Los consejeros del BCE dan por probable la subida del 17 de diciembre==, lo que sostiene el tramo corto."
+   },
+   {
+    "bono": "Diferenciales Francia, Italia y España",
+    "cambio": "sin cambios relevantes",
+    "por_que": "No hubo noticias políticas ni fiscales; ==la caída de la banca no se trasladó a la deuda=="
+   }
   ],
+  "fuentes": [
+   {
+    "t": "MarketScreener",
+    "u": "https://www.marketscreener.com/news/treasuries-us-yields-down-slightly-while-investors-await-november-jobs-report-ce7851dddf8df421"
+   },
+   {
+    "t": "Investing.com",
+    "u": "https://investing.com/news/stock-market-news/us-stock-futures-fall-as-nvidia-faces-more-scrutiny-rate-hike-jitters-grow-5062959"
+   }
+  ]
+ },
+ "fondos": {
+  "texto": "Día de fondos tranquilo en Europa y EE. UU. y muy bueno en Asia. ==La mediana de renta variable subió un 0,42 %==, la de mixtos un 0,21 % y la de renta fija un 0,09 %; monetarios y alternativos, planos. ==Arriba mandan Japón, Corea/Taiwán y la ciberseguridad==; abajo, ==financieras, Europa emergente (bancos), energía y China==. En los fondos japoneses en euros sin cubrir ==se suma el efecto divisa: el yen se apreció un 0,9 % frente al euro== (EUR/JPY 173,61), que se añade al +1,6 % del Nikkei. El desplome de bitcoin no aparece en el ranking: no hay fondos de criptomonedas en la muestra. Aviso de datos: con los valores liquidativos (VL) publicados hasta las 7:00 solo hay 1.042 fondos (283 de Bankinter, 759 de IronIA, ninguno de ABANCA), un tercio de lo habitual. Y ojo al viernes: ==Asia se dio la vuelta (Kospi −4,7 %, Nikkei −2,6 %, Taiex −2,6 %) y el oro cede un 2,6 %==, así que los ganadores de hoy probablemente devolverán parte en el VL del día 4.",
   "suben": [
-    {"activo": "Kospi (Corea)", "cambio": "+3,28 %", "por_que": "==Sexta subida seguida y vuelta sobre los 5.518 puntos==, impulsada por los fabricantes de equipos eléctricos (la demanda de energía de los centros de datos de IA) y por SK Hynix (+3,6 %) y Samsung (+2,8 %), arrastradas por el tirón de las memorias en EE. UU.", "fuentes": [{"t": "Korea Times", "u": "https://www.koreatimes.co.kr/economy/20261203/kospi-rises-for-6th-day-to-hit-5500"}, {"t": "MLQ", "u": "https://mlq.ai/news/kospi-jumps-32-to-5518-as-power-equipment-stocks-surge-nikkei-up-16/"}]},
-    {"activo": "Plata", "cambio": "+4,29 %", "por_que": "Doble motor: ==refugio junto al oro== ante la caída de las criptomonedas y ==uso industrial en electrónica y chips==, que tuvieron buen día. Acumula +10,5 % en una semana.", "fuentes": [{"t": "TradingNEWS", "u": "https://www.tradingnews.com/news/wall-street-slips-as-bitcoin-crashes-on-quantum-warning-and-salesforce-sinks-10-sp-500-eyes-7500-usd"}]},
-    {"activo": "Oro", "cambio": "+2,13 % (3.758 $)", "por_que": "==Parte del dinero que salió de bitcoin buscó el refugio clásico==: el susto cuántico golpea la idea de bitcoin como «oro digital» y favorece al oro físico. Sube pese a un dólar algo más firme.", "fuentes": [{"t": "El Constitucional", "u": "https://elconstitucional.es/es/mqm/bolsa/bitcoin-se-desploma-9-oro-se-dispara-mientras-ibex-35-cierra-en-rojo-claves-jornada-negra-criptomonedas_11408_102.html"}]},
-    {"activo": "Nikkei 225 (Japón)", "cambio": "+1,60 %", "por_que": "SoftBank (+9 %) y Kioxia (+7 %), ligadas a la IA y a las memorias, tiraron del índice; ==la tecnología asiática se desmarcó del frente Nvidia–China==.", "fuentes": [{"t": "TradingKey", "u": "https://www.tradingkey.com/analysis/stocks/more/262332781-japan-south-korea-stocks-kospi-nikkei-softbank-sk-hynix-samsung-kioxia-tradingkey"}]},
-    {"activo": "Taiex (Taiwán)", "cambio": "+1,92 %", "por_que": "Mismo motor que Corea: ==demanda de chips de memoria y semiconductores para IA==, que compensó las dudas por las exportaciones a China."},
-    {"activo": "Nasdaq 100", "cambio": "+0,89 %", "por_que": "==Memorias (SanDisk +12 %, AMD +7 %, Micron +6 %) y ciberseguridad== tras el aviso cuántico (más gasto en cifrado nuevo). Compensó la caída de Nvidia (−0,8 %) por su comparecencia en el Senado.", "fuentes": [{"t": "investingLive", "u": "https://investinglive.com/stocks/nasdaq-leads-mixed-us-stock-close-as-nvidia-slips/"}, {"t": "Investing.com", "u": "https://investing.com/news/stock-market-news/us-stock-futures-fall-as-nvidia-faces-more-scrutiny-rate-hike-jitters-grow-5062959"}]},
-    {"activo": "Trigo", "cambio": "+4,43 %", "por_que": "Sin noticia concreta en la prensa consultada; posible cobertura de posiciones bajistas tras semanas planas."}
+   {
+    "isin": "LU0270904781",
+    "por_que": "==La gran ganadora del susto cuántico==: su cartera es ciberseguridad pura (CrowdStrike, Palo Alto, Okta, Cloudflare, Cisco, Broadcom). ==Si hay que renovar el cifrado, estas empresas lo venden==. El dólar (+0,27 % frente al euro) sumó algo, pues la clase en euros no está cubierta."
+   },
+   {
+    "isin": "LU0348784041",
+    "por_que": "Asia-Pacífico con ==fuerte peso en tecnología (42 %): SK Hynix, Aspeed, ASE, Alchip==, beneficiados por el tirón de las memorias (Kospi +3,3 %, Taiex +1,9 %). Un 34 % en Japón (Mitsubishi Heavy, Mitsubishi Corp, Sumitomo) añade el Nikkei y el yen fuerte."
+   },
+   {
+    "isin": "LU1861216510",
+    "por_que": "==Tecnología de nueva generación con memorias en cartera: Micron, SanDisk, AMD, Nvidia, Lumentum==. Es el mismo motor que subió al Nasdaq 100 (+0,9 %), amplificado por su sesgo a semiconductores. Clase cubierta a euro: ==sube por las acciones, no por la divisa==."
+   },
+   {
+    "isin": "LU0336300933",
+    "por_que": "Emergentes con sesgo asiático (Corea y Taiwán pesan mucho en estos fondos): ==el +3,3 % del Kospi con SK Hynix y los fabricantes de equipos eléctricos== explica la subida."
+   },
+   {
+    "isin": "AT0000673165",
+    "por_que": "Biotecnología, sobre todo estadounidense, en euros sin cubrir. ==No hemos encontrado una noticia concreta== del sector ese día; parte se explica por el dólar (+0,27 % frente al euro) y el resto parece rotación hacia sectores defensivos con crecimiento."
+   },
+   {
+    "isin": "LU0289132572",
+    "por_que": "Japón de gran capitalización en euros sin cubrir: ==Nikkei +1,6 % más el yen +0,9 % frente al euro== dan casi el 2,9 % del fondo."
+   },
+   {
+    "isin": "IE0003008186",
+    "por_que": "Japón con ==SoftBank (+9 % en el día) entre sus diez primeras posiciones== y Sanken Electric; más el efecto yen (+0,9 % frente al euro). Tiene un 5 % en bonos japoneses que suaviza algo el movimiento."
+   },
+   {
+    "isin": "LU0474966750",
+    "por_que": "Fondo índice de Japón: ==es la prueba del efecto divisa==. El Nikkei sube un 1,6 % en yenes y el fondo un 2,65 % en euros, porque ==el yen se apreció un 0,9 %== frente al euro (refugio el día del desplome de las criptomonedas)."
+   }
   ],
   "bajan": [
-    {"activo": "Bitcoin (USD)", "cambio": "−8,74 %", "por_que": "==Aviso de la NSA para acelerar el cifrado poscuántico==, respaldado por ocho tecnológicas, tras avances de OpenAI y Anthropic. El mercado temió por las firmas digitales de bitcoin; ==el apalancamiento amplificó la caída== (más de 1.400 millones $ liquidados). Rebotó algo con el compromiso de Bitcoin Core de presentar una solución en enero.", "fuentes": [{"t": "CoinDesk", "u": "https://www.coindesk.com/markets/2026/12/03/live-updates-bitcoin-nosedives-below-usd53-000-as-quantum-fears-grip-crypto"}]},
-    {"activo": "Gas natural europeo (TTF)", "cambio": "−6,73 %", "por_que": "==Más cargamentos de GNL se desvían hacia Europa==, donde se paga prima, y los flujos noruegos se recuperan. Borra el salto del miércoles, aunque ==los almacenes (≈ 64 % frente al 83 % habitual) mantienen el riesgo invernal==.", "fuentes": [{"t": "Investing.com", "u": "https://www.investing.com/news/commodities-news/european-gas-slides-nearly-4-thinning-reserves-keep-winter-risk-alive-5063779"}, {"t": "piQ", "u": "https://piqmarkets.com/story/european-gas-price-falls-4-5-as-lng-cargoes-turn-toward-europe"}]},
-    {"activo": "Petróleo Brent", "cambio": "−2,5 % al cierre (92,94 $); −5,5 % en nuestra fuente nocturna (90,1 $)", "por_que": "==Cuarta semana seguida de aumento de inventarios en EE. UU.== (+3,3 millones de barriles) y recogida de beneficios tras tres días al alza: ==el mercado ya descontaba el riesgo de Ormuz== y no reaccionó a los nuevos ataques. La caída extra tras el cierre oficial no tiene una causa identificada.", "fuentes": [{"t": "Newsquawk", "u": "https://www.newsquawk.com/headlines/crude-wrap-wti-f7-settles-usd-263-lower-at-usd-8436bbl-brent-g7-settles-usd-239-lower-at-usd-9294bbl"}, {"t": "piQ", "u": "https://piqmarkets.com/story/brent-falls-2-19-to-93-24-as-us-crude-stockpiles-rise-a-fourth-week"}]},
-    {"activo": "Petróleo WTI", "cambio": "−3,09 % (84,3 $)", "por_que": "Los mismos inventarios de la EIA (Administración de Información Energética de EE. UU.), que pesan más sobre el crudo estadounidense."},
-    {"activo": "Bovespa (Brasil)", "cambio": "−1,11 %", "por_que": "Sin noticia concreta encontrada; ==la caída del petróleo pesa sobre Petrobras== y el índice sigue en racha negativa (−3,5 % en la semana)."},
-    {"activo": "Hang Seng (Hong Kong)", "cambio": "−0,87 %", "por_que": "==La investigación del Senado de EE. UU. sobre el desvío de chips a China== mantiene el riesgo de más restricciones a la tecnología china.", "fuentes": [{"t": "Business Standard", "u": "https://www.business-standard.com/amp/markets/news/asian-stocks-mixed-as-nvidia-inquiry-widens-japan-s-nikkei-gains-1-6-126120300314_1.html"}]},
-    {"activo": "FTSE MIB (Italia)", "cambio": "−0,66 %", "por_que": "==El peso de la banca, el sector más castigado del día en Europa==, tras subir con fuerza en las sesiones previas.", "fuentes": [{"t": "MLQ", "u": "https://mlq.ai/news/european-stocks-end-flat-as-banks-slide-and-chipmakers-rally/"}]},
-    {"activo": "IBEX 35 (España)", "cambio": "−0,29 % (19.590)", "por_que": "==Rompe cinco sesiones al alza por la banca y Telefónica==; Indra lideró las subidas con la Defensa.", "fuentes": [{"t": "Capital", "u": "https://capital.es/economia/mercados-e-inversion/el-ibex-35-cae-un-029-hasta-los-19-590-puntos-ante-los-riesgos-de-la-ia-para-el-cifrado/240484/"}]}
+   {
+    "isin": "LU0171304719",
+    "por_que": "Financieras globales: ==bancos de EE. UU. (Bank of America, Citigroup, Capital One, Synchrony) y europeos (UBS, BNP)==. Es el sector que pesó en el Dow y hundió al FTSE MIB y al Ibex. ==No encontramos una noticia concreta==; el dólar más fuerte (+0,27 %) incluso amortiguó la caída en euros."
+   },
+   {
+    "isin": "LU0976566819",
+    "por_que": "Europa emergente, muy cargada de bancos (Polonia, Hungría, Grecia, Turquía). ==Mismo patrón que la banca europea del día==, que cayó mientras el Stoxx 600 subía por Defensa."
+   },
+   {
+    "isin": "LU0106817157",
+    "por_que": "==La mitad de la cartera son bancos: OTP, PKO, Piraeus, Eurobank, National Bank of Greece, Alpha==. La venta de bancos en Europa se notó aquí con más fuerza (−1,46 %)."
+   },
+   {
+    "isin": "IE00BRS5SW33",
+    "por_que": "Infraestructura energética de EE. UU. (oleoductos, MLP), cubierta a euro. ==El petróleo cayó un 2,5–3 % por el aumento de inventarios en EE. UU.== y arrastró a las compañías de transporte de crudo y gas."
+   },
+   {
+    "isin": "LU1586951466",
+    "por_que": "Corea y Vietnam: el +3,3 % de Corea no compensó la parte vietnamita. ==Sin noticia concreta encontrada sobre Vietnam==; también puede ser un VL con desfase respecto al Kospi."
+   },
+   {
+    "isin": "LU1775966044",
+    "por_que": "China cubierta a euro: ==Hong Kong cedió un 0,9 %== en una sesión débil para la renta variable china, sin el impulso tecnológico que sí tuvieron Corea y Taiwán."
+   },
+   {
+    "isin": "LU1769942407",
+    "por_que": "Estilo valor en EE. UU. (método CROCI): ==se quedó fuera del rally tecnológico== y pesa en financieras y energía, los sectores débiles del día. El Dow (−0,2 %) y el Russell 2000 (−0,1 %) cuentan la misma historia."
+   },
+   {
+    "isin": "LU0326422176",
+    "por_que": "Petroleras integradas (ExxonMobil, Chevron, Shell, TotalEnergies), clase cubierta a euro. ==El Brent bajó un 2,5 % hasta 92,94 $ pese a los ataques en Ormuz==: el mercado pesó más el aumento de inventarios."
+   }
   ],
-  "drivers": [
-    {"tema": "Miedo cuántico y criptomonedas", "texto": "La NSA pidió a los operadores de redes sensibles ==acelerar la migración a cifrado resistente a ordenadores cuánticos==, tras hallazgos de laboratorios de IA que afectan a parte de la criptografía en uso. Bitcoin depende de firmas digitales que, en teoría, un ordenador cuántico potente podría falsificar. Aunque los expertos recuerdan que haría falta ==más de 1.200 cúbits corregidos de errores==, el temor y el apalancamiento provocaron la peor caída en meses. ==Ganaron la ciberseguridad, el oro y la plata==.", "fuentes": [{"t": "CoinDesk", "u": "https://www.coindesk.com/markets/2026/12/03/live-updates-bitcoin-nosedives-below-usd53-000-as-quantum-fears-grip-crypto"}, {"t": "TradingNEWS", "u": "https://www.tradingnews.com/news/wall-street-slips-as-bitcoin-crashes-on-quantum-warning-and-salesforce-sinks-10-sp-500-eyes-7500-usd"}]},
-    {"tema": "Reserva Federal (Fed) y empleo", "texto": "==Las peticiones de subsidio por desempleo bajaron a 181.000, mínimo desde 1969== (se esperaban 193.000). Un mercado laboral tan tenso sostiene ==la subida del 9 de diciembre (≈ 89 % descontada) y reabre la opción de medio punto (≈ 11 %)== si el informe de empleo del viernes sale fuerte.", "fuentes": [{"t": "Investing.com", "u": "https://investing.com/news/stock-market-news/us-stock-futures-fall-as-nvidia-faces-more-scrutiny-rate-hike-jitters-grow-5062959"}]},
-    {"tema": "Nvidia en el Senado", "texto": "Jensen Huang admitió ==fugas de sus chips hacia China a través de la cadena de suministro==, aunque defendió que la empresa cumple los controles. El comité le exige conservar documentos desde 2023 y amenaza con citar al secretario de Comercio. ==Nvidia −0,8 %; Hong Kong lo acusó más==.", "fuentes": [{"t": "investingLive", "u": "https://investinglive.com/stocks/nasdaq-leads-mixed-us-stock-close-as-nvidia-slips/"}]},
-    {"tema": "Energía: Ormuz descontado", "texto": "==Nuevos ataques a petroleros no bastaron para sostener el crudo==: con los inventarios de EE. UU. subiendo y la prima de riesgo ya en precio, el petróleo cayó. ==El gas cae por la llegada de GNL==, pero las reservas europeas siguen bajas.", "fuentes": [{"t": "piQ", "u": "https://piqmarkets.com/story/brent-falls-2-19-to-93-24-as-us-crude-stockpiles-rise-a-fourth-week"}]}
-  ],
-  "tipos": {
-    "texto": "==En EE. UU. los tipos terminaron casi planos tras un día de ida y vuelta==: el 10 años quedó en el 5,08 % (sin cambio), el 5 años en el 4,92 % (+0,4 pb) y el 30 años en el 5,42 % (−0,7 pb). Dos fuerzas se anularon. Al alza, ==el paro semanal en mínimos desde 1969 refuerza la subida de la Fed del día 9== y reavivó la idea de medio punto. A la baja, ==la huida a refugio por el desplome de bitcoin y la caída del petróleo== (menos inflación esperada) atrajeron compras de bonos. El dato oficial del 2 años de hoy aún no está en FRED (la base de datos de la Fed de San Luis); ==según la prensa cerró en torno al 4,85 %==, estable, a la espera del informe de empleo del viernes. ==La volatilidad de los bonos (índice MOVE) subió un 3,7 %==, reflejo de esa espera.\n\nEn la zona euro, el BCE aún no ha publicado la curva AAA de hoy (la del miércoles: 10 años al 3,35 % y 2 años al 3,09 %). Según la prensa, ==el Bund a 10 años bajó alrededor de 1 pb==, contagiado por el tono refugio. Pero ==los mensajes de Rehn y Stournaras, del Consejo del BCE, apuntan a una subida en diciembre==, lo que impide caídas mayores en el tramo corto. ==No hubo movimientos destacados en las primas de riesgo de Francia, Italia o España==, pese a que la banca italiana y española cayó en bolsa.",
-    "puntos": [
-      {"bono": "EE. UU. 10 años", "cambio": "0 pb (5,08 %)", "por_que": "Paro semanal muy bajo (presiona al alza) frente a ==compras de refugio por bitcoin y petróleo más barato== (presionan a la baja).", "fuentes": [{"t": "MarketScreener", "u": "https://www.marketscreener.com/news/treasuries-us-yields-down-slightly-while-investors-await-november-jobs-report-ce7851dddf8df421"}]},
-      {"bono": "EE. UU. 2 años", "cambio": "≈ 0 pb (≈ 4,85 %, prensa; FRED con retraso)", "por_que": "==Anclado por la subida de la Fed del día 9 casi descontada==; el mercado espera al empleo del viernes para decidir si habrá otra en enero."},
-      {"bono": "EE. UU. 30 años", "cambio": "−0,7 pb (5,42 %)", "por_que": "El petróleo a la baja reduce la inflación esperada a largo plazo, lo que ==alivia algo la prima por plazo=="},
-      {"bono": "Zona euro AAA 10 años (≈ Bund)", "cambio": "≈ −1 pb (prensa; dato BCE del día pendiente)", "por_que": "==Contagio del tono refugio== y gas más barato (menos inflación esperada), compensado por el BCE inclinado a subir.", "fuentes": [{"t": "Investing.com", "u": "https://www.investing.com/news/commodities-news/european-gas-slides-nearly-4-thinning-reserves-keep-winter-risk-alive-5063779"}]},
-      {"bono": "Zona euro AAA 2 años", "cambio": "sin dato del día (miércoles: 3,09 %, +1,6 pb)", "por_que": "==Los consejeros del BCE dan por probable la subida del 17 de diciembre==, lo que sostiene el tramo corto."},
-      {"bono": "Diferenciales Francia, Italia y España", "cambio": "sin cambios relevantes", "por_que": "No hubo noticias políticas ni fiscales; ==la caída de la banca no se trasladó a la deuda=="}
-    ],
-    "fuentes": [
-      {"t": "MarketScreener", "u": "https://www.marketscreener.com/news/treasuries-us-yields-down-slightly-while-investors-await-november-jobs-report-ce7851dddf8df421"},
-      {"t": "Investing.com", "u": "https://investing.com/news/stock-market-news/us-stock-futures-fall-as-nvidia-faces-more-scrutiny-rate-hike-jitters-grow-5062959"}
-    ]
+  "por_clase": [
+   {
+    "clase": "Renta variable",
+    "texto": "Mediana +0,42 % (527 fondos): Japón y Asia tecnológica arriba; financieras, energía, China y Europa emergente abajo."
+   },
+   {
+    "clase": "Renta fija",
+    "texto": "Mediana +0,09 % (354 fondos): poco movimiento, coherente con unos tipos planos en EE. UU. y una ligera bajada del Bund."
+   }
+  ]
+ },
+ "agenda": [
+  {
+   "fecha": "2026-12-04",
+   "evento": "Informe de empleo de noviembre en EE. UU. (previsión ≈ +90.000; paro 4,1 %)",
+   "por_que_importa": "==Un dato fuerte podría llevar a la Fed a subir medio punto== el día 9 y empujar el 10 años por encima del 5,1 %."
   },
-  "fondos": {"texto": "", "suben": [], "bajan": []},
-  "agenda": [
-    {"fecha": "2026-12-04", "evento": "Informe de empleo de noviembre en EE. UU. (previsión ≈ +90.000; paro 4,1 %)", "por_que_importa": "==Un dato fuerte podría llevar a la Fed a subir medio punto== el día 9 y empujar el 10 años por encima del 5,1 %."},
-    {"fecha": "2026-12-09", "evento": "Reunión de la Fed", "por_que_importa": "Subida de un cuarto de punto (a 4,00–4,25 %) descontada al ≈ 89 %; importarán las proyecciones para 2027."},
-    {"fecha": "2026-12-10", "evento": "Plazo del Senado para que Nvidia confirme la conservación de documentos", "por_que_importa": "Puede volver a mover a Nvidia y a los chips asiáticos expuestos a China."},
-    {"fecha": "2026-12-17", "evento": "Reunión del BCE con nuevas proyecciones y comparecencia del secretario de Comercio en el Senado", "por_que_importa": "==Subida casi segura al 2,75 %==; la clave es si deja la puerta abierta a más en 2027."}
-  ],
-  "glosario": [
-    {"sigla": "NSA", "def": "National Security Agency: Agencia de Seguridad Nacional de EE. UU., responsable de la criptografía del Gobierno."},
-    {"sigla": "IA", "def": "Inteligencia artificial."},
-    {"sigla": "Criptografía poscuántica", "def": "Métodos de cifrado diseñados para resistir ataques de futuros ordenadores cuánticos."},
-    {"sigla": "Fed", "def": "Reserva Federal, el banco central de EE. UU."},
-    {"sigla": "BCE", "def": "Banco Central Europeo."},
-    {"sigla": "TIR", "def": "Tasa interna de rentabilidad: lo que rinde un bono si se mantiene hasta el vencimiento."},
-    {"sigla": "pb", "def": "Punto básico: una centésima de punto porcentual (0,01 %)."},
-    {"sigla": "FRED", "def": "Federal Reserve Economic Data: base de datos de la Fed de San Luis."},
-    {"sigla": "MOVE", "def": "Merrill Lynch Option Volatility Estimate: índice de volatilidad esperada de los bonos de EE. UU."},
-    {"sigla": "VIX", "def": "Índice de volatilidad esperada del S&P 500 («índice del miedo»)."},
-    {"sigla": "TTF", "def": "Title Transfer Facility: mercado de referencia del gas natural en Europa (Países Bajos)."},
-    {"sigla": "GNL", "def": "Gas natural licuado, transportado en barcos metaneros."},
-    {"sigla": "EIA", "def": "Energy Information Administration: Administración de Información Energética de EE. UU."},
-    {"sigla": "Brent / WTI", "def": "Petróleos de referencia de Europa (mar del Norte) y de EE. UU. (West Texas Intermediate)."},
-    {"sigla": "Bund", "def": "Bono del Estado alemán, referencia de la zona euro."},
-    {"sigla": "Liquidación", "def": "Cierre forzoso de una posición apalancada cuando las pérdidas agotan la garantía."}
-  ],
-  "generado": "2026-12-03T23:30"
+  {
+   "fecha": "2026-12-09",
+   "evento": "Reunión de la Fed",
+   "por_que_importa": "Subida de un cuarto de punto (a 4,00–4,25 %) descontada al ≈ 89 %; importarán las proyecciones para 2027."
+  },
+  {
+   "fecha": "2026-12-10",
+   "evento": "Plazo del Senado para que Nvidia confirme la conservación de documentos",
+   "por_que_importa": "Puede volver a mover a Nvidia y a los chips asiáticos expuestos a China."
+  },
+  {
+   "fecha": "2026-12-17",
+   "evento": "Reunión del BCE con nuevas proyecciones y comparecencia del secretario de Comercio en el Senado",
+   "por_que_importa": "==Subida casi segura al 2,75 %==; la clave es si deja la puerta abierta a más en 2027."
+  }
+ ],
+ "glosario": [
+  {
+   "sigla": "NSA",
+   "def": "National Security Agency: Agencia de Seguridad Nacional de EE. UU., responsable de la criptografía del Gobierno."
+  },
+  {
+   "sigla": "IA",
+   "def": "Inteligencia artificial."
+  },
+  {
+   "sigla": "Criptografía poscuántica",
+   "def": "Métodos de cifrado diseñados para resistir ataques de futuros ordenadores cuánticos."
+  },
+  {
+   "sigla": "Fed",
+   "def": "Reserva Federal, el banco central de EE. UU."
+  },
+  {
+   "sigla": "BCE",
+   "def": "Banco Central Europeo."
+  },
+  {
+   "sigla": "TIR",
+   "def": "Tasa interna de rentabilidad: lo que rinde un bono si se mantiene hasta el vencimiento."
+  },
+  {
+   "sigla": "pb",
+   "def": "Punto básico: una centésima de punto porcentual (0,01 %)."
+  },
+  {
+   "sigla": "FRED",
+   "def": "Federal Reserve Economic Data: base de datos de la Fed de San Luis."
+  },
+  {
+   "sigla": "MOVE",
+   "def": "Merrill Lynch Option Volatility Estimate: índice de volatilidad esperada de los bonos de EE. UU."
+  },
+  {
+   "sigla": "VIX",
+   "def": "Índice de volatilidad esperada del S&P 500 («índice del miedo»)."
+  },
+  {
+   "sigla": "TTF",
+   "def": "Title Transfer Facility: mercado de referencia del gas natural en Europa (Países Bajos)."
+  },
+  {
+   "sigla": "GNL",
+   "def": "Gas natural licuado, transportado en barcos metaneros."
+  },
+  {
+   "sigla": "EIA",
+   "def": "Energy Information Administration: Administración de Información Energética de EE. UU."
+  },
+  {
+   "sigla": "Brent / WTI",
+   "def": "Petróleos de referencia de Europa (mar del Norte) y de EE. UU. (West Texas Intermediate)."
+  },
+  {
+   "sigla": "Bund",
+   "def": "Bono del Estado alemán, referencia de la zona euro."
+  },
+  {
+   "sigla": "Liquidación",
+   "def": "Cierre forzoso de una posición apalancada cuando las pérdidas agotan la garantía."
+  }
+ ],
+ "generado": "2026-12-04T09:41"
 }
