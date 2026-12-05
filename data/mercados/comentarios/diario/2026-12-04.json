@@ -1,33 +1,23 @@
 {
  "periodo": "diario",
  "clave": "2026-12-04",
- "fase": "mercado",
+ "fase": "completo",
  "titulo": "Golpe a la IA: OpenAI no llega a sus ventas, Nvidia se retrasa y el Nasdaq cae un 2,6 %",
- "resumen": "Viernes de castigo para todo lo ligado a la inteligencia artificial (IA). ==El Wall Street Journal publicó que OpenAI cerró noviembre unos 20 % por debajo de su objetivo interno de ingresos==: un ritmo anualizado de unos 50.000 millones $, plano desde hace dos meses. El mecanismo es directo: ==si el mayor cliente de la IA vende menos, se pone en duda el gasto en centros de datos== que sostiene a Nvidia, a los fabricantes de memoria y a los equipos de chips. A eso se sumó que ==Nvidia no presentó a tiempo su informe trimestral (10-Q)==, con rumores de una investigación contable de la SEC (Securities and Exchange Commission, el supervisor bursátil de EE. UU.). Nvidia se dejó cerca de un 8 %, ==el Nasdaq 100 un 2,6 %== y el S&P 500 un 1,5 %; el Dow (−0,8 %) y el Russell 2000 de pequeñas compañías (−0,2 %) aguantaron mejor porque pesan menos en tecnología. El VIX saltó un 17 %, hasta 21,7.\n\nAsia lo sufrió primero: el informe salió durante su sesión y giró una apertura alcista. ==El Kospi coreano se hundió un 4,7 % con Samsung y SK Hynix cayendo más de un 6 %==, el Taiex taiwanés un 2,6 % y el Nikkei un 2,6 % (SoftBank, gran inversor en OpenAI, −7 %), lo que rompió rachas de seis y siete sesiones al alza. Europa, con poca tecnología, quedó casi plana: ASML, Infineon y STMicro cayeron un 3–4 %, pero ==el dinero rotó a defensivos== (salud y consumo básico: AstraZeneca, Unilever, Nestlé). Por eso el DAX (+0,4 %), el FTSE 100 (+0,5 %) y el SMI (+0,3 %) subieron, mientras el IBEX cedió un 0,6 % y el Euro Stoxx 50 un 0,3 %. En la semana, todas las grandes bolsas europeas suman (+1,8 % a +2,6 %).\n\nEl otro protagonista fue ==el empleo de EE. UU.: −6.000 puestos en noviembre frente a +90.000 esperados==, aunque el paro bajó al 4,0 %. Un mercado laboral que se enfría resta presión a la Reserva Federal (Fed): ==los bonos subieron y el 10 años bajó 5 pb, hasta el 5,02 %==, pero la subida de un cuarto de punto del día 9 sigue descontada al 92–95 %. El oro (+1,2 %) y la plata (+1,0 %) se beneficiaron de tipos más bajos y de la búsqueda de refugio; el petróleo cayó un 1,6 % (Brent 91,5 $) porque menos empleo significa menos demanda y los inventarios de EE. UU. suben. ==Bitcoin se desplomó otro 9 %, por debajo de 48.000 $== (mínimo desde febrero de 2024): siguió el miedo cuántico de ayer, sumado a la caída de la IA y a salidas de los ETF (fondos cotizados).",
+ "resumen": "Viernes de castigo para todo lo ligado a la inteligencia artificial (IA). ==El Wall Street Journal publicó que OpenAI cerró noviembre unos 20 % por debajo de su objetivo interno de ingresos==: un ritmo anualizado de unos 50.000 millones $, plano desde hace dos meses. El mecanismo es directo: ==si el mayor cliente de la IA vende menos, se pone en duda el gasto en centros de datos== que sostiene a Nvidia, a los fabricantes de memoria y a los equipos de chips. A eso se sumó que ==Nvidia no presentó a tiempo su informe trimestral (10-Q)==, con rumores de una investigación contable de la SEC (Securities and Exchange Commission, el supervisor bursátil de EE. UU.). Nvidia se dejó cerca de un 8 %, ==el Nasdaq 100 un 2,6 %== y el S&P 500 un 1,5 %; el Dow (−0,8 %) y el Russell 2000 de pequeñas compañías (−0,2 %) aguantaron mejor porque pesan menos en tecnología. El VIX saltó un 17 %, hasta 21,7.\n\nAsia lo sufrió primero: el informe salió durante su sesión y giró una apertura alcista. ==El Kospi coreano se hundió un 5,0 % con Samsung y SK Hynix cayendo más de un 6 %==, el Taiex taiwanés un 2,6 % y el Nikkei un 2,7 % (SoftBank, gran inversor en OpenAI, −7 %), lo que rompió rachas de seis y siete sesiones al alza. Europa, con poca tecnología, quedó casi plana: ASML, Infineon y STMicro cayeron un 3–4 %, pero ==el dinero rotó a defensivos== (salud y consumo básico: AstraZeneca, Unilever, Nestlé). Por eso el DAX (+0,4 %), el FTSE 100 (+0,5 %) y el SMI (+0,3 %) subieron, mientras el IBEX cedió un 0,6 % y el Euro Stoxx 50 un 0,3 %. En la semana, todas las grandes bolsas europeas suman (+1,8 % a +2,6 %).\n\nEl otro protagonista fue ==el empleo de EE. UU.: −6.000 puestos en noviembre frente a +90.000 esperados==, aunque el paro bajó al 4,0 %. Un mercado laboral que se enfría resta presión a la Reserva Federal (Fed): ==los bonos subieron y el 10 años bajó 5 pb, hasta el 5,02 %==, pero la subida de un cuarto de punto del día 9 sigue descontada al 92–95 %. El oro se benefició de tipos más bajos y de la búsqueda de refugio (+0,3 % en el cierre oficial, 3.783 $, y más arriba en la negociación posterior), mientras la plata se tomó un respiro (−0,5 %) tras subir casi un 6 % en la semana; el petróleo cayó un 1,4 % (Brent 91,6 $) porque menos empleo significa menos demanda y los inventarios de EE. UU. suben. ==Bitcoin se desplomó otro 9 %, por debajo de 48.000 $== (mínimo desde febrero de 2024): siguió el miedo cuántico de ayer, sumado a la caída de la IA y a salidas de los ETF (fondos cotizados).\n\nEn los fondos (valores liquidativos del viernes), ==la foto es la misma: pierden tecnología, IA y Asia ligada a los chips (−2,6 % a −3,7 %)== y ganan las mineras de oro, la salud, la alimentación y el medio ambiente. ==La mediana de renta variable cae un 0,43 % y la de renta fija sube un 0,08 %==, gracias a la bajada de los tipos.",
  "claves": [
   "==OpenAI va un 20 % por debajo de su objetivo de ingresos==: el mercado duda del retorno del gasto en IA.",
   "Nvidia (≈ −8 %) no entregó su 10-Q a tiempo; el Nasdaq 100 cae un 2,6 % y el VIX sube a 21,7.",
-  "Asia, la más expuesta a chips: ==Kospi −4,7 %==, Taiex −2,6 %, Nikkei −2,6 %.",
+  "Asia, la más expuesta a chips: ==Kospi −5,0 %==, Taiex −2,6 %, Nikkei −2,7 %.",
   "Europa casi plana: rotación de chips a defensivos; DAX +0,4 %, IBEX −0,6 %.",
   "==Empleo de EE. UU. negativo (−6.000)==: bajan los tipos, pero la subida de la Fed del día 9 sigue casi segura.",
-  "Bitcoin −9 % (< 48.000 $; −20 % en la semana); el oro sube un 1,2 %."
+  "Bitcoin −9 % (< 48.000 $; −20 % en la semana); el oro sube un 0,3 % (+3,9 % en la semana).",
+  "Fondos: ==caen tecnología, IA y Asia (hasta −3,7 %)==; suben mineras de oro, salud, alimentación y bonos euro a largo plazo."
  ],
  "suben": [
   {
    "activo": "Oro",
-   "cambio": "+1,2 % (3.816 $)",
-   "por_que": "==El mal dato de empleo bajó los tipos reales==, y el oro, que no paga cupón, gana atractivo cuando el bono rinde menos. La caída de las bolsas añadió demanda de refugio. +4,9 % en la semana.",
-   "fuentes": [
-    {
-     "t": "FXStreet",
-     "u": "https://fxstreet.com/news/gold-rallies-as-us-payrolls-shrink-fed-hawkish-bets-unchanged-202612041727"
-    }
-   ]
-  },
-  {
-   "activo": "Plata",
-   "cambio": "+1,0 %",
-   "por_que": "Mismo impulso que el oro (tipos y refugio); acumula un +7,5 % en la semana.",
+   "cambio": "+0,3 % (3.783 $, cierre oficial)",
+   "por_que": "==El mal dato de empleo bajó los tipos reales==, y el oro, que no paga cupón, gana atractivo cuando el bono rinde menos. La caída de las bolsas añadió demanda de refugio. Cerró con poca subida en la sesión oficial, pero siguió al alza después; +3,9 % en la semana.",
    "fuentes": [
     {
      "t": "FXStreet",
@@ -63,18 +53,18 @@
   },
   {
    "activo": "Sensex (India)",
-   "cambio": "+0,9 %",
+   "cambio": "+0,5 %",
    "por_que": "Mercado poco ligado a la cadena de suministro de chips; cerró antes del informe de empleo y sin contagio de la venta tecnológica coreana. Sin noticia concreta encontrada.",
    "fuentes": []
   },
   {
-   "activo": "Trigo",
-   "cambio": "+3,8 %",
-   "por_que": "Sin noticia concreta encontrada para el salto; el mercado sigue pendiente de las alteraciones en el mar Negro, frente a la presión de las grandes cosechas de Australia y Argentina.",
+   "activo": "SMI (Suiza)",
+   "cambio": "+0,3 %",
+   "por_que": "Índice dominado por salud (Novartis, Roche) y consumo básico (Nestlé): ==el dinero que salió de los chips buscó negocios estables==.",
    "fuentes": [
     {
-     "t": "Hectare Trading",
-     "u": "https://www.wearehectare.com/news/grain-market-update-20261204"
+     "t": "BigGo Finance",
+     "u": "https://finance.biggo.com/news/40828ef3-ba6b-4260-8227-cc202fd76a4b"
     }
    ]
   },
@@ -88,6 +78,12 @@
      "u": "https://www.tradingandinvestmentnews.co.uk/us-payrolls-november-fed-hike-still-expected/"
     }
    ]
+  },
+  {
+   "activo": "Dólar frente al euro",
+   "cambio": "+0,24 % (EUR/USD 1,0801)",
+   "por_que": "El cambio oficial del BCE se fija a las 14:15, ==antes del dato de empleo==: recogió la búsqueda de refugio de la mañana. Tras el dato el dólar cedió algo (índice DXY −0,1 %). Ese +0,24 % se suma a las clases de fondos en dólares sin cubrir.",
+   "fuentes": []
   }
  ],
  "bajan": [
@@ -108,7 +104,7 @@
   },
   {
    "activo": "Kospi (Corea)",
-   "cambio": "−4,7 %",
+   "cambio": "−5,0 %",
    "por_que": "==Samsung y SK Hynix (memoria para IA) cayeron más de un 6 %== tras el informe sobre OpenAI; venía de +12 % en seis sesiones, así que también hubo recogida de beneficios.",
    "fuentes": [
     {
@@ -123,7 +119,7 @@
   },
   {
    "activo": "Nikkei 225 (Japón)",
-   "cambio": "−2,6 %",
+   "cambio": "−2,7 %",
    "por_que": "SoftBank (−7 %), gran accionista de OpenAI, y las de equipos de chips arrastraron al índice, que pierde los 60.000 puntos.",
    "fuentes": [
     {
@@ -179,8 +175,8 @@
   },
   {
    "activo": "Petróleo Brent",
-   "cambio": "−1,6 % (91,5 $)",
-   "por_que": "La pérdida de empleo apunta a menos consumo de combustible y ==los inventarios de EE. UU. siguen subiendo==; las tensiones con Irán limitaron la caída. −4,2 % en la semana.",
+   "cambio": "−1,4 % (91,6 $)",
+   "por_que": "La pérdida de empleo apunta a menos consumo de combustible y ==los inventarios de EE. UU. siguen subiendo==; las tensiones con Irán limitaron la caída. −4,0 % en la semana, en buena parte por el cambio de contrato del lunes.",
    "fuentes": [
     {
      "t": "EnergyNow",
@@ -350,9 +346,85 @@
   ]
  },
  "fondos": {
-  "texto": "",
-  "suben": [],
-  "bajan": []
+  "texto": "==Los fondos repiten el viernes de mercado: cae todo lo ligado a la IA y gana lo defensivo==. Con 1.162 fondos con valor liquidativo (VL) del día 4 (282 de Bankinter y 880 de IronIA; aún ninguno de ABANCA), ==la mediana de renta variable baja un 0,43 %==, la de mixtos un 0,16 % y la de alternativos un 0,08 %, mientras ==la renta fija sube un 0,08 %== por la bajada de las TIR (tasas internas de rentabilidad) tras el mal dato de empleo; los monetarios, planos (+0,02 %).\n\nAbajo, ==los 20 peores son todos de bolsa: tecnología, IA y robótica, crecimiento de EE. UU. y Asia/emergentes cargados de Samsung, SK Hynix y TSMC==. Varios son clases cubiertas a euros (H): ==su caída es la de las acciones, sin el pequeño colchón del dólar== (+0,24 % frente al euro en el cambio del BCE), que sí suavizó las clases en euros sin cubrir. Arriba mandan ==las mineras de oro y metales preciosos (+2,0 % a +2,7 %), salud y biotecnología, alimentación, medio ambiente y los bonos euro a muy largo plazo== (+1,25 %). Hay tres subidas llamativas que conviene leer con cautela: ==dos fondos «value» y de calidad de EE. UU. ganan más de un 2 % en un día en que el S&P 500 cayó un 1,5 %== y un fondo de Vietnam y Corea sube pese al −5 % del Kospi (ver detalle).",
+  "suben": [
+   {
+    "isin": "LU1128910137",
+    "por_que": "Mineras de oro y plata. ==Las mineras amplifican el movimiento del metal==: con costes casi fijos, cada dólar más de oro es margen. El oro subió tras el mal dato de empleo (tipos reales más bajos) y siguió al alza después del cierre oficial; acumula +11 % en la semana. Disponible en IronIA."
+   },
+   {
+    "isin": "LU1769942407",
+    "por_que": "Bolsa «value» de EE. UU. elegida con la métrica CROCI (rentabilidad sobre capital invertido). Estas carteras pesan poco en tecnología y mucho en salud y consumo, ==que subieron por la rotación del día==. Aun así, ==un +2,4 % con el Dow a −0,8 % es mucho==: no tenemos su cartera para confirmarlo; puede haber un ajuste de VL. Clase en euros sin cubrir. Disponible en IronIA."
+   },
+   {
+    "isin": "LU2735360435",
+    "por_que": "Bolsa de EE. UU. con criterios de sostenibilidad (Calvert). ==En euros gana un 2,09 %, en dólares un 1,84 %: la diferencia (0,25 puntos) es el dólar==. Subir casi un 2 % en dólares el día que el S&P 500 cayó un 1,5 % es raro; sin cartera disponible, ==lo tomamos como dato a vigilar==. Disponible en IronIA."
+   },
+   {
+    "isin": "LU1923361049",
+    "por_que": "Recursos naturales con mucho peso en metales preciosos y mineras: ==mismo motor que el oro== (tipos más bajos y refugio). Disponible en IronIA."
+   },
+   {
+    "isin": "LU1586951466",
+    "por_que": "Bolsa de Vietnam (con algo de Corea). Vietnam está poco ligado a los chips de IA. ==Con el Kospi a −5 %, su subida sugiere que su VL aún recoge el jueves== (Corea +3,3 %) o que pesa poco Corea; no hemos encontrado el cierre vietnamita del día. Disponible en IronIA."
+   },
+   {
+    "isin": "AT0000A03N37",
+    "por_que": "Empresas medioambientales: infraestructura sostenible (HA Sustainable), solar (First Solar), redes eléctricas (ABB, Schneider), eólica (Vestas) y agua. ==Son negocios intensivos en capital: cuando bajan los tipos, su financiación se abarata y sus flujos futuros valen más==. Sin noticia concreta del sector. La clase I01 de IronIA (AT0000A2KVW5) y la R01 (AT0000A2BYG1) suben lo mismo. Disponible en Bankinter."
+   },
+   {
+    "isin": "LU0366534344",
+    "por_que": "Cadena alimentaria: Deere, Ecolab, Danone, Mowi, Symrise. ==Consumo básico y defensivo: el refugio del día dentro de la bolsa==, igual que Nestlé o Unilever en Europa. Disponible en Bankinter."
+   },
+   {
+    "isin": "IE00B246KL88",
+    "por_que": "Deuda pública euro a más de 20 años. ==Con una duración de unos 18–20 años, cada bajada de 6 pb en la TIR sube el precio alrededor de un 1,2 %==: es justo lo que hizo el Bund (−6,5 pb) por el contagio de EE. UU. y el refugio. Disponible en IronIA."
+   }
+  ],
+  "bajan": [
+   {
+    "isin": "LU1861559471",
+    "por_que": "Versión del ARK «innovación disruptiva»: suele llevar Tesla, plataformas cripto (Coinbase, Robinhood) y biotecnología de alto crecimiento. ==Sufre a la vez la caída de la IA y el desplome de bitcoin (−9 %)==, que golpea a sus acciones ligadas a las criptomonedas. Disponible en IronIA."
+   },
+   {
+    "isin": "LU1861216510",
+    "por_que": "Tecnología de nueva generación: ==Lumentum, Nvidia, Micron, SanDisk, AMD== (89 % en tecnología, 18 % en Asia emergente). Es el corazón de lo que castigó el informe sobre OpenAI. ==Clase cubierta a euro: cae como sus acciones==. Venía de ganar un 13,6 % en la semana. Disponible en Bankinter."
+   },
+   {
+    "isin": "LU0252218424",
+    "por_que": "Tecnología global (AllianceBernstein) con fuerte peso en semiconductores y grandes tecnológicas: ==Nvidia (≈ −8 %) y el resto de chips==. Disponible en IronIA."
+   },
+   {
+    "isin": "LU1951200481",
+    "por_que": "Temático de IA y robótica: ==si se duda del retorno del gasto en IA, este es el primer fondo que lo nota==. Disponible en IronIA."
+   },
+   {
+    "isin": "LU1602119973",
+    "por_que": "Tecnología global con ==Nvidia (9,8 %), TSMC, AMD, Samsung, Broadcom y SK Hynix==: suma la caída de EE. UU. y la de Corea y Taiwán. Clase cubierta a euro (Ah): sin colchón de divisa. Disponible en Bankinter."
+   },
+   {
+    "isin": "LU1881514423",
+    "por_que": "Tecnología (Fidelity), cargada de semiconductores y software: ==el sector fue el peor del S&P 500 (≈ −3,8 %)==. Disponible en IronIA."
+   },
+   {
+    "isin": "LU1822773716",
+    "por_que": "Tecnología mundial con ==Nvidia, Microsoft, Apple, Broadcom, TSMC, AMD, Samsung, Lam Research==. Clase cubierta a euro: refleja la caída íntegra. Disponible en Bankinter."
+   },
+   {
+    "isin": "LU2585238228",
+    "por_que": "Acciones A de China continental. ==Shanghái bajó un 1,2 %== por el contagio de la venta tecnológica asiática y las tensiones comerciales con EE. UU.; el fondo, más cargado de tecnología y crecimiento que el índice, cae más. Disponible en IronIA."
+   }
+  ],
+  "por_clase": [
+   {
+    "clase": "Renta variable",
+    "texto": "Mediana −0,43 % (607 fondos). Tecnología, IA y Asia abajo; oro, salud, alimentación y medio ambiente arriba."
+   },
+   {
+    "clase": "Renta fija",
+    "texto": "Mediana +0,08 % (389). ==Ganan los plazos largos== por la bajada de las TIR en EE. UU. y Europa."
+   }
+  ]
  },
  "agenda": [
   {
@@ -424,7 +496,19 @@
   {
    "sigla": "BTP",
    "def": "Buoni del Tesoro Poliennali: bonos del Tesoro italiano."
+  },
+  {
+   "sigla": "VL",
+   "def": "Valor liquidativo: precio de una participación del fondo, calculado una vez al día."
+  },
+  {
+   "sigla": "Clase cubierta (H)",
+   "def": "Clase de un fondo que neutraliza el efecto de la divisa: refleja solo el movimiento de los activos."
+  },
+  {
+   "sigla": "CROCI",
+   "def": "Cash Return On Capital Invested: rentabilidad del capital invertido, métrica de DWS para elegir acciones baratas."
   }
  ],
- "generado": "2026-12-04T23:25"
+ "generado": "2026-12-05T09:43"
 }

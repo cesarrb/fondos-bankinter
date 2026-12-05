@@ -1,0 +1,536 @@
+{
+ "periodo": "semanal",
+ "clave": "2026-12-04",
+ "inicio": "2026-11-30",
+ "fin": "2026-12-04",
+ "fase": "completo",
+ "titulo": "Semana de ida y vuelta en la IA: Wall Street plano, Kospi +6,6 %, oro +4 % y bitcoin −20 %",
+ "resumen": "Tras la mejor semana desde abril de 2025, ==Wall Street terminó exactamente donde empezó: S&P 500 −0,01 % (7.297) y Dow plano==, con el Nasdaq 100 (+0,6 %) y el Russell 2000 (+0,8 %) algo arriba. Pero por dentro hubo de todo. De lunes a jueves mandó la inteligencia artificial (IA): ==la alianza de Nvidia con Cerebras== (martes) y el tirón de las memorias (jueves) llevaron al Nasdaq 100 cerca de un +3 % semanal. ==El viernes lo borró casi todo==: el Wall Street Journal publicó que ==OpenAI va un 20 % por debajo de su objetivo de ingresos== y Nvidia no entregó a tiempo su informe trimestral (10-Q). El Nasdaq 100 cayó un 2,6 % ese día. El miedo bajó en el conjunto de la semana (VIX de 23,8 a 21,7), pero rebotó con fuerza el viernes.\n\n==Europa fue la mejor región: Stoxx 600 +2,0 %==, con seis sesiones seguidas al alza de lunes a jueves. Ganaron el FTSE 100 (+2,6 %, récord el miércoles), el CAC (+2,35 %, ==Airbus +6,4 % por las entregas de noviembre==), el SMI (+2,0 %) y el DAX (+1,9 %). Tiene poca tecnología, así que el viernes ==el dinero que salió de los chips se refugió en su salud y su consumo básico==. ==El Ibex se quedó atrás (+0,4 %)==: la mayoría de PP y Vox del domingo ya estaba descontada, y la banca y Grifols (−9 % el miércoles) restaron.\n\nEn Asia, ==el Kospi coreano ganó un 6,6 %== pese a hundirse un 5 % el viernes: el lunes subió un 6,2 % cuando Seúl empezó a inyectar su fondo estatal de estabilización, y los chips de memoria hicieron el resto. Taiwán sumó un 4,2 % y el Nikkei un 2,1 % (tocó los 60.000 puntos). ==Hong Kong (−1,9 %) acusó las tensiones comerciales con EE. UU.== y ==Brasil (−3,6 %) devolvió parte del salto de la semana anterior== al no detallar el futuro ministro de Hacienda, Luiz Carlos Trabuco, su plan fiscal.\n\nLos datos de EE. UU. se contradijeron: ofertas de empleo en máximos desde 2024 (martes), paro semanal en mínimos desde 1969 (jueves) y luego ==−6.000 empleos en noviembre== (viernes). Pese a todo, ==la subida de la Reserva Federal (Fed) del 9 de diciembre sigue descontada al 92–95 %==, y los tipos cortos suben en la semana. Fuera de la bolsa: ==bitcoin se desplomó un 20 % (de 59.900 a 47.900 $)== por el miedo a que la computación cuántica rompa su criptografía; el oro (+3,9 %) y la plata (+5,8 %) actuaron de refugio; ==el dólar ganó un 1,4 % frente al euro== (1,0801), apoyado en una Fed que sigue subiendo, y el petróleo bajó pese a los ataques en Ormuz, frenado por los inventarios de EE. UU.",
+ "claves": [
+  "==Wall Street plano en la semana (S&P 500 −0,01 %)==: la IA subió de lunes a jueves y el viernes OpenAI y el 10-Q de Nvidia lo borraron.",
+  "==Europa, la mejor región (Stoxx 600 +2,0 %)==: Airbus, Defensa y, el viernes, salud y consumo; el Ibex solo +0,4 %.",
+  "==Kospi +6,6 %== por el fondo de estabilización de Seúl y las memorias; Taiwán +4,2 %; Brasil −3,6 % y Hong Kong −1,9 %.",
+  "==Tipos cortos de EE. UU. al alza (2 años +17 pb)==: la subida de la Fed del 9 de diciembre sigue al 92–95 % pese al empleo negativo.",
+  "==Bitcoin −20 %== por el miedo cuántico; ==oro +3,9 % y plata +5,8 %== como refugio; dólar +1,4 % frente al euro.",
+  "Fondos: ==mineras de oro (hasta +19,5 %), ciberseguridad (+12 % a +18 %) y energía limpia arriba==; Brasil y Latinoamérica, abajo (−3 % a −5 %)."
+ ],
+ "suben": [
+  {
+   "activo": "Kospi (Corea)",
+   "cambio": "+6,6 %",
+   "por_que": "==El fondo estatal de estabilización (10,76 billones de wones) empezó a comprar el lunes (+6,2 %)== y las memorias (SK Hynix, Samsung) siguieron al alza hasta el jueves; el viernes cedió un 5 % por OpenAI.",
+   "fuentes": [
+    {
+     "t": "The Korea Times",
+     "u": "https://www.koreatimes.co.kr/economy/20261127/kospi-surges-over-4-kosdaq-gains-top-8-on-hopes-for-market-stabilization-fund"
+    },
+    {
+     "t": "Coin Edition",
+     "u": "https://coinedition.com/asia-market-recap-kospi-and-taiwan-lead-as-chip-buyers-return/"
+    }
+   ]
+  },
+  {
+   "activo": "Plata",
+   "cambio": "+5,8 %",
+   "por_que": "Refugio frente al desplome de las criptomonedas y, el viernes, tipos más bajos; además, ==tiene demanda industrial (solar, electrónica)== que amplifica los movimientos del oro.",
+   "fuentes": [
+    {
+     "t": "FXStreet",
+     "u": "https://fxstreet.com/news/gold-rallies-as-us-payrolls-shrink-fed-hawkish-bets-unchanged-202612041727"
+    }
+   ]
+  },
+  {
+   "activo": "Taiex (Taiwán)",
+   "cambio": "+4,2 %",
+   "por_que": "TSMC y la cadena de servidores de IA, al alza con la alianza Nvidia–Cerebras; ==el viernes devolvió un 2,6 %==.",
+   "fuentes": [
+    {
+     "t": "Coin Edition",
+     "u": "https://coinedition.com/asia-market-recap-kospi-and-taiwan-lead-as-chip-buyers-return/"
+    }
+   ]
+  },
+  {
+   "activo": "Oro",
+   "cambio": "+3,9 % (3.783 $)",
+   "por_que": "==Refugio frente al miedo cuántico de bitcoin (jueves) y la caída de la IA (viernes)==, y tipos reales más bajos tras el empleo; lo frenó un dólar más fuerte a principios de semana.",
+   "fuentes": [
+    {
+     "t": "FXStreet",
+     "u": "https://fxstreet.com/news/gold-rallies-as-us-payrolls-shrink-fed-hawkish-bets-unchanged-202612041727"
+    }
+   ]
+  },
+  {
+   "activo": "FTSE 100 (Reino Unido)",
+   "cambio": "+2,6 %",
+   "por_que": "Récord histórico el miércoles. ==Lleno de defensivos (AstraZeneca, Unilever) y mineras, casi sin chips==: el índice ideal para una semana que acabó huyendo de la IA.",
+   "fuentes": [
+    {
+     "t": "El Folio",
+     "u": "https://elfolio.es/bolsa-hoy-2-diciembre-2026/"
+    }
+   ]
+  },
+  {
+   "activo": "CAC 40 (Francia)",
+   "cambio": "+2,35 %",
+   "por_que": "==Airbus (+6,4 % el miércoles) por unas ~90 entregas en noviembre== y la Defensa (Thales); sin sobresaltos en la deuda francesa.",
+   "fuentes": [
+    {
+     "t": "BFM Bourse",
+     "u": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-catapulte-par-airbus-le-cac-40-se-reconcilie-avec-les-8300-points-1174856.html"
+    },
+    {
+     "t": "El Folio",
+     "u": "https://elfolio.es/bolsa-hoy-2-diciembre-2026/"
+    }
+   ]
+  },
+  {
+   "activo": "Nikkei 225 (Japón)",
+   "cambio": "+2,1 %",
+   "por_que": "Primer cierre por encima de 60.000 puntos el lunes; SoftBank subió con la IA y ==cayó un 7 % el viernes por su apuesta en OpenAI==.",
+   "fuentes": [
+    {
+     "t": "The Korea Times",
+     "u": "https://www.koreatimes.co.kr/economy/20261127/kospi-surges-over-4-kosdaq-gains-top-8-on-hopes-for-market-stabilization-fund"
+    },
+    {
+     "t": "Coin Edition",
+     "u": "https://coinedition.com/asia-market-recap-kospi-and-taiwan-lead-as-chip-buyers-return/"
+    }
+   ]
+  },
+  {
+   "activo": "Dólar frente al euro",
+   "cambio": "+1,4 % (EUR/USD de 1,0957 a 1,0801)",
+   "por_que": "==La Fed sigue subiendo y los datos de empleo de principios de semana fueron fuertes==; el BCE también sube, pero el diferencial de tipos favorece al dólar. Ayuda a las clases de fondos en dólares sin cubrir.",
+   "fuentes": [
+    {
+     "t": "BLS (JOLTS)",
+     "u": "https://www.bls.gov/news.release/jolts.htm"
+    },
+    {
+     "t": "uCapital (ISM)",
+     "u": "https://ucapital.com/en/news/macro/us-ism-manufacturing-pmi-november-55-4-6b0ee753c884248cf7d0029f"
+    }
+   ]
+  }
+ ],
+ "bajan": [
+  {
+   "activo": "Bitcoin",
+   "cambio": "−19,9 % (≈ 47.900 $)",
+   "por_que": "==Aviso de la NSA para acelerar la criptografía poscuántica (jueves)==: el mercado temió que las firmas de las carteras puedan romperse antes de lo previsto. Liquidaciones de posiciones apalancadas, salidas de los ETF y la caída de la IA lo agravaron.",
+   "fuentes": [
+    {
+     "t": "CoinDesk",
+     "u": "https://www.coindesk.com/markets/2026/12/03/live-updates-bitcoin-nosedives-below-usd53-000-as-quantum-fears-grip-crypto"
+    },
+    {
+     "t": "TradingNEWS",
+     "u": "https://www.tradingnews.com/news/wall-street-slips-as-bitcoin-crashes-on-quantum-warning-and-salesforce-sinks-10-sp-500-eyes-7500-usd"
+    },
+    {
+     "t": "CoinMarketCap",
+     "u": "https://coinmarketcap.com/academy/article/bitcoin-price-below-50k-quantum-ai-selloff"
+    }
+   ]
+  },
+  {
+   "activo": "Petróleo Brent",
+   "cambio": "−4,0 % (91,6 $)",
+   "por_que": "==Buena parte es el cambio de contrato del lunes== (de enero a febrero, más barato): el WTI quedó plano (+0,1 %). Los ataques en Ormuz empujaron al alza, pero ==los inventarios de EE. UU. subieron por cuarta semana== y el empleo débil del viernes resta demanda.",
+   "fuentes": [
+    {
+     "t": "House of Saud",
+     "u": "https://houseofsaud.com/opec-november-quota-deferral/"
+    },
+    {
+     "t": "Oilprice.com",
+     "u": "https://oilprice.com/Latest-Energy-News/World-News/Brent-Tops-96-as-Iran-Reports-Two-More-Tanker-Mine-Strikes.html"
+    }
+   ]
+  },
+  {
+   "activo": "Bovespa (Brasil)",
+   "cambio": "−3,6 %",
+   "por_que": "Recogida de beneficios tras el +6 % del jueves anterior por el nombramiento de Trabuco, y ==dudas porque aún no ha concretado su plan fiscal==.",
+   "fuentes": [
+    {
+     "t": "InfoMoney",
+     "u": "https://www.infomoney.com.br/mercados/ibovespa-primeiro-pregao-dezembro-2026-fala-trabuco/"
+    },
+    {
+     "t": "Jornal do Comércio",
+     "u": "https://www.jornaldocomercio.com/economia/2026/12/1272458-sem-detalhes-sobre-agenda-fiscal-ibovespa-cede-com-realizacao-de-lucros.html"
+    }
+   ]
+  },
+  {
+   "activo": "Gas natural europeo (TTF)",
+   "cambio": "−3,6 %",
+   "por_que": "Ida y vuelta: subió con Ormuz, pero ==el jueves se desplomó un 6,7 % por la llegada de más barcos de gas natural licuado (GNL)==.",
+   "fuentes": [
+    {
+     "t": "Investing.com (Reuters)",
+     "u": "https://investing.com/news/commodities-news/oil-prices-extend-gains-on-shipping-attacks-in-strait-of-hormuz-5060200"
+    },
+    {
+     "t": "piQ",
+     "u": "https://piqmarkets.com/story/brent-falls-2-19-to-93-24-as-us-crude-stockpiles-rise-a-fourth-week"
+    }
+   ]
+  },
+  {
+   "activo": "Hang Seng (Hong Kong)",
+   "cambio": "−1,9 %",
+   "por_que": "==Tensiones comerciales con EE. UU.== y el contagio de la venta de chips del viernes; Shanghái apenas sumó un 0,3 %.",
+   "fuentes": []
+  },
+  {
+   "activo": "Bonos de EE. UU. a 2 años (precio)",
+   "cambio": "TIR +17 pb (4,86 %, dato del jueves)",
+   "por_que": "==Subida de la Fed del 9 de diciembre casi segura y más probabilidad de otra en enero== tras las ofertas de empleo y el paro semanal; el viernes se moderó con el empleo negativo.",
+   "fuentes": [
+    {
+     "t": "BLS (JOLTS)",
+     "u": "https://www.bls.gov/news.release/jolts.htm"
+    },
+    {
+     "t": "uCapital (ISM)",
+     "u": "https://ucapital.com/en/news/macro/us-ism-manufacturing-pmi-november-55-4-6b0ee753c884248cf7d0029f"
+    }
+   ]
+  }
+ ],
+ "drivers": [
+  {
+   "tema": "Inteligencia artificial (IA): de la euforia a la duda",
+   "texto": "La semana empezó con ==la alianza Nvidia–Cerebras para inferencia== (Cerebras +20–26 %) y siguió con el tirón de las memorias (SanDisk, Micron, AMD). Terminó con la pregunta que el mercado más teme: ==si OpenAI vende menos de lo previsto, ¿quién paga el gasto en centros de datos?== Por eso el viernes cayeron a la vez Nvidia, Samsung, SK Hynix, SoftBank, el uranio y los fondos de tecnología.",
+   "fuentes": [
+    {
+     "t": "CTV News",
+     "u": "https://ctvnews.ca/sci-tech/article/cerebras-shares-surge-on-nvidia-tie-up-to-speed-up-ai-agents"
+    },
+    {
+     "t": "TipRanks",
+     "u": "https://www.tipranks.com/news/stocks-close-lower-as-nvidias-problems-mount-and-openais-growth-stalls"
+    }
+   ]
+  },
+  {
+   "tema": "Nvidia bajo la lupa",
+   "texto": "Comparecencia de su consejero delegado en el Senado por el desvío de chips a China (jueves) y, el viernes, ==su 10-Q no apareció a tiempo en el registro de la SEC (Securities and Exchange Commission)==, con rumores de revisión contable. Mientras no se aclare, ==cualquier noticia de Nvidia mueve a toda la cadena de chips asiática==.",
+   "fuentes": [
+    {
+     "t": "VLSI",
+     "u": "https://www.vlsi.kr/en/nvidia-10q-deadline-missed-7-facts-en/"
+    }
+   ]
+  },
+  {
+   "tema": "Reserva Federal (Fed): datos mixtos, subida intacta",
+   "texto": "==Ofertas de empleo en máximos desde 2024 y paro semanal en mínimos desde 1969== afianzaron la subida del 9 de diciembre. El empleo de noviembre (−6.000) restó fuerza a nuevas subidas en 2027, pero ==no a la de diciembre (92–95 %)==, porque la inflación sigue alta.",
+   "fuentes": [
+    {
+     "t": "BLS (JOLTS)",
+     "u": "https://www.bls.gov/news.release/jolts.htm"
+    },
+    {
+     "t": "BigGo Finance",
+     "u": "https://finance.biggo.com/news/e60e64ba-c58e-4480-8130-5d2047c02df8"
+    }
+   ]
+  },
+  {
+   "tema": "Bitcoin y el riesgo cuántico",
+   "texto": "==El aviso de la NSA (Agencia de Seguridad Nacional de EE. UU.)== sobre la criptografía poscuántica desató ventas, liquidaciones apalancadas y salidas de los ETF. La amenaza no es inmediata, pero ==el mercado descuenta el riesgo antes de que exista la solución== (los desarrolladores prometen propuestas para enero). A cambio, la ciberseguridad fue la gran ganadora.",
+   "fuentes": [
+    {
+     "t": "CoinDesk",
+     "u": "https://www.coindesk.com/markets/2026/12/03/live-updates-bitcoin-nosedives-below-usd53-000-as-quantum-fears-grip-crypto"
+    },
+    {
+     "t": "TradingNEWS",
+     "u": "https://www.tradingnews.com/news/wall-street-slips-as-bitcoin-crashes-on-quantum-warning-and-salesforce-sinks-10-sp-500-eyes-7500-usd"
+    },
+    {
+     "t": "CoinMarketCap",
+     "u": "https://coinmarketcap.com/academy/article/bitcoin-price-below-50k-quantum-ai-selloff"
+    }
+   ]
+  },
+  {
+   "tema": "Rotación hacia Europa y los defensivos",
+   "texto": "Con la tecnología bajo sospecha, ==el dinero buscó negocios estables y baratos==: salud, consumo básico, Defensa y aeronáutica. Europa, con poca tecnología, fue la gran beneficiada; el Ibex, con mucha banca, se quedó atrás.",
+   "fuentes": [
+    {
+     "t": "BFM Bourse",
+     "u": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-catapulte-par-airbus-le-cac-40-se-reconcilie-avec-les-8300-points-1174856.html"
+    }
+   ]
+  }
+ ],
+ "tipos": {
+  "texto": "En EE. UU. ==la curva se aplanó: el 2 años subió 17 pb (4,86 %, último dato del jueves), el 5 años 11 pb, el 10 años 9 pb (5,02 %) y el 30 años 5 pb==. El tramo corto sube más porque es el que refleja la Fed: ==unos datos de empleo fuertes de martes a jueves dieron por segura la subida del día 9 y elevaron la de enero==. El largo subió menos porque ==el petróleo bajó (menos inflación esperada)== y, el viernes, el empleo negativo y la caída de la bolsa llevaron dinero a los bonos (−5 pb en el 10 años ese día). El 10 años volvió por encima del 5 % el martes y ahí sigue. ==El diferencial del high yield (bonos de alto rendimiento) se estrechó 20 pb== hasta el jueves: apetito por el riesgo crediticio pese a todo.\n\nEn la zona euro, ==la curva AAA del Banco Central Europeo (BCE) estaba plana en la semana hasta el jueves== (10 años 3,31 %, 2 años +3 pb a 3,04 %): la inflación de noviembre bajó al 3,7 %, pero ==sigue lejos del 2 % y no cambia la subida del 17 de diciembre==. El viernes, según la prensa, ==el Bund a 10 años bajó unos 6,5 pb (≈ 3,23 %)== por contagio de EE. UU. y el refugio, y encadena su tercera semana de bajadas de TIR. ==La prima de riesgo española se estrechó a ≈ 54 pb tras las elecciones== (con un repunte el martes que se deshizo); la italiana terminó cerca de 100 pb y Francia no tuvo sobresaltos.",
+  "puntos": [
+   {
+    "bono": "EE. UU. 2 años",
+    "cambio": "+17 pb (4,86 %, al jueves)",
+    "por_que": "==Subida de la Fed del 9 de diciembre casi segura y más opciones de otra en enero== tras JOLTS (ofertas de empleo) y paro semanal; el viernes, el dato de empleo apunta a una bajada.",
+    "fuentes": [
+     {
+      "t": "BLS (JOLTS)",
+      "u": "https://www.bls.gov/news.release/jolts.htm"
+     },
+     {
+      "t": "uCapital (ISM)",
+      "u": "https://ucapital.com/en/news/macro/us-ism-manufacturing-pmi-november-55-4-6b0ee753c884248cf7d0029f"
+     }
+    ]
+   },
+   {
+    "bono": "EE. UU. 10 años",
+    "cambio": "+9 pb (5,02 %)",
+    "por_que": "Subió con los datos y el petróleo de principios de semana; ==el viernes recuperó 5 pb por el empleo y el refugio==. La prima por plazo y el déficit lo mantienen sobre el 5 %.",
+    "fuentes": [
+     {
+      "t": "Trading and Investment News",
+      "u": "https://www.tradingandinvestmentnews.co.uk/us-payrolls-november-fed-hike-still-expected/"
+     }
+    ]
+   },
+   {
+    "bono": "EE. UU. 30 años",
+    "cambio": "+5 pb (5,38 %)",
+    "por_que": "El que menos sube: la Fed afecta más a los plazos cortos y la caída del petróleo contiene la inflación a largo plazo.",
+    "fuentes": []
+   },
+   {
+    "bono": "Zona euro AAA 10 años (≈ Bund)",
+    "cambio": "≈ 0 pb hasta el jueves (3,31 %); Bund ≈ −6,5 pb el viernes (prensa)",
+    "por_que": "Inflación a la baja (3,7 %) frente a un BCE que sube el día 17; ==el viernes pesó el contagio de los bonos de EE. UU.==",
+    "fuentes": [
+     {
+      "t": "Investing.com",
+      "u": "https://uk.investing.com/news/forex-news/german-bunds-rally-toward-3rd-weekly-gain-on-ai-selloff-payrolls-caution-5018359"
+     },
+     {
+      "t": "Investing.com",
+      "u": "https://es.investing.com/news/economic-indicators/la-inflacion-de-la-eurozona-se-desacelera-al-37-en-noviembre-la-subyacente-baja-al-24-3947717"
+     }
+    ]
+   },
+   {
+    "bono": "Diferencial España–Alemania",
+    "cambio": "≈ 54 pb (−2 pb aprox.)",
+    "por_que": "==Una mayoría clara en las generales reduce la prima por incertidumbre política==; repuntó el martes por recogida de beneficios y volvió a estrecharse.",
+    "fuentes": [
+     {
+      "t": "Bolsamanía",
+      "u": "https://bolsamania.com/noticias/cronica-ibex/ibex-europa-subidas-triunfo-pp-vox-espana--24317394.html"
+     }
+    ]
+   },
+   {
+    "bono": "Diferencial Italia–Alemania",
+    "cambio": "≈ 100 pb (estable)",
+    "por_que": "Sin noticias propias; el BTP acompañó al Bund.",
+    "fuentes": [
+     {
+      "t": "Investing.com",
+      "u": "https://uk.investing.com/news/forex-news/german-bunds-rally-toward-3rd-weekly-gain-on-ai-selloff-payrolls-caution-5018359"
+     }
+    ]
+   }
+  ],
+  "fuentes": [
+   {
+    "t": "BLS (JOLTS)",
+    "u": "https://www.bls.gov/news.release/jolts.htm"
+   },
+   {
+    "t": "BigGo Finance",
+    "u": "https://finance.biggo.com/news/e60e64ba-c58e-4480-8130-5d2047c02df8"
+   },
+   {
+    "t": "Investing.com",
+    "u": "https://uk.investing.com/news/forex-news/german-bunds-rally-toward-3rd-weekly-gain-on-ai-selloff-payrolls-caution-5018359"
+   }
+  ]
+ },
+ "fondos": {
+  "texto": "Con 3.458 fondos (1.298 de Bankinter, 2.051 de IronIA y 109 de ABANCA), ==la renta variable sube un 2,44 % de mediana==, mixtos +1,04 %, alternativos +0,36 %, renta fija +0,15 % y monetarios +0,05 %; materias primas e inmobiliario, +1,65 %. ==La bolsa en fondos supera al S&P 500 (plano)== por dos motivos: muchos invierten en Europa y Asia (+2 % a +7 %), y ==las clases en dólares sin cubrir suman el +1,4 % del dólar==.\n\nArriba, cuatro grupos: ==mineras de oro y metales preciosos (+11 % a +19,5 %)==, que amplifican el +3,9 % del oro; ==ciberseguridad (+12 % a +18 %), la gran beneficiada del susto cuántico==; tecnología de nueva generación y memorias (+13,6 % pese al −3,5 % del viernes); y ==energía inteligente y limpia (+12 % a +13 %)==, entre redes ópticas para IA, solar y equipos eléctricos. Abajo, ==casi todo es Brasil y Latinoamérica (−3 % a −5,3 %)==, por el −3,6 % del Bovespa. En las clases en dólares la caída en euros es menor (−3,0 % frente a −4,4 % en dólares) gracias a la divisa.",
+  "suben": [
+   {
+    "isin": "LU0273159177",
+    "por_que": "Mineras de oro: Newmont, Agnico Eagle, AngloGold, Gold Fields. ==Con costes casi fijos, un +3,9 % del oro se convierte en mucho más beneficio==: de ahí el +19,5 %. Disponible en Bankinter y ABANCA."
+   },
+   {
+    "isin": "LU2286300988",
+    "por_que": "Ciberseguridad pura: Rubrik, CrowdStrike, Palo Alto, Netskope, Cloudflare. ==El aviso de la NSA sobre criptografía poscuántica es negocio para ellas==: si hay que renovar el cifrado, ellas lo venden. Disponible en Bankinter."
+   },
+   {
+    "isin": "LU1345291485",
+    "por_que": "Temático de tecnología. No tenemos su cartera, pero ==su +14 % encaja con el tirón de semiconductores y memorias de lunes a jueves==. Disponible en IronIA."
+   },
+   {
+    "isin": "LU1861216510",
+    "por_que": "Lumentum, Nvidia, Micron, SanDisk, AMD: ==lo más beneficiado por la alianza Nvidia–Cerebras y el rally de las memorias==. Clase cubierta a euro: todo es subida de las acciones. Disponible en Bankinter."
+   },
+   {
+    "isin": "IE0006TUI4G7",
+    "por_que": "Pese al nombre, ==su cartera es sobre todo redes ópticas y chips de potencia (Corning, Marvell, Coherent, Lumentum)==: la infraestructura de los centros de datos de IA. Disponible en Bankinter."
+   },
+   {
+    "isin": "LU0823414635",
+    "por_que": "Energía limpia: Nextracker, First Solar, Cameco, Vertiv. ==Mezcla solar, nuclear y refrigeración de centros de datos==; se benefició de la demanda eléctrica de la IA y del gas caro de principios de semana. Disponible en Bankinter y ABANCA."
+   },
+   {
+    "isin": "LU0270904781",
+    "por_que": "Seguridad: Broadcom, Cisco, CrowdStrike, Palo Alto, Okta, Cloudflare. ==Mismo motor que la ciberseguridad pura==, algo diluido por los chips. Disponible en Bankinter."
+   },
+   {
+    "isin": "LU0336300933",
+    "por_que": "Emergentes con mucho peso en Corea y Taiwán: ==recoge el +6,6 % del Kospi y el +4,2 % del Taiex==, aunque el viernes cedió un 2,9 %. Disponible en IronIA."
+   }
+  ],
+  "bajan": [
+   {
+    "isin": "IE00BB7N4179",
+    "por_que": "Brasil (Petrobras, Axia, Bradesco, Nu, Embraer). ==Clase cubierta a euro: recoge la caída del Bovespa sin el colchón de la divisa==. Disponible en Bankinter y ABANCA."
+   },
+   {
+    "isin": "LU0616856935",
+    "por_que": "Brasil puro (B3, WEG, Axia, Embraer, Vale). ==Devuelve parte del +15 % de la semana anterior== por la recogida de beneficios y las dudas fiscales. Disponible en Bankinter."
+   },
+   {
+    "isin": "LU0248181363",
+    "por_que": "Latinoamérica con Brasil dominante (Petrobras, Itaú, Nu, Vale) y México (Banorte, Grupo México): ==Brasil arrastra al conjunto==. Disponible en Bankinter."
+   },
+   {
+    "isin": "LU0171289498",
+    "por_que": "Latinoamérica con más México (Banorte, Walmex, aeropuertos) y cobre (Southern Copper): ==cae algo menos que los de Brasil puro==. Disponible en Bankinter."
+   },
+   {
+    "isin": "LU0551369712",
+    "por_que": "Brasil (Itaú, Vale, Nu, Petrobras, Embraer, WEG): mismo motivo, el −3,6 % del Bovespa. Disponible en Bankinter."
+   },
+   {
+    "isin": "LU0592650328",
+    "por_que": "Latinoamérica (Petrobras, Itaúsa, Grupo México, Vale). ==Petrobras sufre además la caída del petróleo==. Disponible en Bankinter."
+   },
+   {
+    "isin": "ES0140074008",
+    "por_que": "Mixto flexible «value» global. ==No tenemos su cartera ni hemos encontrado una causa concreta==; un −3,3 % en una semana alcista apunta a posiciones muy concentradas o a coberturas. Disponible en IronIA."
+   },
+   {
+    "isin": "LU0492943443",
+    "por_que": "Latinoamérica en clase en dólares: ==−4,4 % en dólares, pero solo −3,0 % en euros porque el dólar subió un 1,4 %==. Disponible en IronIA."
+   }
+  ],
+  "por_clase": [
+   {
+    "clase": "Renta variable",
+    "texto": "Mediana +2,44 % (1.670 fondos). Oro, ciberseguridad, tecnología e infraestructura de IA arriba; Brasil y Latinoamérica abajo."
+   },
+   {
+    "clase": "Renta fija",
+    "texto": "Mediana +0,15 % (1.063). Los tipos cortos de EE. UU. subieron, pero el Bund bajó el viernes y el high yield se estrechó: semana casi plana."
+   },
+   {
+    "clase": "Mixtos",
+    "texto": "Mediana +1,04 % (451): la mitad de lo que hizo la bolsa, como cabe esperar."
+   }
+  ]
+ },
+ "agenda": [
+  {
+   "fecha": "2026-12-09",
+   "evento": "Reunión de la Fed",
+   "por_que_importa": "==Subida de un cuarto de punto (a 4,00–4,25 %) descontada al 92–95 %==; tras el mal dato de empleo, importará si las proyecciones rebajan las subidas de 2027."
+  },
+  {
+   "fecha": "2026-12-10",
+   "evento": "Plazo del Senado para que Nvidia confirme la conservación de documentos",
+   "por_que_importa": "Puede volver a mover a Nvidia y a los chips asiáticos."
+  },
+  {
+   "fecha": "2026-12-11",
+   "evento": "Fin aproximado del plazo extra de la SEC si Nvidia pide prórroga para su 10-Q (5 días hábiles)",
+   "por_que_importa": "==Si no lo presenta o anuncia correcciones, la presión sobre la IA puede aumentar==."
+  },
+  {
+   "fecha": "2026-12-17",
+   "evento": "Reunión del BCE con nuevas proyecciones",
+   "por_que_importa": "Subida casi segura al 2,75 %; la clave es si deja la puerta abierta a más en 2027."
+  }
+ ],
+ "glosario": [
+  {
+   "sigla": "IA",
+   "def": "Inteligencia artificial."
+  },
+  {
+   "sigla": "Fed",
+   "def": "Reserva Federal, el banco central de EE. UU."
+  },
+  {
+   "sigla": "BCE",
+   "def": "Banco Central Europeo."
+  },
+  {
+   "sigla": "SEC",
+   "def": "Securities and Exchange Commission: el supervisor de los mercados de valores de EE. UU."
+  },
+  {
+   "sigla": "10-Q",
+   "def": "Informe trimestral que las cotizadas de EE. UU. deben presentar a la SEC."
+  },
+  {
+   "sigla": "NSA",
+   "def": "National Security Agency: Agencia de Seguridad Nacional de EE. UU."
+  },
+  {
+   "sigla": "ETF",
+   "def": "Exchange-Traded Fund: fondo que cotiza en bolsa como una acción."
+  },
+  {
+   "sigla": "JOLTS",
+   "def": "Job Openings and Labor Turnover Survey: encuesta de ofertas de empleo de EE. UU."
+  },
+  {
+   "sigla": "TIR",
+   "def": "Tasa interna de rentabilidad: lo que rinde un bono hasta el vencimiento; sube cuando su precio baja."
+  },
+  {
+   "sigla": "pb",
+   "def": "Punto básico: 0,01 puntos porcentuales."
+  },
+  {
+   "sigla": "GNL",
+   "def": "Gas natural licuado, transportado en barco."
+  },
+  {
+   "sigla": "VIX",
+   "def": "Índice de volatilidad implícita del S&P 500 («índice del miedo»)."
+  },
+  {
+   "sigla": "BTP",
+   "def": "Buoni del Tesoro Poliennali: bonos del Tesoro italiano."
+  },
+  {
+   "sigla": "High yield",
+   "def": "Bonos de alto rendimiento, emitidos por empresas con peor calificación crediticia."
+  },
+  {
+   "sigla": "Clase cubierta (H)",
+   "def": "Clase de un fondo que neutraliza el efecto de la divisa."
+  }
+ ],
+ "generado": "2026-12-05T09:45"
+}
