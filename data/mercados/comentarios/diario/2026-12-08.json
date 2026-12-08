@@ -1,0 +1,437 @@
+{
+ "periodo": "diario",
+ "clave": "2026-12-08",
+ "fase": "mercado",
+ "titulo": "Wall Street rebota con la tecnología y Europa cede a un día de la subida de la Fed",
+ "resumen": "Tras dos días de castigo a la inteligencia artificial (IA), ==Wall Street compró lo que había caído==. ==El Nasdaq 100 subió un 0,9 %==, el S&P 500 un 0,5 % y el Dow Jones un 0,6 %, con el sector tecnológico al frente. No hubo una noticia que cambiara el diagnóstico: es ==recompra tras las caídas== del lunes (Nasdaq −1,6 %), con Nvidia todavía en el aire porque ==su informe trimestral (10-Q) vence el miércoles==. El rebote fue de las grandes: ==el Russell 2000 de pequeñas cayó un 0,3 %==, porque estas empresas se financian a tipo variable y sufren más con una Reserva Federal (Fed) que sube tipos. El VIX bajó un 6 %, hasta 21,8, y el freno vino de un ==déficit comercial récord en octubre (120.300 millones de $)==, inflado por importaciones de equipos para centros de datos.\n\nAsia ya había anticipado el giro. ==El Kospi coreano subió un 1,5 %== tras abrir con caídas de más del 2 %: compraron instituciones y empresas, sobre todo ==SK hynix con recompras de acciones propias==, mientras los extranjeros vendían. El Nikkei ganó un 0,5 % (SoftBank +7,5 %), Hong Kong y Shanghái alrededor de un 0,9 % y la India un 0,7 %. ==Taiwán apenas rebotó (+0,2 %)== tras desplomarse un 5,1 % el lunes: sigue en el centro de la revisión de Nvidia sobre envíos de chips controlados.\n\nEuropa hizo el camino contrario: ==abrió al alza y cerró en rojo==. El Stoxx 600 cedió un 0,3 % (tercera sesión de caídas), el CAC un 0,4 % y ==el IBEX un 0,5 %, hasta 19.400 puntos==, después de superar los 19.600 por la mañana: ==la banca, que tiraba del índice, se dio la vuelta== en la última hora. El motivo de fondo es el ==miedo a la subida de la Fed del miércoles== y a lo que diga para 2027; las dudas sobre Nvidia también pesaron en los chips europeos. Italia quedó plana y Suiza casi (−0,1 %).\n\nEn materias primas, ==el petróleo subió un 1 % (Brent 90,8 $)== por los ataques a petroleros y a un metanero catarí en el estrecho de Ormuz, que reavivan el miedo a cortes de suministro; el gas europeo rebotó por la misma razón. ==El cobre ganó un 2,2 %== y la plata un 1,3 %, con el mejor tono en China y el apetito por riesgo; el oro quedó plano (−0,1 %). El dólar subió ligeramente (euro −0,2 %, a 1,085 $). ==Los bonos del Tesoro no se movieron al cierre (10 años, 5,00 %)==: la subasta a 10 años tuvo buena demanda y frenó la subida de rentabilidades de la sesión.",
+ "claves": [
+  "==Rebote tecnológico en Wall Street==: Nasdaq 100 +0,9 %, S&P 500 +0,5 %, Dow +0,6 %; el Russell 2000 cae un 0,3 %.",
+  "Asia recompra chips: ==Kospi +1,5 % por las recompras de SK hynix==; Taiwán solo +0,2 % tras su −5,1 %.",
+  "==Europa se da la vuelta por la tarde==: Stoxx 600 −0,3 % e IBEX −0,5 % (19.400) al frenarse la banca; pesa la Fed.",
+  "==Brent +1 % (90,8 $) por ataques en Ormuz==; cobre +2,2 %, plata +1,3 % y oro plano.",
+  "Bonos quietos: ==10 años de EE. UU. en el 5,00 %==; la subasta (4,977 %) tuvo demanda superior a la media.",
+  "Mañana la Fed: ==subida de un cuarto de punto descontada al 94–95 %== y plazo del 10-Q de Nvidia."
+ ],
+ "suben": [
+  {
+   "activo": "Nasdaq 100",
+   "cambio": "+0,9 %",
+   "por_que": "==Recompra de tecnológicas tras dos días de ventas== por la revisión de Nvidia y la ruptura Tesla–SpaceX. No hay noticia nueva que despeje las dudas: es rebote técnico antes de la Fed. Nvidia siguió volátil (las fuentes no coinciden en su cierre) porque ==su 10-Q vence el miércoles==.",
+   "fuentes": [
+    {
+     "t": "Free Malaysia Today (Reuters)",
+     "u": "https://www.freemalaysiatoday.com/category/business/2026/12/09/wall-street-indexes-advance-as-tech-rebounds-ahead-of-fed-decision"
+    },
+    {
+     "t": "Yahoo Finance",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-gain-ai-102253814.html"
+    },
+    {
+     "t": "GazeWire",
+     "u": "https://gazewire.com/economy/capital-markets/wall-street-tech-rebound-runs-into-fed-decision-and-record-trade-gap"
+    }
+   ]
+  },
+  {
+   "activo": "S&P 500 / Dow Jones",
+   "cambio": "+0,5 % / +0,6 %",
+   "por_que": "Arrastrados por la tecnología, que es un tercio del índice. ==El déficit comercial récord de octubre== (120.300 millones de $, +15 %) limitó la subida: más importaciones restan al crecimiento del producto interior bruto (PIB) del trimestre.",
+   "fuentes": [
+    {
+     "t": "GazeWire",
+     "u": "https://gazewire.com/economy/capital-markets/wall-street-tech-rebound-runs-into-fed-decision-and-record-trade-gap"
+    },
+    {
+     "t": "RTTNews",
+     "u": "https://rttnews.com/story.aspx?Id=3721421"
+    }
+   ]
+  },
+  {
+   "activo": "Kospi (Corea)",
+   "cambio": "+1,5 %",
+   "por_que": "Abrió con un −2 % y se dio la vuelta: ==compraron instituciones y empresas (SK hynix recompra acciones propias)==, mientras los extranjeros vendían. SK hynix subió cerca de un 3 %. Las fuentes de prensa dan un +2 % al cierre local; nuestro dato (Yahoo) marca +1,5 %.",
+   "fuentes": [
+    {
+     "t": "The Korea Times",
+     "u": "https://www.koreatimes.co.kr/economy/20261208/kospi-rebounds-to-close-2-higher-on-institutional-corporate-buying"
+    },
+    {
+     "t": "Invezz",
+     "u": "https://invezz.com/news/2026/12/08/kospi-rebound-south-korea-stocks-foreign-selling-buybacks/"
+    }
+   ]
+  },
+  {
+   "activo": "Hong Kong / Shanghái",
+   "cambio": "+0,9 % / +0,8 %",
+   "por_que": "Contagio del rebote tecnológico en Asia, con SoftBank (+7,5 % en Tokio) al frente de los valores ligados a la IA. No encontré una noticia propia de China.",
+   "fuentes": [
+    {
+     "t": "Chip Dispatch",
+     "u": "https://chipdispatch.com/articles/softbank-soars-7-5-as-asian-chip-stocks-reverse-nvidia-led-slide"
+    }
+   ]
+  },
+  {
+   "activo": "Cobre",
+   "cambio": "+2,2 %",
+   "por_que": "==Recupera tras caer el lunes con la tecnología==: el cobre se usa masivamente en centros de datos y redes eléctricas, así que se mueve con el apetito por la IA y con el tono de China (su mayor comprador).",
+   "fuentes": [
+    {
+     "t": "Trading Economics",
+     "u": "https://tradingeconomics.com/commodity/copper"
+    }
+   ]
+  },
+  {
+   "activo": "Petróleo Brent",
+   "cambio": "+1,0 % (90,8 $)",
+   "por_que": "==Ataques a buques en el estrecho de Ormuz==, por donde pasa una quinta parte del crudo mundial, añaden una prima de riesgo de suministro. Compensa en parte la caída del lunes (−2,3 %) por la vuelta de las exportaciones de Oriente Medio.",
+   "fuentes": [
+    {
+     "t": "Trading Economics",
+     "u": "https://tradingeconomics.com/commodity/crude-oil"
+    },
+    {
+     "t": "CNBC",
+     "u": "https://cnbc.com/2026/12/07/wti-brent-oil-prices.html"
+    }
+   ]
+  },
+  {
+   "activo": "Trigo (Chicago)",
+   "cambio": "+5,1 %",
+   "por_que": "==Probable efecto del cambio de contrato== (de diciembre a marzo, que cotiza más caro), no una subida real: otras fuentes dan el trigo a la baja en el día. Lo tomamos con cautela.",
+   "fuentes": [
+    {
+     "t": "Trading Economics",
+     "u": "https://tradingeconomics.com/commodity/crude-oil"
+    }
+   ]
+  },
+  {
+   "activo": "Gas natural EE. UU. (Henry Hub)",
+   "cambio": "+3,5 %",
+   "por_que": "Sin noticia concreta localizada; el gas estadounidense sube cuando aumenta la demanda de exportación de gas natural licuado (GNL) hacia Europa, que vuelve a mirar a Ormuz.",
+   "fuentes": [
+    {
+     "t": "Longbridge",
+     "u": "https://longbridge.com/en/news/307320420"
+    }
+   ]
+  }
+ ],
+ "bajan": [
+  {
+   "activo": "IBEX 35",
+   "cambio": "−0,5 % (19.400)",
+   "por_que": "==Superó los 19.600 por la mañana y se giró en la última hora== al evaporarse las ganancias de la banca (Santander, BBVA y CaixaBank −0,2 %; Bankinter plano). La banca no tuvo noticia propia: pesó el ==temor a la Fed== y la recogida de beneficios.",
+   "fuentes": [
+    {
+     "t": "Estrategias de Inversión",
+     "u": "https://www.estrategiasdeinversion.com/actualidad/noticias/bolsa-espana/ibex-35-cierre-del-mercado-8-diciembre-2026-n-976905"
+    },
+    {
+     "t": "El Boletín",
+     "u": "https://www.elboletin.com/el-ibex-35-pierde-los-19-400-puntos-tras-evaporarse-las-ganancias-de-la-banca/"
+    }
+   ]
+  },
+  {
+   "activo": "CAC 40 / Stoxx 600",
+   "cambio": "−0,4 % / −0,3 %",
+   "por_que": "==Tercera sesión de caídas del Stoxx 600==. Europa no se sumó al rebote de Wall Street porque cerró antes de que se consolidara y por el miedo a que la Fed endurezca su mensaje para 2027; los fabricantes de chips siguieron presionados por Nvidia.",
+   "fuentes": [
+    {
+     "t": "El Boletín",
+     "u": "https://www.elboletin.com/las-bolsas-europeas-se-giran-a-la-baja-ante-el-temor-a-una-nueva-subida-de-tipos-de-la-fed/"
+    }
+   ]
+  },
+  {
+   "activo": "Russell 2000 (pequeñas EE. UU.)",
+   "cambio": "−0,3 %",
+   "por_que": "==Las pequeñas se quedan fuera del rebote==: tienen más deuda a tipo variable y dependen de la economía doméstica, así que una Fed que sube tipos les pesa más que a las grandes tecnológicas.",
+   "fuentes": [
+    {
+     "t": "Free Malaysia Today (Reuters)",
+     "u": "https://www.freemalaysiatoday.com/category/business/2026/12/09/wall-street-indexes-advance-as-tech-rebounds-ahead-of-fed-decision"
+    }
+   ]
+  },
+  {
+   "activo": "Bovespa (Brasil)",
+   "cambio": "−0,7 %",
+   "por_que": "Sin noticia concreta localizada; los emergentes con tipos altos sufren con un dólar firme y una Fed que sube.",
+   "fuentes": []
+  },
+  {
+   "activo": "VIX",
+   "cambio": "−6,2 % (21,8)",
+   "por_que": "==Baja la volatilidad esperada con el rebote==, aunque sigue por encima de 20: el mercado cubre el riesgo de la Fed, el IPC del jueves y el 10-Q de Nvidia.",
+   "fuentes": [
+    {
+     "t": "Yahoo Finance",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-gain-ai-102253814.html"
+    }
+   ]
+  },
+  {
+   "activo": "Euro / dólar",
+   "cambio": "−0,2 % (1,085 $)",
+   "por_que": "El dólar recupera algo tras su caída por el mal empleo del viernes: ==la subida de la Fed del miércoles mantiene el diferencial de tipos a favor del dólar==.",
+   "fuentes": [
+    {
+     "t": "CNBC",
+     "u": "https://www.cnbc.com/2026/12/08/treasury-yields-fed-rate-decision-december.html"
+    }
+   ]
+  }
+ ],
+ "drivers": [
+  {
+   "tema": "Rebote de la inteligencia artificial (IA)",
+   "texto": "Tras la nota de Nvidia al supervisor bursátil (SEC) sobre envíos de chips controlados en Taiwán y el retraso de su 10-Q, ==el mercado recompró las tecnológicas== en EE. UU., Corea y Japón. Es un rebote frágil: ==el miércoles vence el 10-Q y el jueves declara Jensen Huang== ante el Congreso. Taiwán, epicentro del problema, apenas rebotó.",
+   "fuentes": [
+    {
+     "t": "Free Malaysia Today (Reuters)",
+     "u": "https://www.freemalaysiatoday.com/category/business/2026/12/09/wall-street-indexes-advance-as-tech-rebounds-ahead-of-fed-decision"
+    },
+    {
+     "t": "Benzinga",
+     "u": "https://www.benzinga.com/markets/equities/26/12/63926426/stock-market-today-tesla-spacex-merger-talks-end-nvidia-10q"
+    },
+    {
+     "t": "Chip Dispatch",
+     "u": "https://chipdispatch.com/articles/softbank-soars-7-5-as-asian-chip-stocks-reverse-nvidia-led-slide"
+    }
+   ]
+  },
+  {
+   "tema": "Reserva Federal (Fed)",
+   "texto": "==La subida de un cuarto de punto del miércoles se da por hecha (94–95 % según CME FedWatch)==. Lo que pesa es qué dirá Warsh de 2027: si deja más subidas abiertas, sufren las bolsas europeas y las pequeñas compañías, que han caído en la víspera.",
+   "fuentes": [
+    {
+     "t": "CNBC",
+     "u": "https://www.cnbc.com/2026/12/08/treasury-yields-fed-rate-decision-december.html"
+    },
+    {
+     "t": "WOL",
+     "u": "https://www.wol.com/2026/12/07/treasury-yields-little-changed-ahead-of-fed-decision-key-auctions/"
+    }
+   ]
+  },
+  {
+   "tema": "Déficit comercial récord en EE. UU.",
+   "texto": "==El déficit de octubre subió un 15 %, hasta 120.300 millones de $==, por importaciones récord ligadas a la inversión en IA. Resta al crecimiento del trimestre y frenó la subida de la bolsa.",
+   "fuentes": [
+    {
+     "t": "GazeWire",
+     "u": "https://gazewire.com/economy/capital-markets/wall-street-tech-rebound-runs-into-fed-decision-and-record-trade-gap"
+    },
+    {
+     "t": "RTTNews",
+     "u": "https://rttnews.com/story.aspx?Id=3721421"
+    }
+   ]
+  },
+  {
+   "tema": "Estrecho de Ormuz",
+   "texto": "==Ataques a petroleros y a un metanero catarí== reactivan la prima de riesgo: el Brent sube un 1 % y el gas europeo rebota. Europa es vulnerable porque ==sus almacenes de gas están al 61 %, frente al 81 % habitual== en estas fechas.",
+   "fuentes": [
+    {
+     "t": "CNBC",
+     "u": "https://cnbc.com/2026/12/07/wti-brent-oil-prices.html"
+    },
+    {
+     "t": "Longbridge",
+     "u": "https://longbridge.com/en/news/307320420"
+    }
+   ]
+  }
+ ],
+ "tipos": {
+  "texto": "==La curva de EE. UU. terminó plana en el día==. El 10 años cerró en el 5,00 % (sin cambios en nuestro dato), el 5 años subió 1 pb (4,85 %) y el 30 años quedó en el 5,37 %. Durante la sesión el 10 años llegó a rozar el 5,03 % porque ==el rebote de la bolsa retiró dinero de los bonos refugio== y porque el mercado tenía que absorber 39.000 millones de $ en nueva deuda a 10 años. ==La subasta salió bien== (4,977 %, por debajo del nivel previo y con una demanda de 2,64 veces lo ofrecido), y eso devolvió la rentabilidad al 5 %. El 2 años, el más sensible a la Fed, aún no tiene dato oficial del día (FRED va con retraso); según la prensa ==rondó el 4,83 %, unos +4 pb==, porque ==la subida del miércoles está descontada al 94–95 %==.\n\nEn la zona euro, el dato del Banco Central Europeo (BCE) va un día atrasado: el lunes la curva AAA a 10 años bajó 1 pb (3,26 %) y la de 2 años otro (3,00 %). No encontré cifras fiables del Bund de hoy; la prensa lo sitúa estable en torno al 3,2 %, porque ==la subida del BCE del 17 de diciembre ya está en el precio== y el rebote del petróleo (más inflación esperada) compensa la caída de la bolsa europea. No localicé movimientos relevantes en las primas de riesgo de Francia, Italia o España.",
+  "puntos": [
+   {
+    "bono": "EE. UU. 10 años",
+    "cambio": "0 pb (5,00 %)",
+    "por_que": "==Subasta con demanda superior a la media== (4,977 %) que anuló la subida intradía causada por el rebote bursátil.",
+    "fuentes": [
+     {
+      "t": "RTTNews (subasta 10 años)",
+      "u": "https://www.rttnews.com/3721477/ten-year-note-auction-attracts-above-average-demand.aspx"
+     },
+     {
+      "t": "FX Broker Trust",
+      "u": "https://www.fxbrokertrust.com/insights/us-treasury-auctions-39bn-of-10year-notes-at-4977-high-yield"
+     },
+     {
+      "t": "CNBC",
+      "u": "https://www.cnbc.com/2026/12/08/treasury-yields-fed-rate-decision-december.html"
+     }
+    ]
+   },
+   {
+    "bono": "EE. UU. 2 años",
+    "cambio": "≈ +4 pb (≈ 4,83 %, prensa)",
+    "por_que": "Dato oficial pendiente (FRED). ==Refleja la subida de la Fed del miércoles==, descontada al 94–95 %.",
+    "fuentes": [
+     {
+      "t": "CNBC",
+      "u": "https://www.cnbc.com/2026/12/08/treasury-yields-fed-rate-decision-december.html"
+     },
+     {
+      "t": "WOL",
+      "u": "https://www.wol.com/2026/12/07/treasury-yields-little-changed-ahead-of-fed-decision-key-auctions/"
+     }
+    ]
+   },
+   {
+    "bono": "EE. UU. 30 años",
+    "cambio": "+0,1 pb (5,37 %)",
+    "por_que": "Quieto: la prima por plazo sigue alta por el déficit, pero hoy no hubo noticias fiscales nuevas.",
+    "fuentes": [
+     {
+      "t": "CNBC",
+      "u": "https://www.cnbc.com/2026/12/08/treasury-yields-fed-rate-decision-december.html"
+     }
+    ]
+   },
+   {
+    "bono": "Zona euro AAA 10 años (≈ Bund)",
+    "cambio": "−1 pb el lunes (3,26 %); hoy sin dato",
+    "por_que": "==Subida del BCE del 17 de diciembre ya descontada==; el petróleo al alza frena las caídas de rentabilidad.",
+    "fuentes": [
+     {
+      "t": "GazeWire",
+      "u": "https://gazewire.com/economy/macroeconomics/eurozone-bond-yields-hold-near-two-week-highs-as-ecb-december-hike-expectations-solidify"
+     },
+     {
+      "t": "Trading Economics",
+      "u": "https://tradingeconomics.com/germany/government-bond-yield"
+     }
+    ]
+   },
+   {
+    "bono": "Diferenciales Francia / Italia / España",
+    "cambio": "sin cambios relevantes localizados",
+    "por_que": "Día sin noticias políticas ni fiscales que movieran la periferia."
+   }
+  ],
+  "fuentes": [
+   {
+    "t": "CNBC",
+    "u": "https://www.cnbc.com/2026/12/08/treasury-yields-fed-rate-decision-december.html"
+   },
+   {
+    "t": "RTTNews (subasta 10 años)",
+    "u": "https://www.rttnews.com/3721477/ten-year-note-auction-attracts-above-average-demand.aspx"
+   },
+   {
+    "t": "GazeWire",
+    "u": "https://gazewire.com/economy/macroeconomics/eurozone-bond-yields-hold-near-two-week-highs-as-ecb-december-hike-expectations-solidify"
+   }
+  ]
+ },
+ "fondos": {
+  "texto": "",
+  "suben": [],
+  "bajan": []
+ },
+ "agenda": [
+  {
+   "fecha": "2026-12-09",
+   "evento": "Decisión de la Fed, proyecciones y rueda de prensa de Warsh",
+   "por_que_importa": "==Subida de un cuarto de punto descontada==; lo que moverá los mercados es si las proyecciones dejan más subidas para 2027."
+  },
+  {
+   "fecha": "2026-12-09",
+   "evento": "Plazo para que Nvidia presente su 10-Q",
+   "por_que_importa": "==Si no llega o trae correcciones contables, el rebote de los chips puede deshacerse==, sobre todo en Taiwán y Corea."
+  },
+  {
+   "fecha": "2026-12-10",
+   "evento": "IPC de noviembre en EE. UU.",
+   "por_que_importa": "Un dato blando apoyaría que esta subida sea la última y bajaría las rentabilidades de los bonos (sus precios subirían)."
+  },
+  {
+   "fecha": "2026-12-10",
+   "evento": "Declaración de Jensen Huang ante el Comité de Inteligencia de la Cámara de Representantes",
+   "por_que_importa": "Puede aclarar o agravar la revisión de envíos controlados a Taiwán."
+  },
+  {
+   "fecha": "2026-12-17",
+   "evento": "Reunión del BCE con nuevas proyecciones",
+   "por_que_importa": "Subida casi segura; importa si deja la puerta abierta a más en 2027 y cómo trata el repunte de la energía."
+  }
+ ],
+ "glosario": [
+  {
+   "sigla": "IA",
+   "def": "Inteligencia artificial."
+  },
+  {
+   "sigla": "Fed",
+   "def": "Reserva Federal: el banco central de EE. UU."
+  },
+  {
+   "sigla": "BCE",
+   "def": "Banco Central Europeo."
+  },
+  {
+   "sigla": "10-Q",
+   "def": "Informe financiero trimestral obligatorio que las cotizadas de EE. UU. presentan ante la SEC."
+  },
+  {
+   "sigla": "SEC",
+   "def": "Securities and Exchange Commission: el supervisor bursátil de EE. UU."
+  },
+  {
+   "sigla": "PIB",
+   "def": "Producto interior bruto: el valor de todo lo que produce un país."
+  },
+  {
+   "sigla": "IPC",
+   "def": "Índice de precios de consumo: mide la inflación."
+  },
+  {
+   "sigla": "TIR",
+   "def": "Tasa interna de rentabilidad: lo que rinde un bono si se mantiene hasta el vencimiento; sube cuando su precio baja."
+  },
+  {
+   "sigla": "pb",
+   "def": "Punto básico: una centésima de punto porcentual (0,01 %)."
+  },
+  {
+   "sigla": "VIX",
+   "def": "Índice de volatilidad esperada del S&P 500 («índice del miedo»)."
+  },
+  {
+   "sigla": "MOVE",
+   "def": "Índice de volatilidad esperada de los bonos del Tesoro de EE. UU."
+  },
+  {
+   "sigla": "GNL",
+   "def": "Gas natural licuado, transportado en buques metaneros."
+  },
+  {
+   "sigla": "TTF",
+   "def": "Title Transfer Facility: mercado de referencia del gas natural en Europa (Países Bajos)."
+  },
+  {
+   "sigla": "FRED",
+   "def": "Federal Reserve Economic Data: base de datos de la Fed de San Luis."
+  },
+  {
+   "sigla": "CME FedWatch",
+   "def": "Herramienta del grupo CME que calcula, con los futuros, la probabilidad de cada decisión de la Fed."
+  },
+  {
+   "sigla": "AAA",
+   "def": "Máxima calificación crediticia; la curva AAA del BCE agrupa la deuda de los países mejor calificados de la zona euro."
+  }
+ ],
+ "generado": "2026-12-08T23:10"
+}
