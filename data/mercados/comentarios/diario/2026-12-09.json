@@ -1,0 +1,391 @@
+{
+  "periodo": "diario",
+  "clave": "2026-12-09",
+  "fase": "mercado",
+  "titulo": "La Fed sube al 4,00–4,25 % y avisa de dos alzas más en 2027; los bonos se relajan",
+  "resumen": "La Reserva Federal (Fed) cumplió lo previsto: ==subió un cuarto de punto, hasta el 4,00–4,25 %, por unanimidad==. La sorpresa estuvo en las proyecciones: ==la mediana ya prevé dos subidas más en 2027==, cuando en septiembre no esperaba ninguna. Wall Street lo encajó a tirones: el S&P 500 y el Nasdaq llegaron a perder un 0,5 % mientras hablaba Kevin Warsh, presidente de la Fed, y ==lo recuperaron todo en la última media hora==. Cierre: S&P 500 plano (+0,01 %), Dow Jones plano, ==Nasdaq 100 +0,6 % y Russell 2000 +0,7 %==. La lectura del mercado: Warsh sube para enfriar, pero ==dijo vigilar bonos, divisas y materias primas, no la bolsa==, y el tono no asustó más de lo ya descontado. El VIX bajó un 5 %, hasta 20,7.\n\nEuropa cerró antes de la Fed y con subidas: ==el FTSE MIB italiano ganó un 1,4 %==, el DAX un 0,8 %, el CAC un 0,8 %, el Euro Stoxx 50 un 0,6 % y el IBEX un 0,35 % (19.467). ==Tiraron la banca y la defensa==: los bancos ganan con tipos más altos durante más tiempo (cobran más por sus préstamos), y en España Bankinter y BBVA subieron cerca de un 2 %. Suiza quedó plana y Londres subió un 0,2 %.\n\nAsia, en cambio, ==se protegió antes de la Fed==: Kospi −1,4 %, Nikkei −1,2 %, Taiex −0,9 % y Hong Kong −0,6 %. No encontramos una noticia concreta; pesan la espera por la Fed y ==la revisión de Nvidia sobre envíos de chips==, pendiente de su informe trimestral (10-Q) y de la comparecencia de Jensen Huang el jueves. Son los mercados más cargados de semiconductores.\n\nEn materias primas, ==metales y bitcoin rebotaron con la caída de las rentabilidades==: plata +4,3 %, cobre +2,7 %, oro +1,4 % y bitcoin +5,5 % (49.920 $). El dólar cedió (índice DXY −0,15 %; euro a 1,088 $). El petróleo WTI cayó un 0,35 % por ==un aumento de reservas en EE. UU. mayor de lo esperado==; el −3,2 % del Brent en nuestro dato ==no cuadra con la prensa== (cotizaba cerca de 91 $ por la mañana) y podría deberse a un cambio de contrato: lo revisaremos mañana.",
+  "claves": [
+    "==Fed: +25 pb, al 4,00–4,25 %==, unánime; segunda subida del ciclo tras la de septiembre.",
+    "==Las proyecciones dejan dos subidas más en 2027==: el mensaje más duro del día.",
+    "Wall Street recuperó en la última media hora; ==Nasdaq 100 +0,6 %==, S&P 500 plano.",
+    "==Bonos de EE. UU. a la baja en rentabilidad==: 10 años −7 pb (4,94 %); curva 2–10 la más plana en dos años.",
+    "Europa sube con la banca y la defensa; ==Italia +1,4 %==. Asia cae antes de la Fed.",
+    "Plata +4,3 %, cobre +2,7 % y bitcoin +5,5 % con ==rentabilidades y dólar a la baja=="
+  ],
+  "suben": [
+    {
+      "activo": "FTSE MIB (Italia)",
+      "cambio": "+1,38 %",
+      "por_que": "==Índice muy cargado de bancos==, que se benefician de tipos altos más tiempo; fue la plaza más alcista de Europa.",
+      "fuentes": [
+        {
+          "t": "Bolsa Digital",
+          "u": "https://bolsadigital.org/2026/12/09/las-bolsas-europeas-cierran-al-alza-impulsadas-por-la-banca-y-la-defensa/"
+        },
+        {
+          "t": "Herqles",
+          "u": "https://herqles.com/2026/12/09/analisis-mercados-9-de-diciembre-de-2026/"
+        }
+      ]
+    },
+    {
+      "activo": "DAX (Alemania)",
+      "cambio": "+0,84 %",
+      "por_que": "Banca y ==defensa== al frente, en una sesión de espera a la Fed sin datos que asustaran.",
+      "fuentes": [
+        {
+          "t": "Bolsa Digital",
+          "u": "https://bolsadigital.org/2026/12/09/las-bolsas-europeas-cierran-al-alza-impulsadas-por-la-banca-y-la-defensa/"
+        }
+      ]
+    },
+    {
+      "activo": "Nasdaq 100",
+      "cambio": "+0,60 %",
+      "por_que": "==Recuperó en la última media hora== la caída de −0,5 % durante la rueda de prensa; ayudó la bajada de rentabilidades, que sube el valor presente de beneficios futuros.",
+      "fuentes": [
+        {
+          "t": "CNBC (directo Fed)",
+          "u": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html"
+        },
+        {
+          "t": "Kiplinger",
+          "u": "https://www.kiplinger.com/investing/live/december-fed-meeting-2026-updates-and-commentary"
+        }
+      ]
+    },
+    {
+      "activo": "Russell 2000",
+      "cambio": "+0,68 %",
+      "por_que": "Las pequeñas, muy sensibles a la financiación, agradecieron que ==las rentabilidades bajaran pese a la subida==.",
+      "fuentes": [
+        {
+          "t": "Kiplinger",
+          "u": "https://www.kiplinger.com/investing/live/december-fed-meeting-2026-updates-and-commentary"
+        }
+      ]
+    },
+    {
+      "activo": "Plata",
+      "cambio": "+4,25 %",
+      "por_que": "==Rentabilidades reales y dólar a la baja== abaratan tener metales (no pagan intereses); la plata, más volátil, amplifica el movimiento del oro.",
+      "fuentes": [
+        {
+          "t": "Kitco",
+          "u": "https://www.kitco.com/news/off-the-wire/2026-12-09/fed-unanimously-raises-rates-treasury-yields-pull-back"
+        }
+      ]
+    },
+    {
+      "activo": "Cobre",
+      "cambio": "+2,70 %",
+      "por_que": "Dólar más débil (abarata el metal fuera de EE. UU.) y apetito por el riesgo al cierre. Sin noticia de oferta concreta encontrada.",
+      "fuentes": []
+    },
+    {
+      "activo": "Oro",
+      "cambio": "+1,37 %",
+      "por_que": "==Caída de la TIR a 10 años== tras la Fed: baja el coste de oportunidad de un activo sin cupón.",
+      "fuentes": [
+        {
+          "t": "Kitco",
+          "u": "https://www.kitco.com/news/off-the-wire/2026-12-09/fed-unanimously-raises-rates-treasury-yields-pull-back"
+        }
+      ]
+    },
+    {
+      "activo": "Bitcoin",
+      "cambio": "+5,54 %",
+      "por_que": "Sin noticia propia encontrada; se movió con la ==relajación de rentabilidades y del dólar==, como un activo de riesgo de alta sensibilidad.",
+      "fuentes": [
+        {
+          "t": "Herqles",
+          "u": "https://herqles.com/2026/12/09/analisis-mercados-9-de-diciembre-de-2026/"
+        }
+      ]
+    }
+  ],
+  "bajan": [
+    {
+      "activo": "Kospi (Corea)",
+      "cambio": "−1,37 %",
+      "por_que": "==Prudencia antes de la Fed== y de la comparecencia de Huang; Corea depende mucho de chips de memoria. Sin noticia concreta encontrada.",
+      "fuentes": []
+    },
+    {
+      "activo": "Nikkei 225 (Japón)",
+      "cambio": "−1,18 %",
+      "por_que": "Mismo patrón: ==tecnológicas a la defensiva== antes de la Fed y con la revisión de Nvidia pendiente.",
+      "fuentes": []
+    },
+    {
+      "activo": "Taiex (Taiwán)",
+      "cambio": "−0,88 %",
+      "por_que": "Sigue en el centro de la ==revisión de envíos controlados de Nvidia==; sin informe trimestral confirmado hoy.",
+      "fuentes": []
+    },
+    {
+      "activo": "Hang Seng (Hong Kong)",
+      "cambio": "−0,60 %",
+      "por_que": "Cautela regional antes de la Fed; sin noticia propia destacada.",
+      "fuentes": []
+    },
+    {
+      "activo": "Gas natural europeo (TTF)",
+      "cambio": "−3,56 %",
+      "por_que": "Corrección tras subidas recientes por los ataques en el golfo Pérsico; sin noticia concreta encontrada.",
+      "fuentes": []
+    },
+    {
+      "activo": "Petróleo Brent",
+      "cambio": "−3,18 % (dato dudoso)",
+      "por_que": "La prensa lo situaba cerca de 91 $ a media sesión; ==nuestro dato (87,86 $) podría reflejar un cambio de contrato==. El WTI solo cedió un 0,35 % por ==reservas de crudo +2,4 millones de barriles== (se esperaban +1,3).",
+      "fuentes": [
+        {
+          "t": "CNBC (petróleo)",
+          "u": "https://www.cnbc.com/2026/12/09/oil-wti-brent-prices-hormuz.html"
+        },
+        {
+          "t": "PIQ Markets (EIA)",
+          "u": "https://piqmarkets.com/story/eia-reports-2-4-million-barrel-us-crude-build-brent-trades-at-91-34"
+        }
+      ]
+    },
+    {
+      "activo": "VIX",
+      "cambio": "−5,04 %",
+      "por_que": "Pasado el evento, ==se deshace la cobertura comprada para la Fed==; cierra en 20,7.",
+      "fuentes": [
+        {
+          "t": "CNBC (directo Fed)",
+          "u": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html"
+        }
+      ]
+    }
+  ],
+  "drivers": [
+    {
+      "tema": "Reserva Federal (Fed)",
+      "texto": "Subida de 25 pb unánime, al 4,00–4,25 %. ==La mediana de los miembros prevé dos alzas más en 2027== (en septiembre, ninguna) y bajadas en 2028–2029. Warsh dijo que se retiraba ==«una segunda dosis de estímulo»== y que mira bonos, divisas y materias primas antes que la bolsa. El mercado ya descontaba la subida (~95 %), así que el impacto vino de las proyecciones y se diluyó al cierre.",
+      "fuentes": [
+        {
+          "t": "CNBC (directo Fed)",
+          "u": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html"
+        },
+        {
+          "t": "Kiplinger",
+          "u": "https://www.kiplinger.com/investing/live/december-fed-meeting-2026-updates-and-commentary"
+        },
+        {
+          "t": "Kitco",
+          "u": "https://www.kitco.com/news/off-the-wire/2026-12-09/fed-unanimously-raises-rates-treasury-yields-pull-back"
+        }
+      ]
+    },
+    {
+      "tema": "Banca europea",
+      "texto": "==Tipos más altos durante más tiempo amplían el margen de intereses== de los bancos. Por eso Italia y España, con índices muy bancarios, aguantaron bien la previa de una Fed más dura.",
+      "fuentes": [
+        {
+          "t": "Bolsa Digital",
+          "u": "https://bolsadigital.org/2026/12/09/las-bolsas-europeas-cierran-al-alza-impulsadas-por-la-banca-y-la-defensa/"
+        },
+        {
+          "t": "Herqles",
+          "u": "https://herqles.com/2026/12/09/analisis-mercados-9-de-diciembre-de-2026/"
+        }
+      ]
+    },
+    {
+      "tema": "Chips y Nvidia",
+      "texto": "Asia siguió a la defensiva: el plazo del informe trimestral de Nvidia y la comparecencia de Jensen Huang el jueves mantienen la duda sobre los envíos controlados. ==No pudimos confirmar si el 10-Q se presentó hoy==.",
+      "fuentes": []
+    },
+    {
+      "tema": "Petróleo",
+      "texto": "Fuerzas opuestas: ==ataques a buques en Ormuz== sostienen el precio y ==reservas al alza en EE. UU.== lo frenan. El WTI cedió poco; el dato del Brent está pendiente de verificar.",
+      "fuentes": [
+        {
+          "t": "CNBC (petróleo)",
+          "u": "https://www.cnbc.com/2026/12/09/oil-wti-brent-prices-hormuz.html"
+        },
+        {
+          "t": "PIQ Markets (EIA)",
+          "u": "https://piqmarkets.com/story/eia-reports-2-4-million-barrel-us-crude-build-brent-trades-at-91-34"
+        }
+      ]
+    }
+  ],
+  "tipos": {
+    "texto": "Paradoja habitual de las subidas descontadas: ==la Fed subió y las rentabilidades bajaron==. El 2 años (el más ligado a la Fed) saltó hasta ~4,86 % con la decisión, cayó a ~4,77 % durante la rueda de prensa y ==cerró cerca del 4,80 % (≈ −3 pb, según prensa; FRED aún no tiene el dato)==. El 10 años cayó 7 pb, hasta el 4,94 %, el 5 años otros 7 pb (4,78 %) y el 30 años 5,5 pb (5,31 %). El mecanismo: ==una Fed más dura hoy frena la inflación de mañana==, lo que reduce la prima que piden los inversores en los plazos largos; por eso ==la curva 2–10 años quedó la más plana en dos años==. La volatilidad de los bonos (MOVE) cayó un 5 %: el riesgo del evento ya pasó.\n\nEn la zona euro, el dato del Banco Central Europeo (BCE) llega con un día de retraso: el martes la curva AAA a 10 años (≈ Bund) bajó 2,7 pb (3,23 %) y el 2 años 1,7 pb (2,99 %). ==Para hoy no encontramos cifras de cierre en prensa==; con la bolsa al alza y antes de la Fed, no hubo huida a refugio, y la reunión del BCE del 17 de diciembre (subida casi segura) mantiene firmes los tramos cortos. Sin datos de que los diferenciales de Francia, Italia o España se movieran de forma relevante; la subida de la banca italiana sugiere calma en su prima de riesgo.",
+    "puntos": [
+      {
+        "bono": "EE. UU. 2 años",
+        "cambio": "≈ −3 pb (≈ 4,80 %, prensa)",
+        "por_que": "Subió con la decisión y ==bajó durante la rueda de prensa==; la subida estaba descontada. FRED aún publica el dato del martes (4,83 %, +4 pb).",
+        "fuentes": [
+          {
+            "t": "Kitco",
+            "u": "https://www.kitco.com/news/off-the-wire/2026-12-09/fed-unanimously-raises-rates-treasury-yields-pull-back"
+          }
+        ]
+      },
+      {
+        "bono": "EE. UU. 10 años",
+        "cambio": "−6,7 pb (4,94 %)",
+        "por_que": "==Una Fed más dura reduce la inflación esperada== y la prima por plazo; aplanamiento de la curva.",
+        "fuentes": [
+          {
+            "t": "Kitco",
+            "u": "https://www.kitco.com/news/off-the-wire/2026-12-09/fed-unanimously-raises-rates-treasury-yields-pull-back"
+          },
+          {
+            "t": "CNBC (directo Fed)",
+            "u": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html"
+          }
+        ]
+      },
+      {
+        "bono": "EE. UU. 30 años",
+        "cambio": "−5,5 pb (5,31 %)",
+        "por_que": "Mismo mecanismo que el 10 años, algo menos intenso.",
+        "fuentes": [
+          {
+            "t": "Kitco",
+            "u": "https://www.kitco.com/news/off-the-wire/2026-12-09/fed-unanimously-raises-rates-treasury-yields-pull-back"
+          }
+        ]
+      },
+      {
+        "bono": "Zona euro AAA 10 años (≈ Bund)",
+        "cambio": "−2,7 pb (3,23 %) el martes; hoy sin dato",
+        "por_que": "El dato del BCE va con un día de retraso y la prensa no dio cierre; ==sin huida a refugio== con la bolsa al alza.",
+        "fuentes": []
+      },
+      {
+        "bono": "Zona euro AAA 2 años",
+        "cambio": "−1,7 pb (2,99 %) el martes",
+        "por_que": "Anclado por la ==subida casi segura del BCE el 17 de diciembre==.",
+        "fuentes": []
+      },
+      {
+        "bono": "Diferencial high yield EE. UU.",
+        "cambio": "−3 pb (3,60 %) el martes",
+        "por_que": "Apetito por el riesgo estable; el crédito no se estresó antes de la Fed.",
+        "fuentes": []
+      }
+    ],
+    "fuentes": [
+      {
+        "t": "Kitco",
+        "u": "https://www.kitco.com/news/off-the-wire/2026-12-09/fed-unanimously-raises-rates-treasury-yields-pull-back"
+      },
+      {
+        "t": "CNBC (directo Fed)",
+        "u": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html"
+      },
+      {
+        "t": "Kiplinger",
+        "u": "https://www.kiplinger.com/investing/live/december-fed-meeting-2026-updates-and-commentary"
+      }
+    ]
+  },
+  "fondos": {
+    "texto": "",
+    "suben": [],
+    "bajan": []
+  },
+  "agenda": [
+    {
+      "fecha": "2026-12-10",
+      "evento": "IPC de noviembre en EE. UU.",
+      "por_que_importa": "==Un dato alto respaldaría las dos subidas de 2027==; uno bajo, que el ciclo esté cerca del final."
+    },
+    {
+      "fecha": "2026-12-10",
+      "evento": "Comparecencia de Jensen Huang (Nvidia) ante el Comité de Inteligencia de la Cámara",
+      "por_que_importa": "Puede aclarar o agravar la revisión de envíos controlados; ==clave para Taiwán y Corea==."
+    },
+    {
+      "fecha": "2026-12-11",
+      "evento": "Precios de producción (IPP) de EE. UU. y confianza de la Universidad de Míchigan",
+      "por_que_importa": "Completa la foto de inflación de la semana y las expectativas de inflación de los hogares."
+    },
+    {
+      "fecha": "2026-12-17",
+      "evento": "Reunión del BCE con nuevas proyecciones",
+      "por_que_importa": "Subida casi segura; importa si deja más para 2027 tras el mensaje de la Fed."
+    }
+  ],
+  "glosario": [
+    {
+      "sigla": "Fed",
+      "def": "Reserva Federal, el banco central de EE. UU."
+    },
+    {
+      "sigla": "BCE",
+      "def": "Banco Central Europeo."
+    },
+    {
+      "sigla": "pb",
+      "def": "Punto básico: 0,01 puntos porcentuales."
+    },
+    {
+      "sigla": "TIR",
+      "def": "Tasa interna de rentabilidad: lo que rinde un bono si se compra hoy y se mantiene a vencimiento."
+    },
+    {
+      "sigla": "Proyecciones (dot plot)",
+      "def": "Previsión de cada miembro de la Fed para el tipo de interés futuro; se usa la mediana."
+    },
+    {
+      "sigla": "Curva 2–10",
+      "def": "Diferencia entre la TIR a 10 y a 2 años; si se estrecha, la curva se aplana."
+    },
+    {
+      "sigla": "Prima por plazo",
+      "def": "Rentabilidad extra que se exige por prestar a largo plazo en lugar de renovar préstamos cortos."
+    },
+    {
+      "sigla": "10-Q",
+      "def": "Informe trimestral que las cotizadas de EE. UU. presentan ante la SEC (Comisión de Bolsa y Valores)."
+    },
+    {
+      "sigla": "VIX",
+      "def": "Índice de volatilidad esperada del S&P 500 (el «índice del miedo»)."
+    },
+    {
+      "sigla": "MOVE",
+      "def": "Índice de volatilidad esperada de los bonos del Tesoro de EE. UU."
+    },
+    {
+      "sigla": "DXY",
+      "def": "Índice del dólar frente a una cesta de seis divisas."
+    },
+    {
+      "sigla": "EIA",
+      "def": "Energy Information Administration, la agencia de información energética de EE. UU."
+    },
+    {
+      "sigla": "TTF",
+      "def": "Title Transfer Facility, referencia del gas natural en Europa (Países Bajos)."
+    },
+    {
+      "sigla": "IPC",
+      "def": "Índice de precios de consumo (inflación)."
+    },
+    {
+      "sigla": "IPP",
+      "def": "Índice de precios de producción."
+    },
+    {
+      "sigla": "FRED",
+      "def": "Federal Reserve Economic Data, base de datos de la Fed de San Luis."
+    },
+    {
+      "sigla": "AAA",
+      "def": "Máxima calificación crediticia; la curva AAA del BCE se aproxima al Bund alemán."
+    }
+  ],
+  "generado": "2026-12-09T23:20"
+}
