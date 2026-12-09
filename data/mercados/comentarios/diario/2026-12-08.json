@@ -1,7 +1,7 @@
 {
  "periodo": "diario",
  "clave": "2026-12-08",
- "fase": "mercado",
+ "fase": "completo",
  "titulo": "Wall Street rebota con la tecnología y Europa cede a un día de la subida de la Fed",
  "resumen": "Tras dos días de castigo a la inteligencia artificial (IA), ==Wall Street compró lo que había caído==. ==El Nasdaq 100 subió un 0,9 %==, el S&P 500 un 0,5 % y el Dow Jones un 0,6 %, con el sector tecnológico al frente. No hubo una noticia que cambiara el diagnóstico: es ==recompra tras las caídas== del lunes (Nasdaq −1,6 %), con Nvidia todavía en el aire porque ==su informe trimestral (10-Q) vence el miércoles==. El rebote fue de las grandes: ==el Russell 2000 de pequeñas cayó un 0,3 %==, porque estas empresas se financian a tipo variable y sufren más con una Reserva Federal (Fed) que sube tipos. El VIX bajó un 6 %, hasta 21,8, y el freno vino de un ==déficit comercial récord en octubre (120.300 millones de $)==, inflado por importaciones de equipos para centros de datos.\n\nAsia ya había anticipado el giro. ==El Kospi coreano subió un 1,5 %== tras abrir con caídas de más del 2 %: compraron instituciones y empresas, sobre todo ==SK hynix con recompras de acciones propias==, mientras los extranjeros vendían. El Nikkei ganó un 0,5 % (SoftBank +7,5 %), Hong Kong y Shanghái alrededor de un 0,9 % y la India un 0,7 %. ==Taiwán apenas rebotó (+0,2 %)== tras desplomarse un 5,1 % el lunes: sigue en el centro de la revisión de Nvidia sobre envíos de chips controlados.\n\nEuropa hizo el camino contrario: ==abrió al alza y cerró en rojo==. El Stoxx 600 cedió un 0,3 % (tercera sesión de caídas), el CAC un 0,4 % y ==el IBEX un 0,5 %, hasta 19.400 puntos==, después de superar los 19.600 por la mañana: ==la banca, que tiraba del índice, se dio la vuelta== en la última hora. El motivo de fondo es el ==miedo a la subida de la Fed del miércoles== y a lo que diga para 2027; las dudas sobre Nvidia también pesaron en los chips europeos. Italia quedó plana y Suiza casi (−0,1 %).\n\nEn materias primas, ==el petróleo subió un 1 % (Brent 90,8 $)== por los ataques a petroleros y a un metanero catarí en el estrecho de Ormuz, que reavivan el miedo a cortes de suministro; el gas europeo rebotó por la misma razón. ==El cobre ganó un 2,2 %== y la plata un 1,3 %, con el mejor tono en China y el apetito por riesgo; el oro quedó plano (−0,1 %). El dólar subió ligeramente (euro −0,2 %, a 1,085 $). ==Los bonos del Tesoro no se movieron al cierre (10 años, 5,00 %)==: la subasta a 10 años tuvo buena demanda y frenó la subida de rentabilidades de la sesión.",
  "claves": [
@@ -336,9 +336,91 @@
   ]
  },
  "fondos": {
-  "texto": "",
-  "suben": [],
-  "bajan": []
+  "texto": "==El martes de los fondos se parte en dos según cuándo calculan su valor liquidativo (VL)==. Con 1.010 fondos con VL del día 8 (271 de Bankinter y 739 de IronIA; aún ninguno de ABANCA), las medianas quedan casi planas: renta variable +0,04 %, renta fija +0,04 %, mixtos −0,06 %, alternativos +0,05 % y monetarios +0,01 %; suben 639 clases y bajan 567.\n\nArriba están los fondos que valoran con los precios del mismo día: ==recogen el rebote tecnológico de Wall Street y de China== (Hang Seng +0,9 %, Shanghái +1,1 %). Tecnología global, inteligencia artificial (IA) y renta variable china suben entre un 1,2 % y un 2,8 %, tras dos sesiones de caídas fuertes. Abajo, en cambio, ==varios fondos de Bankinter siguen pagando el desplome del lunes en chips==: su VL del día 8 se calcula con el cierre estadounidense del día anterior. La prueba: el viernes, con el Nasdaq 100 a −2,6 %, Blue Whale marcó +0,7 % y el Allianz de IA −2,6 % (el mismo día que el Nasdaq). ==Esos fondos deberían recoger el rebote en el VL de mañana==.\n\nEl otro foco rojo es ==Latinoamérica (−2 % a −3 %)==: segunda caída del Bovespa (−0,7 %) tras el nuevo paquete fiscal brasileño y un PIB del tercer trimestre en negativo, con mucho peso de mineras de cobre y hierro. Los fondos caen bastante más que el índice y no encontré una noticia que lo explique del todo. En renta fija destaca ==el Vanguard de deuda pública euro a más de 20 años (+0,66 %)==, señal de que las TIR largas europeas bajaron algo el martes. El euro cedió un 0,2 % frente al dólar, lo que suma esa décima larga a las clases en euros sin cubrir que invierten en dólares; casi todos los destacados son clases en euros (r = rn), y las cubiertas (EURHDG) no notan la divisa. No hay fondos «dudosos» hoy.",
+  "suben": [
+   {
+    "isin": "LU1684370304",
+    "por_que": "Economía digital global: comercio electrónico, pagos y software de consumo, los valores de crecimiento más castigados en las dos sesiones previas (−0,8 % y −1,1 %). ==Rebota más que el Nasdaq 100 (+0,9 %) porque cae más cuando cae la tecnología==: son empresas que valen por sus beneficios lejanos. Clase cubierta a euros (EURHDG): la divisa no influye. Disponible en IronIA."
+   },
+   {
+    "isin": "LU0975278499",
+    "por_que": "Renta variable china (Tencent, Alibaba y otras plataformas). ==Se suma al rebote asiático de la tecnología== (Hang Seng +0,9 %, Shanghái +1,1 %), con SoftBank (+7,5 %) tirando del ánimo en Asia. No encontré una noticia propia de China. Disponible en IronIA."
+   },
+   {
+    "isin": "LU1951200481",
+    "por_que": "Temático de IA y robótica, con mucho peso en semiconductores y automatización. Venía de ==−3,2 % y −2,7 % en las dos sesiones anteriores== por la revisión de Nvidia sobre los envíos de chips. Es recompra tras la caída, no un cambio de diagnóstico. Disponible en IronIA."
+   },
+   {
+    "isin": "LU1760778917",
+    "por_que": "China de crecimiento (consumo e internet). Mismo motor que el resto de fondos chinos: ==rebote de la tecnología asiática==. Recupera parte del −2,2 % del viernes. Disponible en IronIA."
+   },
+   {
+    "isin": "LU0252218424",
+    "por_que": "Tecnología global de AllianceBernstein. Tras perder un 3,5 % y un 2,7 % en dos días, ==sube con el rebote del Nasdaq 100 (+0,9 %)== y suma unas décimas por la caída del euro frente al dólar (clase en euros sin cubrir). Disponible en IronIA."
+   },
+   {
+    "isin": "LU1882446963",
+    "por_que": "Renta variable china de Amundi (grandes plataformas y consumo). ==Sigue al Hang Seng (+0,9 %) y a Shanghái (+1,1 %)==, en un día de compras de tecnología en toda Asia. Disponible en IronIA."
+   },
+   {
+    "isin": "LU2585238228",
+    "por_que": "Acciones A de China continental. ==Shanghái subió un 1,1 %==, su mejor sesión en días, con las tecnológicas al frente. Recupera el −3 % del viernes solo en parte. Disponible en IronIA."
+   },
+   {
+    "isin": "IE00BYZRLQ61",
+    "por_que": "Innovación estadounidense de pequeñas y medianas de crecimiento. ==Rebote de los valores más castigados por la IA==, que caen más en las ventas y suben más en las compras. Clase cubierta a euros (EURHDG): sin efecto divisa. Disponible en IronIA."
+   }
+  ],
+  "bajan": [
+   {
+    "isin": "IE00BJM0B969",
+    "por_que": "Cartera muy concentrada en la cadena de chips: ==Lam Research, Applied Materials, SK hynix y Nvidia suman un 36 %==, más Broadcom, SanDisk y Lumentum. ==Su VL va un día atrasado==: refleja el lunes, cuando Taiwán cayó un 5,1 % y el Nasdaq un 1,6 % por la revisión de Nvidia. Por eso subió el viernes (+0,7 %) mientras el Nasdaq caía un 2,6 %. Disponible en Bankinter."
+   },
+   {
+    "isin": "LU2441282972",
+    "por_que": "Biotecnología estadounidense (Gilead, Revolution Medicines, argenx, Vertex). La biotecnología venía de ==subir un 13 % en dos semanas== antes de los congresos médicos de diciembre, y el lunes hubo recogida de beneficios. No encontré una noticia concreta. VL con un día de retraso; clase cubierta a euros. Disponible en Bankinter.",
+    "fuentes": [
+     {
+      "t": "Webull (PR Newswire)",
+      "u": "https://www.webull.com/news/16029952469853184"
+     }
+    ]
+   },
+   {
+    "isin": "LU0171289498",
+    "por_que": "Latinoamérica: Banorte (México), Southern Copper y Vale (cobre y hierro), Itaú y aeropuertos mexicanos. ==Brasil encadena caídas por el paquete fiscal y un PIB del tercer trimestre negativo (−0,4 %)==, y el cobre cayó un 2 % el lunes. Su VL suma el lunes y parte del martes, pero un −3 % es mucho más que el Bovespa (−0,8 % y −0,7 %). Disponible en Bankinter.",
+    "fuentes": [
+     {
+      "t": "Itaú (cierre 07-12)",
+      "u": "https://itau.com.br/investimentos/noticias/fechamento-ibovespa-dolar-juros-07-12-26"
+     },
+     {
+      "t": "Brasil61",
+      "u": "https://brasil61.com/n/ibovespa-cai-1-15-e-fecha-aos-172-6-mil-pontos-apos-retracao-do-pib-brasileiro-bras2617558"
+     }
+    ]
+   },
+   {
+    "isin": "LU1548497699",
+    "por_que": "IA global: ==Nvidia (7,5 %), TSMC (5,3 %), Broadcom, Lam Research y Micron==. Es el lunes de los chips, que llega con un día de retraso: el viernes marcó −2,6 %, justo lo que cayó el Nasdaq ese día. ==Debería recoger el rebote del martes en el próximo VL==. Disponible en Bankinter."
+   },
+   {
+    "isin": "IE0004851022",
+    "por_que": "Latinoamérica (Brasil y México) de Barings, clase cubierta a euros: la caída no viene de la divisa. ==Mismo foco brasileño: dudas fiscales y economía que se frena==, más peso de materias primas. Cae más que el Bovespa (−0,7 %) sin una noticia concreta que lo explique todo. Disponible en IronIA."
+   },
+   {
+    "isin": "LU0309468808",
+    "por_que": "Latinoamérica de Nordea. ==Segunda sesión de caídas en Brasil== por el paquete fiscal; cuadra con el resto de fondos de la región. Disponible en IronIA."
+   },
+   {
+    "isin": "DE0009773010",
+    "por_que": "Emergentes globales de DWS, con mucho peso en Taiwán, Corea y China. Su −1,7 % ==no cuadra con el rebote asiático del martes== (Kospi +1,5 %, Hong Kong +0,9 %): o el VL va con retraso y recoge el −5,1 % de Taiwán del lunes, o es un pago de dividendo (es clase de reparto, «D»). Lo tomamos con cautela. Disponible en IronIA."
+   },
+   {
+    "isin": "IE00BJ5JS224",
+    "por_que": "Pequeñas de crecimiento de todo el mundo (Oxford Nanopore, Twist Bioscience, Astera Labs, Aspeed). Recoge con un día de retraso ==el lunes de las pequeñas (Russell 2000 −1,7 %)==, de los chips y de la biotecnología. Disponible en Bankinter."
+   }
+  ]
  },
  "agenda": [
   {
@@ -431,7 +513,11 @@
   {
    "sigla": "AAA",
    "def": "Máxima calificación crediticia; la curva AAA del BCE agrupa la deuda de los países mejor calificados de la zona euro."
+  },
+  {
+   "sigla": "VL",
+   "def": "Valor liquidativo: precio de una participación del fondo, calculado una vez al día."
   }
  ],
- "generado": "2026-12-08T23:10"
+ "generado": "2026-12-09T09:42"
 }
