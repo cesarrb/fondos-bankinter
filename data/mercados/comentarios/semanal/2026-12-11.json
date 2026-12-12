@@ -1,0 +1,467 @@
+{
+  "periodo": "semanal",
+  "clave": "2026-12-11",
+  "inicio": "2026-12-07",
+  "fin": "2026-12-11",
+  "fase": "completo",
+  "titulo": "Semana de la Fed y del miedo a la IA: Taiwán −10 %, S&P 500 −3,2 % y Brent −7,5 %",
+  "resumen": "Segunda semana seguida de pérdidas en Wall Street, y esta vez sin atenuantes: ==S&P 500 −3,2 % (7.066), Dow −3,5 % y Russell 2000 −4,6 %==; el Nasdaq 100 cedió menos (−2,2 %) gracias al rebote del viernes. Se juntaron tres golpes. El lunes, ==Nvidia reveló que revisa envíos de chips controlados en Taiwán== y Tesla se hundió un 11 % al romper la fusión con SpaceX. El miércoles, ==la Reserva Federal (Fed) subió al 4,00–4,25 % y anticipó dos alzas más en 2027==. Y el jueves, con un IPC (índice de precios de consumo) del 3,7 % que no cambia ese plan, ==Nscale congeló un centro de datos para Anthropic por falta de financiación==: el S&P 500 cayó un 2,9 % en el día.\n\nEl hilo común es ==el coste del dinero para la inteligencia artificial (IA)==. Con tipos más altos durante más tiempo, financiar centros de datos de decenas de miles de millones es más caro, y el primer proyecto que se para enciende la duda de quién paga el resto. ==Asia, la fábrica de chips, lo sufrió más: Taiex (Taiwán) −10,1 %, Nikkei −4,0 % y Kospi −3,4 %==, casi todo el viernes, cuando cotizó tras el jueves negro de Nueva York. India (+1,0 %) y China (Shanghái +0,3 %, Hang Seng −0,2 %), con poca IA en sus índices, apenas se movieron.\n\nEuropa cayó menos: ==Stoxx 600 −2,0 %, DAX −2,3 %, IBEX −2,2 % (19.042)==, CAC −1,4 % y FTSE MIB −1,3 %, con la banca y la defensa como apoyo a mitad de semana. El gran giro llegó en la energía: ==Brent −7,5 % (84,8 $) y gas TTF −6,9 %==, sobre todo el viernes, cuando ==la Cámara de Representantes votó frenar la guerra con Irán y Eisenkot sustituyó a Netanyahu== en Israel. Los bonos hicieron de refugio: ==el 10 años de EE. UU. bajó 14 pb, hasta el 4,88 %==. Ni el oro (−1,0 %) ni la plata (−5,2 %) protegieron; el VIX (volatilidad) acabó en 23,3, por encima de 20 toda la semana.",
+  "claves": [
+    "==Wall Street, segunda semana roja==: S&P 500 −3,2 %, Dow −3,5 %, Russell 2000 −4,6 %; Nasdaq 100 −2,2 %.",
+    "==La Fed sube al 4,00–4,25 % y prevé dos alzas más en 2027==; el mercado ya da un 78 % a otra en enero.",
+    "==La financiación de la IA, en duda==: Nscale para un centro de datos y Nvidia admite desvío de chips a China.",
+    "==Taiwán se deja un 10,1 %== en la semana; Corea y Japón, entre −3 % y −4 %. India y China, casi planas.",
+    "==Brent −7,5 % y TTF −6,9 %==: el voto del Congreso de EE. UU. y la salida de Netanyahu rebajan la prima de guerra.",
+    "==Bonos refugio==: 10 años de EE. UU. −14 pb (4,88 %); Bund (AAA) −6 pb hasta el jueves. High yield +21 pb."
+  ],
+  "suben": [
+    {
+      "activo": "Bono EE. UU. 10 años (precio)",
+      "cambio": "TIR −13,9 pb (4,88 %)",
+      "por_que": "==Tres empujones a la vez==: una Fed más dura hoy rebaja la inflación de mañana (y la prima de los plazos largos), la caída de la bolsa llevó dinero a los bonos y el petróleo barato baja la inflación esperada.",
+      "fuentes": [
+        {
+          "t": "Kitco",
+          "u": "https://www.kitco.com/news/off-the-wire/2026-12-09/fed-unanimously-raises-rates-treasury-yields-pull-back"
+        },
+        {
+          "t": "Whistlebuzz",
+          "u": "https://whistlebuzz.com/world/2026/12/11/government-bond-yields-fall-as-investors-seek-shelter-from-falling-stocks/"
+        }
+      ]
+    },
+    {
+      "activo": "Gas natural EE. UU. (Henry Hub)",
+      "cambio": "+10,8 % (3,97 $)",
+      "por_que": "A contracorriente del gas europeo. Sin noticia concreta localizada; el salto se concentró el jueves (+9 %). ==El mercado de EE. UU. depende sobre todo de su clima y su producción==, no de Ormuz.",
+      "fuentes": []
+    },
+    {
+      "activo": "Bitcoin",
+      "cambio": "+3,0 % (46.733 $)",
+      "por_que": "Subió con fuerza el miércoles (+6,6 %) al ==bajar rentabilidades y dólar tras la Fed== y devolvió parte el jueves; no actuó como refugio.",
+      "fuentes": []
+    },
+    {
+      "activo": "Sensex (India)",
+      "cambio": "+1,0 % (84.605)",
+      "por_que": "==Poca IA en su índice y gran importador de crudo==: el petróleo barato rebaja su inflación y su déficit exterior.",
+      "fuentes": []
+    },
+    {
+      "activo": "Franco suizo",
+      "cambio": "EUR/CHF +0,8 % (0,930)",
+      "por_que": "Raro en una semana de miedo: ==el franco se depreció frente al euro== hasta el jueves y solo recuperó algo el viernes. Sin noticia concreta localizada.",
+      "fuentes": []
+    },
+    {
+      "activo": "Shanghái Composite (China)",
+      "cambio": "+0,3 % (3.629)",
+      "por_que": "==China continental vive de su propio ciclo==, con pocos valores ligados a la IA de EE. UU.; quedó al margen del castigo a los chips.",
+      "fuentes": []
+    }
+  ],
+  "bajan": [
+    {
+      "activo": "Taiex (Taiwán)",
+      "cambio": "−10,1 % (36.814)",
+      "por_que": "==Dos golpes a TSMC y su cadena==: el lunes la revisión de Nvidia sobre envíos en Taiwán (−5,1 %) y el viernes el contagio de la IA (−5,3 %).",
+      "fuentes": [
+        {
+          "t": "Nacionale",
+          "u": "https://www.nacionale.com/en/articles/why-did-taiwan-stocks-fall-today-nvidia-shipments-review-taiex-tsmc-december-7"
+        },
+        {
+          "t": "Yahoo Finance",
+          "u": "https://finance.yahoo.com/markets/world-indices/articles/asia-stocks-tumble-ai-funding-034638381.html"
+        }
+      ]
+    },
+    {
+      "activo": "Petróleo Brent",
+      "cambio": "−7,5 % (84,8 $)",
+      "por_que": "==Se desinfla la prima de guerra==: voto de la Cámara de EE. UU. contra la guerra con Irán y salida de Netanyahu. Ya bajaba antes por la vuelta del crudo de Oriente Medio.",
+      "fuentes": [
+        {
+          "t": "CNBC",
+          "u": "https://www.cnbc.com/2026/12/11/oil-wti-brent-hormuz-iran-israel.html"
+        },
+        {
+          "t": "Al-Monitor",
+          "u": "https://www.al-monitor.com/originals/2026/12/oil-plunges-nearly-6-after-iran-war-powers-vote-netanyahu-ouster"
+        }
+      ]
+    },
+    {
+      "activo": "Gas natural europeo (TTF)",
+      "cambio": "−6,9 % (74,7 €/MWh)",
+      "por_que": "==Ormuz es la ruta del GNL catarí==: menos riesgo de cierre, menos prima. Además, llega mucho GNL de EE. UU.",
+      "fuentes": [
+        {
+          "t": "CNBC",
+          "u": "https://www.cnbc.com/2026/12/11/oil-wti-brent-hormuz-iran-israel.html"
+        }
+      ]
+    },
+    {
+      "activo": "Plata",
+      "cambio": "−5,2 % (43,3 $)",
+      "por_que": "Mitad metal precioso, mitad industrial: ==sufre con el miedo a un frenazo y con un dólar firme== (−4,4 % solo el jueves).",
+      "fuentes": []
+    },
+    {
+      "activo": "Russell 2000 (pequeñas EE. UU.)",
+      "cambio": "−4,6 % (2.646)",
+      "por_que": "==Las pequeñas se financian a tipo variable==: dos subidas más de la Fed en 2027 les encarecen directamente la deuda.",
+      "fuentes": [
+        {
+          "t": "CNBC",
+          "u": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html"
+        }
+      ]
+    },
+    {
+      "activo": "Nikkei 225 (Japón)",
+      "cambio": "−4,0 % (57.565)",
+      "por_que": "==SoftBank, Advantest y Tokyo Electron==, muy ligados a la IA, arrastraron el índice el viernes (−3,8 %).",
+      "fuentes": [
+        {
+          "t": "Yahoo Finance",
+          "u": "https://finance.yahoo.com/markets/world-indices/articles/asia-stocks-tumble-ai-funding-034638381.html"
+        }
+      ]
+    },
+    {
+      "activo": "S&P 500",
+      "cambio": "−3,2 % (7.066)",
+      "por_que": "==Jueves negro (−2,9 %)== por la Fed, el IPC y Nscale; el rebote del viernes (+0,3 %) fue tímido porque las petroleras cayeron con el crudo.",
+      "fuentes": [
+        {
+          "t": "CNBC",
+          "u": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html"
+        },
+        {
+          "t": "Quartz",
+          "u": "https://qz.com/nscale-pausing-anthropic-data-center-west-virginia-121026"
+        }
+      ]
+    },
+    {
+      "activo": "Cobre",
+      "cambio": "−3,4 % (5,39 $)",
+      "por_que": "==Termómetro del crecimiento== y gran insumo de los centros de datos: pierde con las dudas sobre la inversión en IA y con tipos más altos.",
+      "fuentes": []
+    }
+  ],
+  "drivers": [
+    {
+      "tema": "Reserva Federal (Fed): +25 pb y dos más en 2027",
+      "texto": "Subida unánime al 4,00–4,25 %, segunda del ciclo. Lo duro fue ==la previsión de dos alzas más en 2027==. El IPC del jueves (3,7 % general, 2,9 % subyacente) ==no dio motivos para cambiar el plan==, y el mercado eleva al 78 % la opción de otra subida en enero. Mecanismo: tipos más altos encarecen la deuda y ==rebajan el valor actual de los beneficios futuros==, lo que castiga a las de crecimiento y a las pequeñas.",
+      "fuentes": [
+        {
+          "t": "CNBC",
+          "u": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html"
+        },
+        {
+          "t": "CNBC",
+          "u": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html"
+        },
+        {
+          "t": "KuCoin News",
+          "u": "https://www.kucoin.com/news/flash/u-s-cpi-decline-fails-to-deter-rate-hike-expectations-short-term-treasury-yields-rise"
+        }
+      ]
+    },
+    {
+      "tema": "¿Quién paga la IA?",
+      "texto": "==Nscale congeló su campus para Anthropic (45.000 millones a seis años)== por no cerrar la financiación. Es la primera señal clara de que el dinero para centros de datos se encarece. A eso se sumó Nvidia: revisión de envíos en Taiwán el lunes y ==Jensen Huang admitió ante el Congreso desvíos de chips a China== el jueves. Ganadores de 2026 (memorias, chips, Taiwán, Corea) fueron los más vendidos.",
+      "fuentes": [
+        {
+          "t": "Quartz",
+          "u": "https://qz.com/nscale-pausing-anthropic-data-center-west-virginia-121026"
+        },
+        {
+          "t": "Yahoo Finance",
+          "u": "https://finance.yahoo.com/technology/ai/articles/nscale-pauses-anthropic-data-center-160000050.html"
+        },
+        {
+          "t": "The Hill",
+          "u": "https://thehill.com/policy/technology/6272465-jensen-huang-house-intelligence-committee-meeting-national-security/"
+        },
+        {
+          "t": "Nacionale",
+          "u": "https://www.nacionale.com/en/articles/why-did-taiwan-stocks-fall-today-nvidia-shipments-review-taiex-tsmc-december-7"
+        }
+      ]
+    },
+    {
+      "tema": "Irán: se desinfla la prima del petróleo",
+      "texto": "Ataques a buques en Ormuz el lunes y martes sostuvieron el crudo, pero ==el viernes la Cámara de EE. UU. votó (213–208) limitar la guerra== y Eisenkot desbancó a Netanyahu. Menos riesgo de corte = más oferta esperada. ==El Senado aún no ha votado==: parte de la caída es reversible.",
+      "fuentes": [
+        {
+          "t": "CNBC",
+          "u": "https://www.cnbc.com/2026/12/11/oil-wti-brent-hormuz-iran-israel.html"
+        },
+        {
+          "t": "Al-Monitor",
+          "u": "https://www.al-monitor.com/originals/2026/12/oil-plunges-nearly-6-after-iran-war-powers-vote-netanyahu-ouster"
+        }
+      ]
+    },
+    {
+      "tema": "Tesla y SpaceX",
+      "texto": "==Fin de las conversaciones de fusión por la valoración==: Tesla cayó un 11 % el lunes. Parte de su prima descansaba en esa operación.",
+      "fuentes": [
+        {
+          "t": "GuruFocus",
+          "u": "https://www.gurufocus.com/news/9242543/tesla-tsla-shares-fall-11-after-calledoff-spacex-acquisition-talks"
+        }
+      ]
+    }
+  ],
+  "tipos": {
+    "texto": "En EE. UU. ==la curva bajó en bloque, más en los plazos medios y largos==: 10 años −14 pb (5,02 % → 4,88 %), 5 años −12,5 pb (4,73 %) y 30 años −11 pb (5,27 %). El 2 años, el más ligado a la Fed, se movió poco: FRED da 4,78 % el jueves (−1 pb en la semana) y la prensa lo sitúa ==en torno al 4,72 % el viernes (≈ −7 pb)==. El mecanismo tiene tres piezas. ==Una Fed más dura hoy frena la inflación de mañana==, y eso reduce la prima que se pide en los plazos largos: por eso, el día de la subida, las rentabilidades bajaron. ==La caída de la bolsa llevó dinero a los bonos== (jueves y viernes). Y ==el petróleo un 7,5 % más barato rebaja la inflación esperada==. La subasta a 10 años del martes salió bien (4,977 %, demanda 2,64 veces lo ofrecido), señal de que no faltan compradores. ==El diferencial high yield se amplió 21 pb (3,76 %)==: más prima para las empresas endeudadas.\n\nEn la zona euro, ==la curva AAA del Banco Central Europeo (BCE) a 10 años bajó 6 pb hasta el jueves (3,20 %)== y el 2 años 4 pb (2,98 %). El largo bajó más por el refugio y el gas más barato; el corto apenas, porque ==la subida del BCE del 17 de diciembre se da por hecha==. El viernes, según prensa, siguió la compra de deuda refugio. Las primas de riesgo de España, Italia y Francia no tuvieron movimientos relevantes; la banca italiana y española aguantó bien con la idea de tipos altos más tiempo.",
+    "puntos": [
+      {
+        "bono": "EE. UU. 2 años",
+        "cambio": "≈ −7 pb (≈ 4,72 %, prensa); FRED hasta el jueves −1 pb (4,78 %)",
+        "por_que": "Fed más dura, pero ya descontada; el viernes ==el crudo barato restó fuerza a nuevas subidas==.",
+        "fuentes": [
+          {
+            "t": "Whistlebuzz",
+            "u": "https://whistlebuzz.com/world/2026/12/11/government-bond-yields-fall-as-investors-seek-shelter-from-falling-stocks/"
+          },
+          {
+            "t": "KuCoin News",
+            "u": "https://www.kucoin.com/news/flash/u-s-cpi-decline-fails-to-deter-rate-hike-expectations-short-term-treasury-yields-rise"
+          }
+        ]
+      },
+      {
+        "bono": "EE. UU. 10 años",
+        "cambio": "−13,9 pb (4,88 %)",
+        "por_que": "==Refugio, menos inflación esperada y menor prima por plazo== tras una Fed creíble. Vuelve por debajo del 5 %.",
+        "fuentes": [
+          {
+            "t": "Kitco",
+            "u": "https://www.kitco.com/news/off-the-wire/2026-12-09/fed-unanimously-raises-rates-treasury-yields-pull-back"
+          },
+          {
+            "t": "RTTNews",
+            "u": "https://www.rttnews.com/3721477/ten-year-note-auction-attracts-above-average-demand.aspx"
+          }
+        ]
+      },
+      {
+        "bono": "EE. UU. 30 años",
+        "cambio": "−11,1 pb (5,27 %)",
+        "por_que": "Baja algo menos: ==el déficit y la oferta de deuda== sostienen la prima del plazo más largo."
+      },
+      {
+        "bono": "Zona euro AAA 10 años (≈ Bund)",
+        "cambio": "−6,4 pb hasta el jueves (3,20 %)",
+        "por_que": "==Refugio ante la caída bursátil== y gas más barato; mínimos desde agosto.",
+        "fuentes": [
+          {
+            "t": "Yahoo Finance",
+            "u": "https://finance.yahoo.com/economy/policy/articles/treasury-eurozone-bond-yields-move-091800790.html"
+          }
+        ]
+      },
+      {
+        "bono": "Zona euro AAA 2 años",
+        "cambio": "−3,9 pb hasta el jueves (2,98 %)",
+        "por_que": "Casi quieto: ==la subida del BCE del 17 de diciembre está en precio==."
+      },
+      {
+        "bono": "Diferencial high yield EE. UU.",
+        "cambio": "+21 pb (3,76 %, jueves)",
+        "por_que": "==Con la bolsa cayendo y la Fed subiendo==, se exige más a las empresas con peor calificación."
+      }
+    ],
+    "fuentes": [
+      {
+        "t": "Kitco",
+        "u": "https://www.kitco.com/news/off-the-wire/2026-12-09/fed-unanimously-raises-rates-treasury-yields-pull-back"
+      },
+      {
+        "t": "Whistlebuzz",
+        "u": "https://whistlebuzz.com/world/2026/12/11/government-bond-yields-fall-as-investors-seek-shelter-from-falling-stocks/"
+      },
+      {
+        "t": "Yahoo Finance",
+        "u": "https://finance.yahoo.com/economy/policy/articles/treasury-eurozone-bond-yields-move-091800790.html"
+      },
+      {
+        "t": "RTTNews",
+        "u": "https://www.rttnews.com/3721477/ten-year-note-auction-attracts-above-average-demand.aspx"
+      }
+    ]
+  },
+  "fondos": {
+    "texto": "Con 3.432 fondos (1.301 de Bankinter, 2.023 de IronIA y 108 de ABANCA), ==renta variable −2,26 % de mediana==, mixtos −0,79 %, materias primas e inmobiliario −0,79 %, alternativos 0,00 %, monetarios +0,04 % y renta fija +0,18 %. ==Los bonos compensaron una parte==: es la semana en que la cartera mixta clásica funcionó.\n\nAbajo manda ==la cadena de la IA: Taiwán (−8 % a −11 %), memorias y chips asiáticos, e IA y robótica globales (−6,7 % a −7,9 %)==. Ojo al desfase: muchos fondos de EE. UU. calculan el VL con el cierre del día anterior, así que ==su semana va del jueves 3 al jueves 10 (Nasdaq 100 −5,9 %)== y no incluye el rebote del viernes, que verán el lunes. Arriba, lo que no depende de la IA: ==China consumo (+3,8 % a +4 %), India (+2,4 %), defensa europea (+2,6 %)==, el fondo inverso del S&P 500 y algunos alternativos que ganan con la caída o con las diferencias entre valores. Dos datos raros: ==dos clases de reparto de Goldman Sachs caen un 6–7,5 %==, probablemente por el pago de dividendo, no por el mercado.",
+    "suben": [
+      {
+        "isin": "LU2228268293",
+        "por_que": "Quadriga Investors (Igneo), fondo de gestión de tendencias en futuros (CTA); no tenemos su cartera. ==Estos fondos ganan cuando los precios se mueven con fuerza en una dirección==: la caída del crudo y la subida de los bonos de la semana encajan con su +6,2 %. En IronIA."
+      },
+      {
+        "isin": "LU0594300096",
+        "por_que": "Tencent, Alibaba, NetEase, Ping An: ==consumo e internet chinos, lejos de la memoria para IA==. Sube un 4 % con Shanghái +0,3 % y Hang Seng −0,2 %: más que su índice, sin noticia concreta localizada. En Bankinter."
+      },
+      {
+        "isin": "LU0318931192",
+        "por_que": "Tencent, Prosus (dueña de una parte de Tencent), China Merchants Bank y Zijin Mining. ==Misma China doméstica y financiera==, ajena a la tormenta de los chips. En Bankinter."
+      },
+      {
+        "isin": "LU0455706654",
+        "por_que": "Innovación china de Fidelity: Tencent, Alibaba, NetEase y algo de semiconductores locales (AMEC). ==Los chips chinos sirven al mercado interno==, no a los centros de datos de EE. UU. En Bankinter."
+      },
+      {
+        "isin": "ES0164384010",
+        "por_que": "==Fondo inverso del S&P 500==: gana lo que pierde el índice (−3,2 %), y algo más por el reajuste diario de su posición. Instrumento de cobertura o táctico, no de largo plazo. En Bankinter."
+      },
+      {
+        "isin": "FR0013396926",
+        "por_que": "Estrategia de dispersión (BNP Paribas, gama Theam): ==gana cuando los valores de un índice se mueven muy distinto entre sí==, como esta semana (chips −10 %, banca y defensa al alza). En IronIA."
+      },
+      {
+        "isin": "NO0013528356",
+        "por_que": "Melrose, Kongsberg, MTU, Rolls-Royce, Rheinmetall: ==defensa europea, uno de los apoyos de las bolsas a mitad de semana==; son pedidos públicos plurianuales, poco sensibles a la IA o a la Fed. En Bankinter."
+      },
+      {
+        "isin": "LU1642786039",
+        "por_que": "ICICI, Bharti Airtel e industriales medianas indias: ==ciclo doméstico y crudo más barato==, que en India rebaja inflación y déficit. Disponible en Bankinter y ABANCA."
+      }
+    ],
+    "bajan": [
+      {
+        "isin": "LU0401357313",
+        "por_que": "==TSMC, MediaTek y ASE: Taiwán puro==, con el Taiex −10,1 %. Cae algo más que el índice por su peso en la cadena de semiconductores. En Bankinter."
+      },
+      {
+        "isin": "LU0270816068",
+        "por_que": "Taiwán de Schroders en dólares: ==−7,9 % en dólares y −8,1 % en euros==, por el leve avance del dólar en la semana. Menos que el índice, quizá por liquidez o distinta hora de valoración. En Bankinter."
+      },
+      {
+        "isin": "LU0336300933",
+        "por_que": "Emergentes de Mirae Asset, sin cartera en nuestros datos: ==por su caída, muy cargado de chips de Corea y Taiwán==. En IronIA."
+      },
+      {
+        "isin": "LU1861216510",
+        "por_que": "Lumentum, Nvidia, Micron, SanDisk: ==memorias y componentes de centros de datos, el corazón de la duda sobre la IA==. Con divisa cubierta y VL del día anterior: su semana no incluye el rebote del viernes. En Bankinter."
+      },
+      {
+        "isin": "LU1038299258",
+        "por_que": "Mixto moderado de Goldman Sachs, clase de reparto (D): ==un −7,5 % no cuadra con su perfil ni con el mercado==; lo más probable es el pago de un dividendo, que baja el VL sin pérdida para el partícipe. Dato a revisar. En IronIA."
+      },
+      {
+        "isin": "LU1548497772",
+        "por_que": "Nvidia, TSMC, Broadcom, Microsoft, Lam Research: ==IA global con la divisa cubierta== a euros. Recoge la semana Nvidia–Nscale–Fed. En Bankinter."
+      },
+      {
+        "isin": "LU1279334301",
+        "por_que": "Robótica: ASML, Lam Research, Nvidia, más software (Salesforce, ServiceNow). ==Los equipos para fabricar chips caen con el miedo a un frenazo de la inversión==. En Bankinter."
+      },
+      {
+        "isin": "LU2484078832",
+        "por_que": "TSMC, Nvidia, Alphabet, SK hynix, AMD: ==la cadena de la IA de punta a punta==, de Taiwán y Corea a EE. UU. En Bankinter."
+      }
+    ],
+    "por_clase": [
+      {
+        "clase": "Renta variable",
+        "texto": "Mediana ==−2,26 %==, con mucha dispersión: de −11 % (Taiwán) a +4 % (China consumo). Lo que separó ganadores y perdedores fue ==la exposición a la cadena de la IA==, no la región."
+      },
+      {
+        "clase": "Renta fija",
+        "texto": "Mediana ==+0,18 %==: los bonos del Estado ganaron con la bajada de rentabilidades; el high yield frenó algo. Dato raro: ==GS Emerging Markets Debt Local (clase de reparto) −6,1 %==, casi seguro por dividendo."
+      },
+      {
+        "clase": "Mixtos",
+        "texto": "Mediana ==−0,79 %==: la parte de bonos amortiguó la de bolsa."
+      }
+    ]
+  },
+  "agenda": [
+    {
+      "fecha": "2026-12-14",
+      "evento": "Apertura de Asia",
+      "por_que_importa": "==Si Taiwán y Corea estabilizan==, el contagio de la IA pierde fuerza."
+    },
+    {
+      "fecha": "2026-12-15",
+      "evento": "Precios de producción (IPP) de noviembre en EE. UU.",
+      "por_que_importa": "==Un dato alto reforzaría la subida de la Fed en enero==."
+    },
+    {
+      "fecha": "2026-12-17",
+      "evento": "Reunión del BCE con nuevas proyecciones",
+      "por_que_importa": "Subida descontada; importa ==cuánto rebaja la inflación prevista con la energía a la baja==."
+    },
+    {
+      "fecha": "2026-12",
+      "evento": "Posible votación en el Senado de EE. UU. sobre la guerra con Irán",
+      "por_que_importa": "==Si se bloquea, parte de la caída del petróleo se puede deshacer==."
+    }
+  ],
+  "glosario": [
+    {
+      "sigla": "Fed",
+      "def": "Reserva Federal, el banco central de EE. UU."
+    },
+    {
+      "sigla": "BCE",
+      "def": "Banco Central Europeo."
+    },
+    {
+      "sigla": "IPC",
+      "def": "Índice de precios de consumo: mide la inflación."
+    },
+    {
+      "sigla": "IPP",
+      "def": "Índice de precios de producción: inflación de los precios que cobran las empresas."
+    },
+    {
+      "sigla": "IA",
+      "def": "Inteligencia artificial."
+    },
+    {
+      "sigla": "TIR",
+      "def": "Tasa interna de rentabilidad: lo que rinde un bono si se compra hoy. Si sube, baja su precio."
+    },
+    {
+      "sigla": "pb",
+      "def": "Punto básico: 0,01 puntos porcentuales."
+    },
+    {
+      "sigla": "TTF",
+      "def": "Title Transfer Facility, mercado de referencia del gas natural en Europa."
+    },
+    {
+      "sigla": "GNL",
+      "def": "Gas natural licuado, transportado en barcos metaneros."
+    },
+    {
+      "sigla": "VIX",
+      "def": "Índice de volatilidad del S&P 500, el «índice del miedo»."
+    },
+    {
+      "sigla": "VL",
+      "def": "Valor liquidativo: el precio diario de una participación de un fondo."
+    },
+    {
+      "sigla": "CTA",
+      "def": "Commodity Trading Advisor: gestor de futuros que suele seguir tendencias de precios."
+    },
+    {
+      "sigla": "FRED",
+      "def": "Federal Reserve Economic Data, base de datos de la Fed de San Luis."
+    },
+    {
+      "sigla": "High yield",
+      "def": "Bonos de alto rendimiento, de empresas con peor calificación crediticia."
+    }
+  ],
+  "generado": "2026-12-12T10:00"
+}
