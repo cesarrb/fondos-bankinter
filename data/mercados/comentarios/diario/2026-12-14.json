@@ -1,0 +1,408 @@
+{
+ "periodo": "diario",
+ "clave": "2026-12-14",
+ "fase": "mercado",
+ "titulo": "Wall Street se da la vuelta: banca y tecnología lastran; Asia rebota y Europa, plana",
+ "resumen": "Wall Street empezó la semana en verde y acabó ==dándose la vuelta con fuerza==: S&P 500 −1,2 % (6.985), Nasdaq 100 −1,4 %, Dow Jones −1,0 % y Russell 2000 −1,0 %. Tiraron hacia abajo dos bloques. La tecnología, porque ==siguen las dudas sobre la rentabilidad del gasto en inteligencia artificial (IA)== y porque el martes vence el bloqueo (lock-up) de unos 300 millones de acciones de Anthropic, lo que añade papel a la venta. Y la banca: ==JPMorgan cedió casi un 3 % y Bank of America y Wells Fargo un 2 %==, en un sector que lleva un mes rezagado. De fondo, una Reserva Federal (Fed) que subió tipos la semana pasada y ==ya anticipa más subidas en 2027== (el mercado da en torno a un 85 % a otra en enero). El VIX (volatilidad del S&P 500) subió un 5,9 %, hasta 24,6.\n\nAsia, en cambio, ==recuperó parte del desplome del viernes==: Nikkei +1,9 %, ayudado por una encuesta Tankan del Banco de Japón (BoJ) mejor de lo esperado entre las grandes industrias, Kospi (Corea) +1,2 % y Taiex (Taiwán) +0,6 % con rebote de los fabricantes de chips. Ese rebote, sin embargo, se hizo antes de la recaída de la tarde en Nueva York.\n\nEuropa se quedó ==plana a la espera del Banco Central Europeo (BCE) del jueves==: Euro Stoxx 50 sin cambios, DAX +0,2 %, CAC −0,2 %, FTSE 100 −0,3 % e IBEX −0,1 % (19.018), que mantiene los 19.000. En el IBEX subieron ==las eléctricas (Iberdrola +1,2 %, Endesa +1,0 %), que se benefician de tipos largos más bajos==, y Telefónica (+2,3 %); bajaron ArcelorMittal (−2,1 %) y Enagás, que descontaba dividendo.\n\nEn materias primas, el ==gas europeo (TTF) cayó un 6,4 %, por debajo de 70 €/MWh por primera vez desde septiembre==, con importaciones de gas natural licuado (GNL) cerca de récord y tras la bajada de la prima de guerra con Irán. El petróleo se estabilizó (Brent 84,7 $) tras el −6 % del viernes. ==El dólar fuerte hundió los metales==: oro −1,6 % (3.683 $) y plata −3,0 %; el euro bajó un 0,6 %, hasta 1,075 dólares. El bitcóin perdió un 2,3 %.",
+ "claves": [
+  "==Giro a la baja en Wall Street==: S&P 500 −1,2 % y Nasdaq 100 −1,4 %, con tecnología y bancos en cabeza.",
+  "La Fed ya ha subido a 4,00–4,25 % y ==el mercado da ~85 % a otra subida en enero==.",
+  "Asia rebota (Nikkei +1,9 %, Kospi +1,2 %) tras el desplome de la semana pasada.",
+  "Europa, plana antes del BCE del jueves, que tiene ==una subida de 25 pb totalmente descontada==.",
+  "==Gas TTF −6,4 %, por debajo de 70 €/MWh==; el oro (−1,6 %) y la plata (−3 %) sufren con el dólar fuerte.",
+  "Los bonos hacen de refugio: el 10 años de EE. UU. baja 2,4 pb (4,86 %)."
+ ],
+ "suben": [
+  {
+   "activo": "Nikkei 225 (Japón)",
+   "cambio": "+1,89 %",
+   "por_que": "Rebote técnico tras el −3,8 % del viernes y ==Tankan mejor de lo esperado== (grandes industrias, 27 frente a 26): la confianza empresarial aguanta.",
+   "fuentes": [
+    {
+     "t": "Eurasia Business News",
+     "u": "https://eurasiabusinessnews.com/2026/12/14/stock-market-today-december-14-2026-wall-street-slips-as-oracle-earnings-and-anthropic-lockup-loom/"
+    }
+   ]
+  },
+  {
+   "activo": "Kospi (Corea)",
+   "cambio": "+1,16 %",
+   "por_que": "==Rebote de los chips== (Samsung, SK Hynix) tras caer un 5,4 % el viernes; recompra tras el castigo, no una noticia nueva.",
+   "fuentes": [
+    {
+     "t": "Eurasia Business News",
+     "u": "https://eurasiabusinessnews.com/2026/12/14/stock-market-today-december-14-2026-wall-street-slips-as-oracle-earnings-and-anthropic-lockup-loom/"
+    }
+   ]
+  },
+  {
+   "activo": "Trigo (Chicago)",
+   "cambio": "+4,16 %",
+   "por_que": "Sin noticia concreta. Venía de mínimos de nueve meses y el maíz también subió (+4,3 %). Probablemente ==influye el cambio de contrato de diciembre a marzo==, que cotiza más caro, en la serie continua.",
+   "fuentes": [
+    {
+     "t": "Bloomberg (contexto 10-12)",
+     "u": "https://www.bloomberg.com/news/articles/2026-12-10/wheat-jumps-most-in-a-week-on-dip-buying-ahead-of-usda-report"
+    }
+   ]
+  },
+  {
+   "activo": "Petróleo WTI",
+   "cambio": "+0,39 %",
+   "por_que": "Pequeño rebote desde mínimos de cuatro meses: ataques de los hutíes a Arabia Saudí y al tráfico marítimo. Lo limitan ==las previsiones de exceso de oferta en 2027==.",
+   "fuentes": [
+    {
+     "t": "Eurasia Business News",
+     "u": "https://eurasiabusinessnews.com/2026/12/14/stock-market-today-december-14-2026-wall-street-slips-as-oracle-earnings-and-anthropic-lockup-loom/"
+    }
+   ]
+  },
+  {
+   "activo": "Índice dólar (DXY)",
+   "cambio": "+0,40 %",
+   "por_que": "==La Fed endurece más que nadie== y la caída de la bolsa atrae dinero hacia el dólar como refugio; acumula casi un 8 % en el año.",
+   "fuentes": [
+    {
+     "t": "Eurasia Business News",
+     "u": "https://eurasiabusinessnews.com/2026/12/14/stock-market-today-december-14-2026-wall-street-slips-as-oracle-earnings-and-anthropic-lockup-loom/"
+    }
+   ]
+  },
+  {
+   "activo": "DAX (Alemania)",
+   "cambio": "+0,17 %",
+   "por_que": "Cierra antes de la recaída de Nueva York; ayudan las eléctricas y defensivas, que agradecen ==tipos largos europeos en mínimos desde agosto==.",
+   "fuentes": [
+    {
+     "t": "Capital.es",
+     "u": "https://capital.es/economia/mercados-e-inversion/el-ibex-cierra-con-una-caida-del-0-13-pero-mantiene-los-19-000-puntos/242398"
+    }
+   ]
+  }
+ ],
+ "bajan": [
+  {
+   "activo": "Nasdaq 100",
+   "cambio": "−1,37 %",
+   "por_que": "==Dudas sobre el retorno del gasto en IA== y presión vendedora porque el martes vence el lock-up de unos 300 millones de acciones de Anthropic. Oracle presentó resultados al cierre por encima de lo previsto y subía un 4 % fuera de hora.",
+   "fuentes": [
+    {
+     "t": "VistaPGlobal (cierre EE. UU.)",
+     "u": "https://vistapglobal.com/stocks-reverse-hard-as-tech-and-banks-drag-with-oracle-earnings-and-the-fed-rate-path-in-focus-daily-market-summary-for-monday-december-14-2026-amc-ant-eprx-googl-meta-modd-mu-orcl-ser/"
+    },
+    {
+     "t": "Eurasia Business News",
+     "u": "https://eurasiabusinessnews.com/2026/12/14/stock-market-today-december-14-2026-wall-street-slips-as-oracle-earnings-and-anthropic-lockup-loom/"
+    }
+   ]
+  },
+  {
+   "activo": "S&P 500",
+   "cambio": "−1,15 %",
+   "por_que": "Abrió en positivo y se dio la vuelta con ==banca y tecnología==. JPMorgan cedió casi un 3 %. La Fed apunta a más subidas, lo que encarece el dinero y reduce lo que se paga por los beneficios futuros.",
+   "fuentes": [
+    {
+     "t": "VistaPGlobal (cierre EE. UU.)",
+     "u": "https://vistapglobal.com/stocks-reverse-hard-as-tech-and-banks-drag-with-oracle-earnings-and-the-fed-rate-path-in-focus-daily-market-summary-for-monday-december-14-2026-amc-ant-eprx-googl-meta-modd-mu-orcl-ser/"
+    }
+   ]
+  },
+  {
+   "activo": "Gas natural europeo (TTF)",
+   "cambio": "−6,35 %",
+   "por_que": "==Primera vez por debajo de 70 €/MWh desde septiembre==: importaciones de GNL cerca de récord y menor prima de guerra. Lo frena el bajo nivel de reservas (58 % frente al 78 % de la media).",
+   "fuentes": [
+    {
+     "t": "Longbridge",
+     "u": "https://longbridge.com/en/news/308700966"
+    },
+    {
+     "t": "Tradingpedia",
+     "u": "https://www.tradingpedia.com/2026/12/14/eu-gas-slides-to-multi-month-lows-despite-flashpoints/"
+    }
+   ]
+  },
+  {
+   "activo": "Plata",
+   "cambio": "−3,02 %",
+   "por_que": "==Dólar fuerte y tipos reales altos==: el metal no da rentabilidad y pierde atractivo cuando la Fed sube. La plata amplifica los movimientos del oro.",
+   "fuentes": [
+    {
+     "t": "Eurasia Business News",
+     "u": "https://eurasiabusinessnews.com/2026/12/14/stock-market-today-december-14-2026-wall-street-slips-as-oracle-earnings-and-anthropic-lockup-loom/"
+    }
+   ]
+  },
+  {
+   "activo": "Oro",
+   "cambio": "−1,62 %",
+   "por_que": "Mismo mecanismo: ==dólar al alza y apuestas por más subidas de la Fed==. Le da soporte que el banco central chino lleve 25 meses comprando.",
+   "fuentes": [
+    {
+     "t": "VistaPGlobal (cierre EE. UU.)",
+     "u": "https://vistapglobal.com/stocks-reverse-hard-as-tech-and-banks-drag-with-oracle-earnings-and-the-fed-rate-path-in-focus-daily-market-summary-for-monday-december-14-2026-amc-ant-eprx-googl-meta-modd-mu-orcl-ser/"
+    },
+    {
+     "t": "Eurasia Business News",
+     "u": "https://eurasiabusinessnews.com/2026/12/14/stock-market-today-december-14-2026-wall-street-slips-as-oracle-earnings-and-anthropic-lockup-loom/"
+    }
+   ]
+  },
+  {
+   "activo": "Euro / dólar",
+   "cambio": "−0,61 %",
+   "por_que": "Hasta 1,075. ==La Fed parece más dura que el BCE== y la huida a refugio favorece al dólar. Para quien invierte en euros, abarata los fondos en dólares.",
+   "fuentes": [
+    {
+     "t": "Capital.es",
+     "u": "https://capital.es/economia/mercados-e-inversion/el-ibex-cierra-con-una-caida-del-0-13-pero-mantiene-los-19-000-puntos/242398"
+    }
+   ]
+  },
+  {
+   "activo": "Bitcoin",
+   "cambio": "−2,32 %",
+   "por_que": "Activo de riesgo: cae con el Nasdaq y con ==un dólar y unos tipos al alza==; el sentimiento está en «miedo extremo».",
+   "fuentes": [
+    {
+     "t": "Eurasia Business News",
+     "u": "https://eurasiabusinessnews.com/2026/12/14/stock-market-today-december-14-2026-wall-street-slips-as-oracle-earnings-and-anthropic-lockup-loom/"
+    }
+   ]
+  }
+ ],
+ "drivers": [
+  {
+   "tema": "Fed y tipos al alza",
+   "texto": "Tras subir a 4,00–4,25 % el 9 de diciembre, la Fed señala ==al menos dos subidas más en 2027==. El mercado da en torno a un 85 % a otra en enero, y Musalem (Fed de San Luis) lo reiteró hoy. Más tipos = dólar fuerte, metales a la baja y menos apetito por la bolsa cara.",
+   "fuentes": [
+    {
+     "t": "VistaPGlobal (cierre EE. UU.)",
+     "u": "https://vistapglobal.com/stocks-reverse-hard-as-tech-and-banks-drag-with-oracle-earnings-and-the-fed-rate-path-in-focus-daily-market-summary-for-monday-december-14-2026-amc-ant-eprx-googl-meta-modd-mu-orcl-ser/"
+    }
+   ]
+  },
+  {
+   "tema": "IA: dudas y oferta de acciones",
+   "texto": "Persisten ==dudas sobre cómo se rentabiliza el gasto en centros de datos==. El martes empieza a vencer el bloqueo de unos 300 millones de acciones de Anthropic, que el lunes que viene entra en el Nasdaq 100. Oracle (−50 % en el año) sorprendió al alza tras el cierre.",
+   "fuentes": [
+    {
+     "t": "VistaPGlobal (cierre EE. UU.)",
+     "u": "https://vistapglobal.com/stocks-reverse-hard-as-tech-and-banks-drag-with-oracle-earnings-and-the-fed-rate-path-in-focus-daily-market-summary-for-monday-december-14-2026-amc-ant-eprx-googl-meta-modd-mu-orcl-ser/"
+    },
+    {
+     "t": "Eurasia Business News",
+     "u": "https://eurasiabusinessnews.com/2026/12/14/stock-market-today-december-14-2026-wall-street-slips-as-oracle-earnings-and-anthropic-lockup-loom/"
+    }
+   ]
+  },
+  {
+   "tema": "Semana de bancos centrales",
+   "texto": "==BCE y Banco de Inglaterra (BoE) deciden el jueves y el BoJ también esta semana==. Se esperan subidas de 25 pb casi sincronizadas. Europa no se mueve antes de conocerlas.",
+   "fuentes": [
+    {
+     "t": "Capital.es",
+     "u": "https://capital.es/economia/mercados-e-inversion/el-ibex-cierra-con-una-caida-del-0-13-pero-mantiene-los-19-000-puntos/242398"
+    },
+    {
+     "t": "GazeWire",
+     "u": "https://gazewire.com/economy/macroeconomics/global-bonds-pause-as-g7-central-banks-prepare-synchronized-rate-hikes"
+    }
+   ]
+  },
+  {
+   "tema": "Energía: menos prima de guerra",
+   "texto": "Tras el −6 % del viernes, el crudo se estabiliza y ==el gas europeo sigue cayendo== con GNL abundante. Abarata la energía y rebaja la inflación prevista, lo que da algo de margen al BCE.",
+   "fuentes": [
+    {
+     "t": "Longbridge",
+     "u": "https://longbridge.com/en/news/308700966"
+    },
+    {
+     "t": "Eurasia Business News",
+     "u": "https://eurasiabusinessnews.com/2026/12/14/stock-market-today-december-14-2026-wall-street-slips-as-oracle-earnings-and-anthropic-lockup-loom/"
+    }
+   ]
+  }
+ ],
+ "tipos": {
+  "texto": "Los tipos bajaron ligeramente en EE. UU. pese a la Fed dura: ==la caída de la bolsa empujó dinero hacia los bonos== (refugio), y el 10 años pasó de cerca del 4,90 % por la mañana a cerrar en el 4,86 % (−2,4 pb). El tramo corto apenas cede, porque ==el mercado sigue descontando otra subida en enero==: por eso la pendiente entre el 2 y el 10 años está en mínimos de dos años, una señal que suele anticipar enfriamiento económico.\n\nEn la zona euro, el Bund (bono alemán a 10 años) cotizó en torno al 3,11–3,12 %, ==en mínimos desde agosto==. La subida del BCE del jueves ya está descontada, y el crudo y el gas más baratos rebajan la inflación esperada a largo plazo. Nota: la serie AAA del BCE en el panel aún llega solo hasta el viernes (3,17 % en el 10 años), así que el dato de hoy es de prensa.",
+  "puntos": [
+   {
+    "bono": "EE. UU. 10 años",
+    "cambio": "−2,4 pb (4,86 %)",
+    "por_que": "==Compra de bonos como refugio== en la caída de la bolsa de la tarde.",
+    "fuentes": [
+     {
+      "t": "VistaPGlobal (cierre EE. UU.)",
+      "u": "https://vistapglobal.com/stocks-reverse-hard-as-tech-and-banks-drag-with-oracle-earnings-and-the-fed-rate-path-in-focus-daily-market-summary-for-monday-december-14-2026-amc-ant-eprx-googl-meta-modd-mu-orcl-ser/"
+     }
+    ]
+   },
+   {
+    "bono": "EE. UU. 2 años",
+    "cambio": "≈ −2 pb (4,74 % según prensa; FRED sin dato de hoy)",
+    "por_que": "Cae poco: ==~85 % de probabilidad de subida en enero== ancla el tramo corto.",
+    "fuentes": [
+     {
+      "t": "Eurasia Business News",
+      "u": "https://eurasiabusinessnews.com/2026/12/14/stock-market-today-december-14-2026-wall-street-slips-as-oracle-earnings-and-anthropic-lockup-loom/"
+     }
+    ]
+   },
+   {
+    "bono": "EE. UU. 30 años",
+    "cambio": "−2,5 pb (5,24 %)",
+    "por_que": "Mismo movimiento de refugio. La prima por plazo sigue alta por el déficit."
+   },
+   {
+    "bono": "Zona euro AAA 10 años (≈ Bund)",
+    "cambio": "Bund ≈ 3,11–3,12 % (BCE sin dato de hoy; viernes 3,17 %)",
+    "por_que": "==Mínimos desde agosto==: la subida del BCE está descontada y la energía barata rebaja la inflación esperada.",
+    "fuentes": [
+     {
+      "t": "IndexBox",
+      "u": "https://www.indexbox.io/blog/treasury-yields-fall-as-2s10s-spread-holds-near-two-year-low-bunds-drop-belgian-yields-rise/"
+     }
+    ]
+   },
+   {
+    "bono": "Diferencial España–Alemania",
+    "cambio": "53,8 pb (bono español 3,65 %)",
+    "por_que": "Estable: sin noticias de riesgo país. La periferia acompaña al Bund.",
+    "fuentes": [
+     {
+      "t": "Capital.es",
+      "u": "https://capital.es/economia/mercados-e-inversion/el-ibex-cierra-con-una-caida-del-0-13-pero-mantiene-los-19-000-puntos/242398"
+     }
+    ]
+   }
+  ],
+  "fuentes": [
+   {
+    "t": "VistaPGlobal (cierre EE. UU.)",
+    "u": "https://vistapglobal.com/stocks-reverse-hard-as-tech-and-banks-drag-with-oracle-earnings-and-the-fed-rate-path-in-focus-daily-market-summary-for-monday-december-14-2026-amc-ant-eprx-googl-meta-modd-mu-orcl-ser/"
+   },
+   {
+    "t": "Eurasia Business News",
+    "u": "https://eurasiabusinessnews.com/2026/12/14/stock-market-today-december-14-2026-wall-street-slips-as-oracle-earnings-and-anthropic-lockup-loom/"
+   },
+   {
+    "t": "IndexBox",
+    "u": "https://www.indexbox.io/blog/treasury-yields-fall-as-2s10s-spread-holds-near-two-year-low-bunds-drop-belgian-yields-rise/"
+   }
+  ]
+ },
+ "fondos": {
+  "texto": "",
+  "suben": [],
+  "bajan": []
+ },
+ "agenda": [
+  {
+   "fecha": "2026-12-15",
+   "evento": "Precios de producción (IPP) de noviembre en EE. UU. y encuesta ZEW alemana",
+   "por_que_importa": "==Un IPP alto reforzaría la subida de la Fed en enero==; el ZEW mide el ánimo de los inversores en Alemania."
+  },
+  {
+   "fecha": "2026-12-15",
+   "evento": "Empieza a vencer el lock-up de Anthropic (~300 millones de acciones)",
+   "por_que_importa": "Más papel a la venta en un valor clave de la IA; ==puede pesar en el Nasdaq==."
+  },
+  {
+   "fecha": "2026-12-16",
+   "evento": "Ventas minoristas de EE. UU. e índices PMI (gestores de compras) preliminares de la zona euro",
+   "por_que_importa": "Termómetro del consumo con tipos al alza; ==el PMI dirá si la industria europea aguanta==."
+  },
+  {
+   "fecha": "2026-12-17",
+   "evento": "Reuniones del BCE (con proyecciones) y del BoE",
+   "por_que_importa": "Subida de 25 pb del BCE descontada (depósito al 2,75 %): ==importa el mensaje para 2027==. El BoE está más ajustado."
+  },
+  {
+   "fecha": "2026-12-17",
+   "evento": "Resultados de Micron",
+   "por_que_importa": "Prueba de fuego para ==la demanda de memoria para IA== tras la caída de los chips asiáticos."
+  },
+  {
+   "fecha": "2026-12-18",
+   "evento": "Decisión del Banco de Japón (BoJ)",
+   "por_que_importa": "Se espera subida al 1,50 %: ==un yen más fuerte== afecta al Nikkei y a los fondos con Japón."
+  }
+ ],
+ "glosario": [
+  {
+   "sigla": "IA",
+   "def": "Inteligencia artificial."
+  },
+  {
+   "sigla": "Fed",
+   "def": "Reserva Federal, el banco central de EE. UU."
+  },
+  {
+   "sigla": "BCE",
+   "def": "Banco Central Europeo."
+  },
+  {
+   "sigla": "BoE",
+   "def": "Bank of England, el banco central del Reino Unido."
+  },
+  {
+   "sigla": "BoJ",
+   "def": "Bank of Japan, el banco central de Japón."
+  },
+  {
+   "sigla": "Tankan",
+   "def": "Encuesta trimestral del Banco de Japón sobre la confianza de las empresas."
+  },
+  {
+   "sigla": "Lock-up",
+   "def": "Periodo tras una salida a bolsa en el que los accionistas iniciales no pueden vender; al vencer, aumenta la oferta de acciones."
+  },
+  {
+   "sigla": "VIX",
+   "def": "Índice de volatilidad implícita del S&P 500; sube cuando crece el miedo."
+  },
+  {
+   "sigla": "TIR",
+   "def": "Tasa interna de rentabilidad: lo que rinde un bono si se mantiene hasta el vencimiento."
+  },
+  {
+   "sigla": "pb",
+   "def": "Punto básico: 0,01 puntos porcentuales."
+  },
+  {
+   "sigla": "TTF",
+   "def": "Title Transfer Facility, el mercado de referencia del gas natural en Europa (Países Bajos)."
+  },
+  {
+   "sigla": "GNL",
+   "def": "Gas natural licuado, transportado en barco."
+  },
+  {
+   "sigla": "WTI",
+   "def": "West Texas Intermediate, el crudo de referencia en EE. UU."
+  },
+  {
+   "sigla": "DXY",
+   "def": "Índice del dólar frente a una cesta de seis grandes divisas."
+  },
+  {
+   "sigla": "IPP",
+   "def": "Índice de precios de producción: lo que cobran las empresas por sus productos."
+  },
+  {
+   "sigla": "ZEW",
+   "def": "Encuesta del instituto alemán ZEW sobre las expectativas de los inversores."
+  },
+  {
+   "sigla": "PMI",
+   "def": "Purchasing Managers' Index: encuesta a los gestores de compras; por encima de 50 indica expansión."
+  },
+  {
+   "sigla": "FRED",
+   "def": "Federal Reserve Economic Data, la base de datos de la Fed de San Luis."
+  }
+ ],
+ "generado": "2026-12-14T23:20"
+}
