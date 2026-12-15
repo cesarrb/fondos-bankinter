@@ -1,21 +1,22 @@
 {
  "periodo": "diario",
  "clave": "2026-12-14",
- "fase": "mercado",
+ "fase": "completo",
  "titulo": "Wall Street se da la vuelta: banca y tecnología lastran; Asia rebota y Europa, plana",
- "resumen": "Wall Street empezó la semana en verde y acabó ==dándose la vuelta con fuerza==: S&P 500 −1,2 % (6.985), Nasdaq 100 −1,4 %, Dow Jones −1,0 % y Russell 2000 −1,0 %. Tiraron hacia abajo dos bloques. La tecnología, porque ==siguen las dudas sobre la rentabilidad del gasto en inteligencia artificial (IA)== y porque el martes vence el bloqueo (lock-up) de unos 300 millones de acciones de Anthropic, lo que añade papel a la venta. Y la banca: ==JPMorgan cedió casi un 3 % y Bank of America y Wells Fargo un 2 %==, en un sector que lleva un mes rezagado. De fondo, una Reserva Federal (Fed) que subió tipos la semana pasada y ==ya anticipa más subidas en 2027== (el mercado da en torno a un 85 % a otra en enero). El VIX (volatilidad del S&P 500) subió un 5,9 %, hasta 24,6.\n\nAsia, en cambio, ==recuperó parte del desplome del viernes==: Nikkei +1,9 %, ayudado por una encuesta Tankan del Banco de Japón (BoJ) mejor de lo esperado entre las grandes industrias, Kospi (Corea) +1,2 % y Taiex (Taiwán) +0,6 % con rebote de los fabricantes de chips. Ese rebote, sin embargo, se hizo antes de la recaída de la tarde en Nueva York.\n\nEuropa se quedó ==plana a la espera del Banco Central Europeo (BCE) del jueves==: Euro Stoxx 50 sin cambios, DAX +0,2 %, CAC −0,2 %, FTSE 100 −0,3 % e IBEX −0,1 % (19.018), que mantiene los 19.000. En el IBEX subieron ==las eléctricas (Iberdrola +1,2 %, Endesa +1,0 %), que se benefician de tipos largos más bajos==, y Telefónica (+2,3 %); bajaron ArcelorMittal (−2,1 %) y Enagás, que descontaba dividendo.\n\nEn materias primas, el ==gas europeo (TTF) cayó un 6,4 %, por debajo de 70 €/MWh por primera vez desde septiembre==, con importaciones de gas natural licuado (GNL) cerca de récord y tras la bajada de la prima de guerra con Irán. El petróleo se estabilizó (Brent 84,7 $) tras el −6 % del viernes. ==El dólar fuerte hundió los metales==: oro −1,6 % (3.683 $) y plata −3,0 %; el euro bajó un 0,6 %, hasta 1,075 dólares. El bitcóin perdió un 2,3 %.",
+ "resumen": "Wall Street empezó la semana en verde y acabó ==dándose la vuelta con fuerza==: S&P 500 −1,2 % (6.985), Nasdaq 100 −1,4 %, Dow Jones −1,0 % y Russell 2000 −1,0 %. Tiraron hacia abajo dos bloques. La tecnología, porque ==siguen las dudas sobre la rentabilidad del gasto en inteligencia artificial (IA)== y porque el martes vence el bloqueo (lock-up) de unos 300 millones de acciones de Anthropic, lo que añade papel a la venta. Y la banca: ==JPMorgan cedió casi un 3 % y Bank of America y Wells Fargo un 2 %==, en un sector que lleva un mes rezagado. De fondo, una Reserva Federal (Fed) que subió tipos la semana pasada y ==ya anticipa más subidas en 2027== (el mercado da en torno a un 85 % a otra en enero). El VIX (volatilidad del S&P 500) subió un 5,9 %, hasta 24,6.\n\nAsia, en cambio, ==recuperó parte del desplome del viernes==: Nikkei +1,9 %, ayudado por una encuesta Tankan del Banco de Japón (BoJ) mejor de lo esperado entre las grandes industrias, Kospi (Corea) +1,3 % y Taiex (Taiwán) +0,6 % con rebote de los fabricantes de chips. Ese rebote, sin embargo, se hizo antes de la recaída de la tarde en Nueva York.\n\nEuropa se quedó ==plana a la espera del Banco Central Europeo (BCE) del jueves==: Euro Stoxx 50 sin cambios, DAX +0,2 %, CAC −0,2 %, FTSE 100 −0,3 % e IBEX −0,1 % (19.018), que mantiene los 19.000. En el IBEX subieron ==las eléctricas (Iberdrola +1,2 %, Endesa +1,0 %), que se benefician de tipos largos más bajos==, y Telefónica (+2,3 %); bajaron ArcelorMittal (−2,1 %) y Enagás, que descontaba dividendo.\n\nEn materias primas, el ==gas europeo (TTF) cayó un 5,7 %, por debajo de 70 €/MWh por primera vez desde septiembre==, con importaciones de gas natural licuado (GNL) cerca de récord y tras la bajada de la prima de guerra con Irán. El petróleo se estabilizó (Brent 84,7 $) tras el −6 % del viernes. ==El dólar fuerte hundió los metales==: oro −1,5 % y plata −3,6 %; el euro bajó un 0,6 %, hasta 1,075 dólares. El bitcóin perdió un 2,3 %.\n\nEn los fondos, ==el lunes fue sobre todo el día del desfase==: muchos fondos de Luxemburgo publican con fecha 14 un valor liquidativo calculado con el cierre del viernes en Nueva York, cuando el Nasdaq 100 subió un 1,3 % con los chips. Por eso los tecnológicos encabezan las subidas aunque Wall Street cayera el lunes; ==la caída del lunes se verá en el VL del martes==.",
  "claves": [
   "==Giro a la baja en Wall Street==: S&P 500 −1,2 % y Nasdaq 100 −1,4 %, con tecnología y bancos en cabeza.",
   "La Fed ya ha subido a 4,00–4,25 % y ==el mercado da ~85 % a otra subida en enero==.",
-  "Asia rebota (Nikkei +1,9 %, Kospi +1,2 %) tras el desplome de la semana pasada.",
+  "Asia rebota (Nikkei +1,9 %, Kospi +1,3 %) tras el desplome de la semana pasada.",
   "Europa, plana antes del BCE del jueves, que tiene ==una subida de 25 pb totalmente descontada==.",
-  "==Gas TTF −6,4 %, por debajo de 70 €/MWh==; el oro (−1,6 %) y la plata (−3 %) sufren con el dólar fuerte.",
-  "Los bonos hacen de refugio: el 10 años de EE. UU. baja 2,4 pb (4,86 %)."
+  "==Gas TTF −5,7 %, por debajo de 70 €/MWh==; el oro (−1,5 %) y la plata (−3,6 %) sufren con el dólar fuerte.",
+  "Los bonos hacen de refugio: el 10 años de EE. UU. baja 2,4 pb (4,86 %).",
+  "Fondos: ==tecnológicos +3 % a +5 % por el rebote del viernes en Nueva York== (desfase de un día); bajan emergentes y oro."
  ],
  "suben": [
   {
    "activo": "Nikkei 225 (Japón)",
-   "cambio": "+1,89 %",
+   "cambio": "+1,94 %",
    "por_que": "Rebote técnico tras el −3,8 % del viernes y ==Tankan mejor de lo esperado== (grandes industrias, 27 frente a 26): la confianza empresarial aguanta.",
    "fuentes": [
     {
@@ -26,7 +27,7 @@
   },
   {
    "activo": "Kospi (Corea)",
-   "cambio": "+1,16 %",
+   "cambio": "+1,32 %",
    "por_que": "==Rebote de los chips== (Samsung, SK Hynix) tras caer un 5,4 % el viernes; recompra tras el castigo, no una noticia nueva.",
    "fuentes": [
     {
@@ -109,7 +110,7 @@
   },
   {
    "activo": "Gas natural europeo (TTF)",
-   "cambio": "−6,35 %",
+   "cambio": "−5,72 %",
    "por_que": "==Primera vez por debajo de 70 €/MWh desde septiembre==: importaciones de GNL cerca de récord y menor prima de guerra. Lo frena el bajo nivel de reservas (58 % frente al 78 % de la media).",
    "fuentes": [
     {
@@ -124,7 +125,7 @@
   },
   {
    "activo": "Plata",
-   "cambio": "−3,02 %",
+   "cambio": "−3,61 %",
    "por_que": "==Dólar fuerte y tipos reales altos==: el metal no da rentabilidad y pierde atractivo cuando la Fed sube. La plata amplifica los movimientos del oro.",
    "fuentes": [
     {
@@ -135,7 +136,7 @@
   },
   {
    "activo": "Oro",
-   "cambio": "−1,62 %",
+   "cambio": "−1,45 %",
    "por_que": "Mismo mecanismo: ==dólar al alza y apuestas por más subidas de la Fed==. Le da soporte que el banco central chino lleve 25 meses comprando.",
    "fuentes": [
     {
@@ -294,9 +295,85 @@
   ]
  },
  "fondos": {
-  "texto": "",
-  "suben": [],
-  "bajan": []
+  "texto": "Cobertura buena para un lunes: ==1.391 fondos con valor liquidativo (VL) del día== (490 de Bankinter y 901 de IronIA; ABANCA aún no ha publicado). Medianas: ==renta variable +0,58 %==, mixtos +0,27 %, renta fija +0,08 %, monetarios +0,02 % y alternativos 0,00 %.\n\nLa clave es otra vez ==el desfase horario==. La mayoría de los fondos luxemburgueses de renta variable de EE. UU. y global calcula el VL de un día con los precios de cierre del día anterior en Nueva York. Así, el VL del lunes recoge ==el rebote del viernes (Nasdaq 100 +1,3 %, índice de semiconductores de Filadelfia ≈ +4,5 %)==, no la caída del lunes (−1,4 %), que aparecerá mañana. Es la vuelta del −5 % a −6,5 % que esos mismos fondos marcaron el viernes con el desplome del jueves.\n\nEl efecto se ve al revés en ==algunos fondos alemanes y austriacos (DWS, Raiffeisen), que van con un día más de retraso==: el viernes subieron y hoy recogen el hundimiento de los chips asiáticos y americanos. También bajan ==las mineras de oro y los recursos naturales==, por el oro y la plata a la baja y el petróleo del viernes (−6 %). Casi todo el ranking son clases en euros o cubiertas (H), así que la divisa apenas pesa; donde no lo están, ==el euro más débil (−0,6 % frente al dólar) suma unas décimas==.",
+  "suben": [
+   {
+    "isin": "LU1861216510",
+    "por_que": "Tecnología de la «próxima generación», cubierta a euros: ==Lumentum, NVIDIA, Micron, SanDisk, AMD y Tower Semiconductor==, casi todo chips, memoria y óptica para centros de datos. Es lo que más rebotó el viernes en Nueva York (semiconductores ≈ +4,5 %). Devuelve parte del −6,5 % del VL del viernes. En Bankinter."
+   },
+   {
+    "isin": "LU1822773716",
+    "por_que": "Tecnología global cubierta a euros: ==NVIDIA, Broadcom, AMD, TSMC y Lam Research== pesan más de un 25 %. Recoge el rebote de los chips del viernes; también lleva Samsung (4 %), que en cambio cayó el viernes en Seúl, lo que resta algo. En Bankinter."
+   },
+   {
+    "isin": "LU1602119973",
+    "por_que": "Tecnología global de T. Rowe Price, ==clase cubierta (Ah)==: el +4 % es casi todo mercado, sin efecto divisa. Mismo motor: rebote de los semiconductores del viernes, con el VL de un día de retraso. En Bankinter."
+   },
+   {
+    "isin": "LU1548497699",
+    "por_que": "Inteligencia artificial de Allianz: ==NVIDIA, TSMC, Broadcom, Lam Research y Micron==, junto con nombres menos tecnológicos (Eli Lilly, JPMorgan, Caterpillar). La parte de chips explica el +3,3 %; ==la banca, que cayó el lunes, aún no está en este VL==. En Bankinter."
+   },
+   {
+    "isin": "LU1438969195",
+    "por_que": "Grandes empresas de crecimiento de EE. UU. en euros sin cubrir: ==NVIDIA, Broadcom y AMD suman un 25 %==. Al rebote del viernes se suman unas décimas por el dólar más fuerte. En Bankinter."
+   },
+   {
+    "isin": "LU1121088667",
+    "por_que": "Bolsa de EE. UU. de Morgan Stanley (estilo crecimiento concentrado), clase en dólares: ==+2,64 % en dólares y +3,27 % en euros==. La diferencia (≈ 0,6 puntos) es ==el efecto divisa==: el euro cayó un 0,6 % frente al dólar el lunes. En IronIA."
+   },
+   {
+    "isin": "LU0280435388",
+    "por_que": "Transición energética: ==Broadcom, Marvell, Infineon, Applied Materials y Lattice== (semiconductores para electrificación y centros de datos) junto a eléctricas como Iberdrola y NextEra. Doble apoyo: el rebote de los chips del viernes y ==las eléctricas al alza con tipos largos más bajos==. En Bankinter."
+   },
+   {
+    "isin": "LU1279334210",
+    "por_que": "Robótica y automatización: ==ASML, Lam Research, NVIDIA y TSMC== más software (Salesforce, ServiceNow, Snowflake). El software también rebotó el viernes. Su parte europea (ASML), en cambio, apenas se movió. En Bankinter."
+   }
+  ],
+  "bajan": [
+   {
+    "isin": "DE0008474149",
+    "por_que": "Fondo alemán que invierte casi todo (99,5 %) en el DWS Invest Artificial Intelligence. ==Va con un día más de retraso==: el viernes subió un 0,9 % mientras los fondos de tecnología de Luxemburgo caían un 5–6,5 %. Hoy recoge, por tanto, ==el desplome del jueves de las tecnológicas==. No es una noticia propia del fondo. En Bankinter."
+   },
+   {
+    "isin": "AT0000745872",
+    "por_que": "Emergentes de Raiffeisen (Austria). El viernes subió un 1,4 %, el día en que ==Taiwán y Corea se hundieron más de un 5 %==; hoy cae un 3,5 %. Es el mismo desfase: ==recoge con un día de retraso el castigo a los chips asiáticos== (TSMC, Samsung, SK Hynix). En IronIA."
+   },
+   {
+    "isin": "DE0009773010",
+    "por_que": "Emergentes de DWS (Alemania), con el mismo patrón: ==+1,3 % el viernes y −3,4 % el lunes==. Su peso en Taiwán y Corea explica la caída; el rebote asiático del lunes (Kospi +1,3 %) llegará previsiblemente en el próximo VL. En IronIA."
+   },
+   {
+    "isin": "LU1223083087",
+    "por_que": "Mineras de oro (==Barrick, Agnico Eagle, Newmont, Northern Star==), con buena parte cubierta a euros. Las mineras amplifican el metal: ==oro −1,5 % y plata −3,6 % el lunes== con el dólar fuerte y la Fed apuntando a más subidas. Acumula −4,5 % en dos sesiones. En Bankinter y ABANCA."
+   },
+   {
+    "isin": "LU1706853931",
+    "por_que": "Materias primas diversificadas (Amundi), clase en euros. ==Recoge con retraso el −6 % del petróleo del viernes== y suma la caída de los metales preciosos y el cobre (−2,9 %). En IronIA."
+   },
+   {
+    "isin": "LU0326422689",
+    "por_que": "Mineras de oro de BlackRock, ==cubiertas a euros==: la caída es del metal y de las mineras, no de la divisa. Mismo motor: ==dólar y tipos al alza pesan sobre el oro==, que no da rentabilidad. En Bankinter."
+   },
+   {
+    "isin": "LU1213835942",
+    "por_que": "Latinoamérica: ==Petrobras, Vale, Grupo México, Nu e Itaú==. Pesan el petróleo barato (Petrobras), el cobre a la baja (Grupo México, Vale) y el Bovespa −1 %. En Bankinter."
+   },
+   {
+    "isin": "LU0374901568",
+    "por_que": "Energía global (Shell, ExxonMobil, Galp, Chevron, SLB): ==sigue digiriendo el −6 % del Brent del viernes==, cuando el mercado empezó a descontar menos prima de guerra con Irán. El petróleo apenas se movió el lunes. En Bankinter."
+   }
+  ],
+  "por_clase": [
+   {
+    "clase": "Renta variable",
+    "texto": "Mediana +0,58 % (747 fondos): ==ganan los que recogen el viernes de Nueva York== (tecnología y crecimiento de EE. UU.); pierden emergentes con desfase, oro, energía y recursos naturales."
+   },
+   {
+    "clase": "Renta fija",
+    "texto": "Mediana +0,08 % (449 fondos): ==TIR a la baja a ambos lados del Atlántico== (Bund en mínimos desde agosto), un ligero viento a favor de los fondos de duración."
+   }
+  ]
  },
  "agenda": [
   {
@@ -404,5 +481,5 @@
    "def": "Federal Reserve Economic Data, la base de datos de la Fed de San Luis."
   }
  ],
- "generado": "2026-12-14T23:20"
+ "generado": "2026-12-15T10:15"
 }
