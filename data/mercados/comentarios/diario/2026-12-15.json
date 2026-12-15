@@ -1,0 +1,440 @@
+{
+ "periodo": "diario",
+ "clave": "2026-12-15",
+ "fase": "mercado",
+ "titulo": "Precios industriales calientes y dudas en la IA: caída general; Oracle se salva",
+ "resumen": "Segundo día seguido de ventas en Wall Street, esta vez más extendidas: S&P 500 −1,3 % (6.893), Dow Jones −1,6 % (−786 puntos, 47.714), Russell 2000 −1,3 % y Nasdaq 100 −0,9 %. El detonante fue el índice de precios de producción (IPP) de noviembre: la cifra general bajó un 0,1 % como se esperaba, pero ==el IPP subyacente subió un 0,4 %, el doble de lo previsto==. Eso refuerza la idea de que la Reserva Federal (Fed) seguirá subiendo tipos en 2027; ==el mercado da ya en torno a un 80 % a otra subida en enero==, y John Williams (Fed de Nueva York) dijo que más endurecimiento será probablemente adecuado. Con el dinero más caro, ==pesan más las dudas sobre cómo se financia el gasto en inteligencia artificial (IA)==: Nvidia cayó más de un 3 %, hasta mínimos del año, tras informaciones de que frena envíos de chips de IA a China, y el sector tecnológico del S&P 500 ya está más de un 20 % por debajo de su máximo (mercado bajista). La excepción fue ==Oracle, cerca de +10 % tras batir previsiones==, aunque su flujo de caja muy negativo alimenta el debate de fondo. La salud encadenó siete sesiones a la baja (Pfizer −4,6 %). El VIX (volatilidad del S&P 500) subió a 25,4.\n\nAsia abrió el día con fuertes caídas en los chips: ==Kospi (Corea) −2,4 % al cierre oficial (5.010)== y Taiex (Taiwán) −2,5 %. En Corea se juntaron la venta neta de extranjeros (unos 2,8 billones de wones), ==el fin de la recompra de acciones de SK Hynix (99 % ejecutada), que venía sosteniendo el índice==, y un desplome de la banca (−7 %) porque la curva coreana se invirtió y eso estrecha su margen. Nikkei −0,7 %, Hang Seng −1,1 % y Shanghái plano, con datos chinos flojos de consumo (ventas minoristas +0,5 %). El ETF de emergentes EEM cayó un 3,0 %.\n\nEuropa cerró a la baja antes de un jueves con subidas del Banco Central Europeo (BCE) y del Banco de Inglaterra (BoE): Euro Stoxx 50 −1,1 %, Stoxx 600 −1,2 %, ==banca europea −2,2 %, en mínimos desde junio==, y chips (ASML, BE Semiconductor, Infineon) a la baja. Pesó también la encuesta ZEW alemana, que ==cayó a 24,0, peor de lo esperado==. FTSE 100 −1,4 %, CAC −1,1 %, DAX −0,9 % e IBEX −0,7 % (18.878), que pierde los 19.000.\n\nEn materias primas, ==el petróleo cayó a mínimos de cuatro meses== (Brent −3,5 % en el panel, 81,8 $; WTI −2,0 %) porque los temores sobre el crecimiento y el exceso de oferta pesan más que los ataques en Ormuz. ==El oro (+1,1 %) y la plata (+3,1 %) rebotaron== tras la caída del lunes, como refugio. Bitcoin perdió los 45.000 $ (−1,1 %). Nota sobre los datos: el trigo aparece en el panel con +6,4 %, pero ==es un salto por el cambio de contrato de futuros== (venció el de diciembre); en realidad sigue en mínimos de diez meses.",
+ "claves": [
+  "==IPP subyacente de EE. UU. +0,4 % (el doble de lo esperado)==: más presión para que la Fed vuelva a subir en enero (~80 %).",
+  "Caída general de bolsas: S&P 500 −1,3 %, Dow −1,6 %, Euro Stoxx 50 −1,1 %, IBEX −0,7 % (pierde los 19.000).",
+  "==Chips y banca, los más castigados==: Kospi −2,4 % al cierre, Taiex −2,5 %, banca europea −2,2 % y coreana −7 %.",
+  "Oracle +10 % tras resultados, pero Nvidia marca mínimos del año y la tecnología del S&P 500 entra en mercado bajista.",
+  "Petróleo en mínimos de cuatro meses (Brent ~82 $) por miedo al crecimiento; ==oro y plata rebotan como refugio==.",
+  "Los bonos largos de EE. UU. apenas bajan (10 años 4,84 %): ==la huida a refugio compensó el dato de precios==."
+ ],
+ "suben": [
+  {
+   "activo": "Plata",
+   "cambio": "+3,1 % (43,0 $)",
+   "por_que": "Rebote tras la caída del lunes; ==demanda de refugio con las bolsas a la baja== y un dólar que cedió algo desde máximos anuales. Su parte industrial también acompañó al cobre.",
+   "fuentes": [
+    {
+     "t": "Kitco",
+     "u": "http://www.kitco.com/news/article/2026-12-15/gold-and-silver-prices-rebound-despite-hotter-expected-core-ppi-kitco-am"
+    }
+   ]
+  },
+  {
+   "activo": "Cobre",
+   "cambio": "+1,5 %",
+   "por_que": "Recuperación técnica con el dólar algo más débil y el repunte del crédito bancario en China, que compensa en parte unas ventas minoristas flojas. Sin noticia concreta de oferta.",
+   "fuentes": [
+    {
+     "t": "Yahoo Finance (dpa, Asia)",
+     "u": "https://finance.yahoo.com/markets/world-indices/articles/asian-shares-fall-ai-tech-093318621.html"
+    }
+   ]
+  },
+  {
+   "activo": "Oro",
+   "cambio": "+1,1 % (3.729 $)",
+   "por_que": "==Refugio frente a la caída de las bolsas== y rebote tras −2 % el lunes. Cedió parte de la subida tras el IPP (tipos al alza encarecen no tener cupón), pero cerró en positivo.",
+   "fuentes": [
+    {
+     "t": "Kitco",
+     "u": "http://www.kitco.com/news/article/2026-12-15/gold-and-silver-prices-rebound-despite-hotter-expected-core-ppi-kitco-am"
+    },
+    {
+     "t": "FXStreet",
+     "u": "https://www.fxstreet.com/analysis/us-ppi-surprise-fuels-80-fed-rate-hike-odds-gold-reclaims-3-700-as-bitcoin-slides-below-45-000-202612151735"
+    }
+   ]
+  },
+  {
+   "activo": "Gas europeo (TTF)",
+   "cambio": "+0,9 % (71,0 €/MWh)",
+   "por_que": "Ligero rebote tras caer por debajo de 70 €/MWh el lunes; sin noticia concreta: recogida de beneficios tras −5,7 % del día anterior.",
+   "fuentes": []
+  },
+  {
+   "activo": "VIX",
+   "cambio": "+3,2 % (25,4)",
+   "por_que": "La volatilidad esperada sube con la segunda caída seguida del S&P 500: ==más demanda de coberturas== ante una Fed que endurece y una tecnología en mercado bajista.",
+   "fuentes": [
+    {
+     "t": "CNBC (directo del 15-12)",
+     "u": "https://cnbc.com/2026/12/14/stock-market-today-live-updates.html"
+    }
+   ]
+  },
+  {
+   "activo": "Euro / franco suizo",
+   "cambio": "+0,2 % (0,932)",
+   "por_que": "Leve debilidad del franco; sin noticia concreta. El franco no actuó hoy como refugio frente al euro.",
+   "fuentes": []
+  }
+ ],
+ "bajan": [
+  {
+   "activo": "Kospi (Corea)",
+   "cambio": "−2,4 % al cierre oficial (5.010); el panel registra 4.954 (−3,5 %)",
+   "por_que": "==Termina la recompra de SK Hynix== (19,2 billones de wones comprados desde finales de octubre), que compensaba la venta extranjera; además, la banca cayó un 7 % por la inversión de la curva coreana. La cifra del panel recoge un nivel más bajo que el cierre oficial.",
+   "fuentes": [
+    {
+     "t": "The Korea Times",
+     "u": "https://www.koreatimes.co.kr/economy/20261215/kospi-barely-holds-5000-as-sk-hynix-buyback-winds-down"
+    },
+    {
+     "t": "Yahoo Finance (dpa, Asia)",
+     "u": "https://finance.yahoo.com/markets/world-indices/articles/asian-shares-fall-ai-tech-093318621.html"
+    }
+   ]
+  },
+  {
+   "activo": "Petróleo Brent",
+   "cambio": "−3,5 % (81,8 $)",
+   "por_que": "==Mínimos de cuatro meses: el miedo a una economía más lenta y el exceso de oferta== pesan más que los ataques a buques en Ormuz. Petróleo más barato = menos inflación esperada. La prensa sitúa la caída en torno a −2,3 % (82,9 $); el panel registra algo más.",
+   "fuentes": [
+    {
+     "t": "Reuters vía Investing.com",
+     "u": "https://www.investing.com/news/commodities-news/oil-prices-fall-to-fourmonth-low-as-demand-worries-outweigh-shipping-threats-5088032"
+    }
+   ]
+  },
+  {
+   "activo": "Taiex (Taiwán)",
+   "cambio": "−2,5 %",
+   "por_que": "Venta de fabricantes de chips (TSMC −2,4 %) por las dudas sobre la financiación de la IA y el frenazo de Nvidia en China.",
+   "fuentes": [
+    {
+     "t": "CNBC (directo del 15-12)",
+     "u": "https://cnbc.com/2026/12/14/stock-market-today-live-updates.html"
+    },
+    {
+     "t": "ZeroHedge (Oracle y Nvidia)",
+     "u": "https://www.zerohedge.com/markets/futures-rise-after-oracle-beat-masks-24-billion-cash-bonfire-nvidia-halts-china-shipments"
+    }
+   ]
+  },
+  {
+   "activo": "MSCI Emergentes (EEM)",
+   "cambio": "−3,0 %",
+   "por_que": "Concentra Corea y Taiwán (chips) y además ==sufre por un dólar cerca de máximos anuales==, que encarece la financiación de los emergentes.",
+   "fuentes": [
+    {
+     "t": "Yahoo Finance (dpa, Asia)",
+     "u": "https://finance.yahoo.com/markets/world-indices/articles/asian-shares-fall-ai-tech-093318621.html"
+    }
+   ]
+  },
+  {
+   "activo": "Dow Jones",
+   "cambio": "−1,6 % (−786 puntos)",
+   "por_que": "Caída amplia tras el IPP subyacente caliente: ==más subidas de la Fed restan valor a las empresas cíclicas y a la banca==. Salud (siete días a la baja), bancos y Home Depot lastraron; el índice entra en negativo en el año.",
+   "fuentes": [
+    {
+     "t": "CNBC (directo del 15-12)",
+     "u": "https://cnbc.com/2026/12/14/stock-market-today-live-updates.html"
+    }
+   ]
+  },
+  {
+   "activo": "S&P 500",
+   "cambio": "−1,3 % (6.893)",
+   "por_que": "Tecnología en mercado bajista (>20 % bajo máximos) y Nvidia en mínimos del año; Oracle (+10 %) no bastó para compensar.",
+   "fuentes": [
+    {
+     "t": "CNBC (directo del 15-12)",
+     "u": "https://cnbc.com/2026/12/14/stock-market-today-live-updates.html"
+    }
+   ]
+  },
+  {
+   "activo": "Stoxx Europe 600",
+   "cambio": "−1,2 % (634,7)",
+   "por_que": "==Banca −2,2 % (mínimos desde junio)== y chips a la baja; ZEW alemán peor de lo esperado (24,0) y prudencia antes del BCE y el BoE del jueves.",
+   "fuentes": [
+    {
+     "t": "Reuters vía Yahoo Finance (Europa)",
+     "u": "https://finance.yahoo.com/markets/world-indices/articles/european-shares-open-lower-tech-082326480.html"
+    },
+    {
+     "t": "CNBC (directo del 15-12)",
+     "u": "https://cnbc.com/2026/12/14/stock-market-today-live-updates.html"
+    }
+   ]
+  },
+  {
+   "activo": "Bitcoin",
+   "cambio": "−1,1 % (45.187 $)",
+   "por_que": "Pierde los 45.000 $ en sesión: ==activo de riesgo muy sensible a la liquidez==, castigado por la perspectiva de más subidas de la Fed.",
+   "fuentes": [
+    {
+     "t": "FXStreet",
+     "u": "https://www.fxstreet.com/analysis/us-ppi-surprise-fuels-80-fed-rate-hike-odds-gold-reclaims-3-700-as-bitcoin-slides-below-45-000-202612151735"
+    }
+   ]
+  }
+ ],
+ "drivers": [
+  {
+   "tema": "Inflación en EE. UU. y Reserva Federal (Fed)",
+   "texto": "El IPP general de noviembre bajó un 0,1 % (en línea), pero ==el subyacente subió un 0,4 %, el doble de lo previsto==. Es un dato que adelanta presiones en los precios al consumo, así que refuerza otra subida de la Fed en enero (en torno a un 80 % descontado). Williams (Fed de Nueva York) y Musalem (Fed de San Luis) ya hablaron de más endurecimiento en 2027. ==Tipos más altos reducen el valor presente de los beneficios futuros==, sobre todo de las tecnológicas.",
+   "fuentes": [
+    {
+     "t": "CNBC (directo del 15-12)",
+     "u": "https://cnbc.com/2026/12/14/stock-market-today-live-updates.html"
+    },
+    {
+     "t": "FXStreet",
+     "u": "https://www.fxstreet.com/analysis/us-ppi-surprise-fuels-80-fed-rate-hike-odds-gold-reclaims-3-700-as-bitcoin-slides-below-45-000-202612151735"
+    },
+    {
+     "t": "Yahoo Finance (IPP)",
+     "u": "https://finance.yahoo.com/economy/policy/articles/us-ppi-cools-5-7-134353132.html"
+    }
+   ]
+  },
+  {
+   "tema": "Dudas sobre la financiación de la inteligencia artificial (IA)",
+   "texto": "Oracle batió previsiones y subió cerca de un 10 %, pero ==su flujo de caja libre fue de −24.000 millones de dólares== y su cartera de pedidos pendientes bajó; Nvidia, en mínimos del año, frena envíos de chips de IA a China. El mercado se pregunta quién paga el gasto en centros de datos con el dinero cada vez más caro. Anthropic, cuyo lock-up liberó hasta 303 millones de acciones, aguantó al alza.",
+   "fuentes": [
+    {
+     "t": "ZeroHedge (Oracle y Nvidia)",
+     "u": "https://www.zerohedge.com/markets/futures-rise-after-oracle-beat-masks-24-billion-cash-bonfire-nvidia-halts-china-shipments"
+    },
+    {
+     "t": "CNBC (directo del 15-12)",
+     "u": "https://cnbc.com/2026/12/14/stock-market-today-live-updates.html"
+    },
+    {
+     "t": "24/7 Wall St. (Anthropic)",
+     "u": "https://247wallst.com/investing/2026/12/15/anthropic-has-got-stock-thats-for-sale-out-the-wazoo-says-jim-cramer-anthropic-just-rose-5-as-303-million-shares-unlock/"
+    }
+   ]
+  },
+  {
+   "tema": "Corea: se acaba un comprador clave",
+   "texto": "==SK Hynix ha ejecutado el 99 % de su recompra de 20 billones de wones==, que había absorbido casi toda la venta extranjera desde octubre. Sin ese apoyo, el Kospi perdió de nuevo los 5.000 puntos en la sesión; la banca cayó un 7 % porque el bono coreano a 2 años ya rinde más que el de 10 (curva invertida), lo que estrecha su margen.",
+   "fuentes": [
+    {
+     "t": "The Korea Times",
+     "u": "https://www.koreatimes.co.kr/economy/20261215/kospi-barely-holds-5000-as-sk-hynix-buyback-winds-down"
+    }
+   ]
+  },
+  {
+   "tema": "Europa a la espera del BCE y del BoE",
+   "texto": "El BCE subirá previsiblemente 25 pb el jueves (depósito al 2,75 %) y el BoE también es probable. ==La banca europea cayó a mínimos desde junio== y el ZEW alemán decepcionó. En Reino Unido, ==el paro subió al 4,7 %== y los salarios se moderaron, lo que restó algo de probabilidad a la subida del BoE y debilitó la libra.",
+   "fuentes": [
+    {
+     "t": "Reuters vía Yahoo Finance (Europa)",
+     "u": "https://finance.yahoo.com/markets/world-indices/articles/european-shares-open-lower-tech-082326480.html"
+    },
+    {
+     "t": "Tradingpedia (empleo británico)",
+     "u": "https://tradingpedia.com/2026/12/15/eur-gbp-firms-as-weak-uk-jobs-data-shapes-rate-bets"
+    }
+   ]
+  },
+  {
+   "tema": "Petróleo a la baja",
+   "texto": "El Brent marcó mínimos de cuatro meses: ==pesa más el miedo a la demanda que el riesgo en Ormuz==. Es una buena noticia para la inflación esperada y frena en parte la subida de los tipos largos.",
+   "fuentes": [
+    {
+     "t": "Reuters vía Investing.com",
+     "u": "https://www.investing.com/news/commodities-news/oil-prices-fall-to-fourmonth-low-as-demand-worries-outweigh-shipping-threats-5088032"
+    }
+   ]
+  }
+ ],
+ "tipos": {
+  "texto": "En EE. UU., los tipos largos ==apenas se movieron pese al IPP caliente==: el 10 años cerró en el 4,84 % (−2 pb) y el 5 años en el 4,67 % (−3 pb), mientras el 30 años quedó plano (5,24 %). Tras el dato los tipos subieron unos puntos básicos, porque ==un IPP subyacente alto hace más probable otra subida de la Fed en enero== (≈80 %). Pero la caída de las bolsas por la tarde ==llevó dinero hacia los bonos como refugio==, y el petróleo en mínimos de cuatro meses rebaja la inflación esperada a largo plazo. El 2 años (dato de la Reserva Federal aún solo hasta el lunes, 4,72 %) se mantiene muy cerca del 10 años: la curva sigue casi plana, señal de que el mercado ve tipos altos ahora y una economía más floja después.\n\nEn la zona euro, el Bund (bono alemán a 10 años) se movió poco, en torno al 3,10 % según la prensa (+1 pb), ==cerca de mínimos desde agosto==: la subida del BCE del jueves está casi totalmente descontada y el petróleo más barato contiene la inflación esperada. La serie AAA del BCE del panel llega solo hasta el lunes (10 años 3,16 %, −1 pb; 2 años 2,94 %, +1,6 pb). No hay datos de diferenciales de Francia, Italia o España en el panel; la prensa no recoge movimientos relevantes hoy. En Reino Unido, ==el peor dato de empleo bajó el 2 años británico unos 2 pb== al restar apuestas por el BoE.",
+  "puntos": [
+   {
+    "bono": "EE. UU. 10 años",
+    "cambio": "−2,0 pb (4,84 %)",
+    "por_que": "Subió tras el IPP subyacente (+0,4 %) pero acabó a la baja por ==compras de refugio al caer las bolsas== y el petróleo más barato.",
+    "fuentes": [
+     {
+      "t": "Kitco",
+      "u": "http://www.kitco.com/news/article/2026-12-15/gold-and-silver-prices-rebound-despite-hotter-expected-core-ppi-kitco-am"
+     },
+     {
+      "t": "CNBC (directo del 15-12)",
+      "u": "https://cnbc.com/2026/12/14/stock-market-today-live-updates.html"
+     }
+    ]
+   },
+   {
+    "bono": "EE. UU. 5 años",
+    "cambio": "−3,2 pb (4,67 %)",
+    "por_que": "El tramo medio recoge la idea de que más subidas ahora frenarán la economía más adelante.",
+    "fuentes": []
+   },
+   {
+    "bono": "EE. UU. 30 años",
+    "cambio": "+0,1 pb (5,24 %)",
+    "por_que": "Plano: la prima por plazo (déficit y emisión de deuda) contrarresta el efecto refugio.",
+    "fuentes": []
+   },
+   {
+    "bono": "EE. UU. 2 años",
+    "cambio": "−2 pb el lunes (4,72 %); dato de hoy pendiente",
+    "por_que": "FRED (base de datos de la Fed de San Luis) aún no publica el martes; la prensa lo situaba en torno al 4,73 % por la mañana. ==Muy anclado a la expectativa de subida en enero==.",
+    "fuentes": [
+     {
+      "t": "Political.org",
+      "u": "https://political.org/2026/12/15/european-shares-slip-us-futures-rebound-as-investors-await-producer-price-data-and-weigh-ai-doubts/"
+     }
+    ]
+   },
+   {
+    "bono": "Zona euro AAA 10 años (≈ Bund)",
+    "cambio": "≈ +1 pb (≈3,10 %, prensa); panel −1 pb el lunes (3,16 %)",
+    "por_que": "Subida del BCE descontada y crudo más barato: ==sin presión al alza en el tramo largo==.",
+    "fuentes": [
+     {
+      "t": "TradingNews (EUR/USD)",
+      "u": "https://tradingnews.com/news/eur-usd-sinks-to-21-month-low-near-10728-as-ecb-275-hike-puts-10900-usd-in-play"
+     }
+    ]
+   },
+   {
+    "bono": "Zona euro AAA 2 años",
+    "cambio": "+1,6 pb el lunes (2,94 %)",
+    "por_que": "Recoge la subida del BCE del jueves (depósito al 2,75 %), casi segura.",
+    "fuentes": [
+     {
+      "t": "TradingNews (EUR/USD)",
+      "u": "https://tradingnews.com/news/eur-usd-sinks-to-21-month-low-near-10728-as-ecb-275-hike-puts-10900-usd-in-play"
+     }
+    ]
+   },
+   {
+    "bono": "Reino Unido 2 años",
+    "cambio": "≈ −2 pb (≈4,68 %, prensa)",
+    "por_que": "==El paro sube al 4,7 % y los salarios se moderan==: menos probabilidad de subida del BoE el jueves.",
+    "fuentes": [
+     {
+      "t": "Tradingpedia (empleo británico)",
+      "u": "https://tradingpedia.com/2026/12/15/eur-gbp-firms-as-weak-uk-jobs-data-shapes-rate-bets"
+     }
+    ]
+   }
+  ],
+  "fuentes": [
+   {
+    "t": "Kitco",
+    "u": "http://www.kitco.com/news/article/2026-12-15/gold-and-silver-prices-rebound-despite-hotter-expected-core-ppi-kitco-am"
+   },
+   {
+    "t": "CNBC (directo del 15-12)",
+    "u": "https://cnbc.com/2026/12/14/stock-market-today-live-updates.html"
+   },
+   {
+    "t": "Tradingpedia (empleo británico)",
+    "u": "https://tradingpedia.com/2026/12/15/eur-gbp-firms-as-weak-uk-jobs-data-shapes-rate-bets"
+   },
+   {
+    "t": "TradingNews (EUR/USD)",
+    "u": "https://tradingnews.com/news/eur-usd-sinks-to-21-month-low-near-10728-as-ecb-275-hike-puts-10900-usd-in-play"
+   }
+  ]
+ },
+ "fondos": {
+  "texto": "",
+  "suben": [],
+  "bajan": []
+ },
+ "agenda": [
+  {
+   "fecha": "2026-12-16",
+   "evento": "Ventas minoristas de EE. UU. y PMI (índices de gestores de compras) preliminares de la zona euro",
+   "por_que_importa": "Tras el IPP, ==un consumo fuerte reforzaría la subida de la Fed en enero==; el PMI dirá si la industria europea aguanta."
+  },
+  {
+   "fecha": "2026-12-17",
+   "evento": "Reuniones del BCE (con proyecciones) y del BoE",
+   "por_que_importa": "Subida de 25 pb del BCE descontada: ==importa el mensaje para 2027==. El BoE llega con un dato de empleo más flojo."
+  },
+  {
+   "fecha": "2026-12-17",
+   "evento": "Resultados de Micron",
+   "por_que_importa": "Prueba para ==la demanda de memoria para IA== tras otra caída de los chips coreanos y taiwaneses."
+  },
+  {
+   "fecha": "2026-12-18",
+   "evento": "Decisión del Banco de Japón (BoJ)",
+   "por_que_importa": "Se espera subida al 1,50 %: ==un yen más fuerte== afecta al Nikkei y a los fondos con Japón."
+  },
+  {
+   "fecha": "2026-12-21",
+   "evento": "Anthropic entra en el Nasdaq 100",
+   "por_que_importa": "Los fondos indexados tendrán que comprar el valor: flujo comprador que compensa el papel liberado por el lock-up."
+  }
+ ],
+ "glosario": [
+  {
+   "sigla": "IPP",
+   "def": "Índice de precios de producción (en inglés PPI): precios que cobran los productores; adelanta la inflación al consumo. El «subyacente» excluye alimentos y energía."
+  },
+  {
+   "sigla": "Fed",
+   "def": "Reserva Federal, el banco central de EE. UU."
+  },
+  {
+   "sigla": "BCE",
+   "def": "Banco Central Europeo."
+  },
+  {
+   "sigla": "BoE",
+   "def": "Bank of England, el banco central del Reino Unido."
+  },
+  {
+   "sigla": "BoJ",
+   "def": "Bank of Japan, el banco central de Japón."
+  },
+  {
+   "sigla": "IA",
+   "def": "Inteligencia artificial."
+  },
+  {
+   "sigla": "VIX",
+   "def": "Índice de volatilidad implícita del S&P 500; sube cuando los inversores compran protección."
+  },
+  {
+   "sigla": "ZEW",
+   "def": "Encuesta del instituto alemán ZEW (Centro de Investigación Económica Europea) sobre las expectativas de analistas e inversores."
+  },
+  {
+   "sigla": "TIR",
+   "def": "Tasa interna de rentabilidad: lo que rinde un bono si se compra hoy y se mantiene hasta su vencimiento."
+  },
+  {
+   "sigla": "pb",
+   "def": "Punto básico: una centésima de punto porcentual (0,01 %)."
+  },
+  {
+   "sigla": "PMI",
+   "def": "Purchasing Managers' Index, índice de gestores de compras: por encima de 50 indica expansión."
+  },
+  {
+   "sigla": "FRED",
+   "def": "Federal Reserve Economic Data, base de datos de la Fed de San Luis de la que salen algunas series del panel."
+  },
+  {
+   "sigla": "Lock-up",
+   "def": "Periodo tras una salida a bolsa en el que los accionistas iniciales no pueden vender; al vencer puede llegar más papel al mercado."
+  },
+  {
+   "sigla": "EEM",
+   "def": "ETF (fondo cotizado) de iShares que replica el índice MSCI de mercados emergentes."
+  },
+  {
+   "sigla": "ETF",
+   "def": "Exchange Traded Fund, fondo que cotiza en bolsa como una acción."
+  }
+ ],
+ "generado": "2026-12-15T23:30"
+}
