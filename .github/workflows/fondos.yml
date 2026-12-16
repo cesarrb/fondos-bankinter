@@ -76,4 +76,12 @@ jobs:
           else
             git commit -m "Latido $today (sin VL nuevos; VL hasta $vldate; $rows fondos)"
           fi
-          git push
+          # Push con reintentos: GitHub a veces rechaza el push por fallos pasajeros
+          # (p.ej. "fatal error in commit_refs_rules") u otro flujo movió main mientras tanto.
+          for i in 1 2 3 4 5; do
+            if git push; then exit 0; fi
+            echo "::warning::Push fallido (intento $i/5). Reintento en $((i*20))s..."
+            sleep $((i*20))
+            git pull --rebase || { git rebase --abort; echo "::error::Conflicto al integrar cambios remotos"; exit 1; }
+          done
+          exit 1
