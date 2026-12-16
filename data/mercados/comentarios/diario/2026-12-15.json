@@ -1,21 +1,22 @@
 {
  "periodo": "diario",
  "clave": "2026-12-15",
- "fase": "mercado",
+ "fase": "completo",
  "titulo": "Precios industriales calientes y dudas en la IA: caída general; Oracle se salva",
- "resumen": "Segundo día seguido de ventas en Wall Street, esta vez más extendidas: S&P 500 −1,3 % (6.893), Dow Jones −1,6 % (−786 puntos, 47.714), Russell 2000 −1,3 % y Nasdaq 100 −0,9 %. El detonante fue el índice de precios de producción (IPP) de noviembre: la cifra general bajó un 0,1 % como se esperaba, pero ==el IPP subyacente subió un 0,4 %, el doble de lo previsto==. Eso refuerza la idea de que la Reserva Federal (Fed) seguirá subiendo tipos en 2027; ==el mercado da ya en torno a un 80 % a otra subida en enero==, y John Williams (Fed de Nueva York) dijo que más endurecimiento será probablemente adecuado. Con el dinero más caro, ==pesan más las dudas sobre cómo se financia el gasto en inteligencia artificial (IA)==: Nvidia cayó más de un 3 %, hasta mínimos del año, tras informaciones de que frena envíos de chips de IA a China, y el sector tecnológico del S&P 500 ya está más de un 20 % por debajo de su máximo (mercado bajista). La excepción fue ==Oracle, cerca de +10 % tras batir previsiones==, aunque su flujo de caja muy negativo alimenta el debate de fondo. La salud encadenó siete sesiones a la baja (Pfizer −4,6 %). El VIX (volatilidad del S&P 500) subió a 25,4.\n\nAsia abrió el día con fuertes caídas en los chips: ==Kospi (Corea) −2,4 % al cierre oficial (5.010)== y Taiex (Taiwán) −2,5 %. En Corea se juntaron la venta neta de extranjeros (unos 2,8 billones de wones), ==el fin de la recompra de acciones de SK Hynix (99 % ejecutada), que venía sosteniendo el índice==, y un desplome de la banca (−7 %) porque la curva coreana se invirtió y eso estrecha su margen. Nikkei −0,7 %, Hang Seng −1,1 % y Shanghái plano, con datos chinos flojos de consumo (ventas minoristas +0,5 %). El ETF de emergentes EEM cayó un 3,0 %.\n\nEuropa cerró a la baja antes de un jueves con subidas del Banco Central Europeo (BCE) y del Banco de Inglaterra (BoE): Euro Stoxx 50 −1,1 %, Stoxx 600 −1,2 %, ==banca europea −2,2 %, en mínimos desde junio==, y chips (ASML, BE Semiconductor, Infineon) a la baja. Pesó también la encuesta ZEW alemana, que ==cayó a 24,0, peor de lo esperado==. FTSE 100 −1,4 %, CAC −1,1 %, DAX −0,9 % e IBEX −0,7 % (18.878), que pierde los 19.000.\n\nEn materias primas, ==el petróleo cayó a mínimos de cuatro meses== (Brent −3,5 % en el panel, 81,8 $; WTI −2,0 %) porque los temores sobre el crecimiento y el exceso de oferta pesan más que los ataques en Ormuz. ==El oro (+1,1 %) y la plata (+3,1 %) rebotaron== tras la caída del lunes, como refugio. Bitcoin perdió los 45.000 $ (−1,1 %). Nota sobre los datos: el trigo aparece en el panel con +6,4 %, pero ==es un salto por el cambio de contrato de futuros== (venció el de diciembre); en realidad sigue en mínimos de diez meses.",
+ "resumen": "Segundo día seguido de ventas en Wall Street, esta vez más extendidas: S&P 500 −1,3 % (6.893), Dow Jones −1,6 % (−786 puntos, 47.714), Russell 2000 −1,3 % y Nasdaq 100 −0,9 %. El detonante fue el índice de precios de producción (IPP) de noviembre: la cifra general bajó un 0,1 % como se esperaba, pero ==el IPP subyacente subió un 0,4 %, el doble de lo previsto==. Eso refuerza la idea de que la Reserva Federal (Fed) seguirá subiendo tipos en 2027; ==el mercado da ya en torno a un 80 % a otra subida en enero==, y John Williams (Fed de Nueva York) dijo que más endurecimiento será probablemente adecuado. Con el dinero más caro, ==pesan más las dudas sobre cómo se financia el gasto en inteligencia artificial (IA)==: Nvidia cayó más de un 3 %, hasta mínimos del año, tras informaciones de que frena envíos de chips de IA a China, y el sector tecnológico del S&P 500 ya está más de un 20 % por debajo de su máximo (mercado bajista). La excepción fue ==Oracle, cerca de +10 % tras batir previsiones==, aunque su flujo de caja muy negativo alimenta el debate de fondo. La salud encadenó siete sesiones a la baja (Pfizer −4,6 %). El VIX (volatilidad del S&P 500) subió a 25,4.\n\nAsia abrió el día con fuertes caídas en los chips: ==Kospi (Corea) −2,4 % al cierre oficial (5.010)== y Taiex (Taiwán) −2,5 %. En Corea se juntaron la venta neta de extranjeros (unos 2,8 billones de wones), ==el fin de la recompra de acciones de SK Hynix (99 % ejecutada), que venía sosteniendo el índice==, y un desplome de la banca (−7 %) porque la curva coreana se invirtió y eso estrecha su margen. Nikkei −0,7 %, Hang Seng −1,1 % y Shanghái plano, con datos chinos flojos de consumo (ventas minoristas +0,5 %). El ETF de emergentes EEM cayó un 3,0 %.\n\nEuropa cerró a la baja antes de un jueves con subidas del Banco Central Europeo (BCE) y del Banco de Inglaterra (BoE): Euro Stoxx 50 −1,1 %, Stoxx 600 −1,2 %, ==banca europea −2,2 %, en mínimos desde junio==, y chips (ASML, BE Semiconductor, Infineon) a la baja. Pesó también la encuesta ZEW alemana, que ==cayó a 24,0, peor de lo esperado==. FTSE 100 −1,4 %, CAC −1,1 %, DAX −0,9 % e IBEX −0,7 % (18.878), que pierde los 19.000.\n\nEn materias primas, ==el petróleo cayó a mínimos de cuatro meses== (Brent −1,9 %, 83,2 $; WTI −1,9 %) porque los temores sobre el crecimiento y el exceso de oferta pesan más que los ataques en Ormuz. ==El oro (+1,3 %) y la plata (+2,9 %) rebotaron== tras la caída del lunes, como refugio. Bitcoin perdió los 45.000 $ (−1,1 %). Nota sobre los datos: el trigo aparece en el panel con +6,4 %, pero ==es un salto por el cambio de contrato de futuros== (venció el de diciembre); en realidad sigue en mínimos de diez meses.\n\nEn los fondos (valores liquidativos del martes), ==la mediana de renta variable cayó un 1,15 %==, con Asia emergente, Taiwán y tecnología de chips a la cola. Ojo con dos efectos que no son mercado: ==varias clases de reparto de Allianz cortaron su dividendo anual el día 15== (de ahí caídas de hasta −4,9 % e incluso −6 % en fondos de bonos), y ==algunos fondos alemanes y austriacos valoran con un día de retraso==, por lo que suben recogiendo el rebote asiático del lunes.",
  "claves": [
   "==IPP subyacente de EE. UU. +0,4 % (el doble de lo esperado)==: más presión para que la Fed vuelva a subir en enero (~80 %).",
   "Caída general de bolsas: S&P 500 −1,3 %, Dow −1,6 %, Euro Stoxx 50 −1,1 %, IBEX −0,7 % (pierde los 19.000).",
   "==Chips y banca, los más castigados==: Kospi −2,4 % al cierre, Taiex −2,5 %, banca europea −2,2 % y coreana −7 %.",
   "Oracle +10 % tras resultados, pero Nvidia marca mínimos del año y la tecnología del S&P 500 entra en mercado bajista.",
-  "Petróleo en mínimos de cuatro meses (Brent ~82 $) por miedo al crecimiento; ==oro y plata rebotan como refugio==.",
-  "Los bonos largos de EE. UU. apenas bajan (10 años 4,84 %): ==la huida a refugio compensó el dato de precios==."
+  "Petróleo en mínimos de cuatro meses (Brent ~83 $) por miedo al crecimiento; ==oro y plata rebotan como refugio==.",
+  "Los bonos largos de EE. UU. apenas bajan (10 años 4,84 %): ==la huida a refugio compensó el dato de precios==.",
+  "Fondos: renta variable −1,15 % de mediana; ==las caídas de varios Allianz «D» son reparto de dividendo==, no pérdidas."
  ],
  "suben": [
   {
    "activo": "Plata",
-   "cambio": "+3,1 % (43,0 $)",
+   "cambio": "+2,9 % (42,9 $)",
    "por_que": "Rebote tras la caída del lunes; ==demanda de refugio con las bolsas a la baja== y un dólar que cedió algo desde máximos anuales. Su parte industrial también acompañó al cobre.",
    "fuentes": [
     {
@@ -26,8 +27,8 @@
   },
   {
    "activo": "Cobre",
-   "cambio": "+1,5 %",
-   "por_que": "Recuperación técnica con el dólar algo más débil y el repunte del crédito bancario en China, que compensa en parte unas ventas minoristas flojas. Sin noticia concreta de oferta.",
+   "cambio": "+0,2 %",
+   "por_que": "Leve rebote tras −2,9 % el lunes, con el dólar algo más débil y el repunte del crédito bancario en China, que compensa en parte unas ventas minoristas flojas. Sin noticia concreta de oferta.",
    "fuentes": [
     {
      "t": "Yahoo Finance (dpa, Asia)",
@@ -37,7 +38,7 @@
   },
   {
    "activo": "Oro",
-   "cambio": "+1,1 % (3.729 $)",
+   "cambio": "+1,3 % (3.738 $)",
    "por_que": "==Refugio frente a la caída de las bolsas== y rebote tras −2 % el lunes. Cedió parte de la subida tras el IPP (tipos al alza encarecen no tener cupón), pero cerró en positivo.",
    "fuentes": [
     {
@@ -52,7 +53,7 @@
   },
   {
    "activo": "Gas europeo (TTF)",
-   "cambio": "+0,9 % (71,0 €/MWh)",
+   "cambio": "+1,8 % (71,7 €/MWh)",
    "por_que": "Ligero rebote tras caer por debajo de 70 €/MWh el lunes; sin noticia concreta: recogida de beneficios tras −5,7 % del día anterior.",
    "fuentes": []
   },
@@ -92,8 +93,8 @@
   },
   {
    "activo": "Petróleo Brent",
-   "cambio": "−3,5 % (81,8 $)",
-   "por_que": "==Mínimos de cuatro meses: el miedo a una economía más lenta y el exceso de oferta== pesan más que los ataques a buques en Ormuz. Petróleo más barato = menos inflación esperada. La prensa sitúa la caída en torno a −2,3 % (82,9 $); el panel registra algo más.",
+   "cambio": "−1,9 % (83,2 $)",
+   "por_que": "==Mínimos de cuatro meses: el miedo a una economía más lenta y el exceso de oferta== pesan más que los ataques a buques en Ormuz. Petróleo más barato = menos inflación esperada. La prensa sitúa la caída en torno a −2,3 % (82,9 $).",
    "fuentes": [
     {
      "t": "Reuters vía Investing.com",
@@ -343,9 +344,101 @@
   ]
  },
  "fondos": {
-  "texto": "",
-  "suben": [],
-  "bajan": []
+  "texto": "Día negativo para casi todo lo que es bolsa: ==mediana de renta variable −1,15 %==, mixtos −0,53 % y renta fija plana (0,0 %), con los monetarios en dólares arriba (+0,2 %) solo porque el euro cedió un 0,2 %. ==Lo peor, Asia emergente y Taiwán==: fondos de Taiwán −3 % / −3,4 %, Gran China −3,6 % y emergentes de BlackRock −2,7 %, porque concentran TSMC, SK Hynix y Samsung, justo lo que más cayó con las dudas sobre la IA. Tecnología global (BGF Next Generation Technology −2,7 %) sufre por Nvidia y la memoria.\n\nHay que leer el ranking con cuidado. ==Muchas clases «D»/«A» de Allianz repartieron su dividendo anual el día 15==: el valor liquidativo baja por el importe pagado, sin pérdida para el partícipe. Se ve en que caen fondos de bonos de Allianz un 2–6 % (apartados como dudosos) y en que el mismo patrón se repitió el 16-12-2024 y el 15-12-2025. Y ==varios fondos de DWS y Raiffeisen valoran con un día de retraso==: suben hoy porque recogen el rebote asiático del lunes, y la caída del martes (Kospi −3,5 %) saldrá en su valor del miércoles.\n\nArriba, lo defensivo y lo poco ligado a los chips: ==India (+0,5 % a +1,1 %)==, infraestructuras cotizadas (+0,5 % a +0,7 %), ecología y defensa (+0,5 %), y gestión de futuros (Allianz Multi Asset +0,8 %), que gana cuando las tendencias bajistas de bolsa y petróleo se prolongan.",
+  "suben": [
+   {
+    "isin": "DE0008474149",
+    "por_que": "Fondo alemán que invierte el 99,5 % en el DWS Invest Artificial Intelligence (68 % tecnología, 67 % EE. UU.). ==Rebota tras −3,5 % el lunes==; con Oracle cerca de +10 % y el software de IA aguantando, compensa a Nvidia. Parte del salto puede ser desfase de valoración del fondo principal: no cuadra del todo con el Nasdaq 100 (−0,9 %)."
+   },
+   {
+    "isin": "AT0000745872",
+    "por_que": "Emergentes de Raiffeisen (Austria). ==Valora con un día de retraso==: lunes −3,5 % (recogía el desplome asiático del viernes) y hoy +1,3 % (rebote del Kospi del lunes, +1,3 %). La caída del martes en Corea y Taiwán llegará en el siguiente valor."
+   },
+   {
+    "isin": "LU1642786039",
+    "por_que": "==India, al margen de la venta de chips==: cartera de bancos privados (ICICI, HDFC), Bharti Airtel y medianas industriales (Sansera, Craftsman). Sube +1,1 % pese a un Sensex −0,3 %: pesan más las medianas que los grandes del índice. Sin noticia concreta del día."
+   },
+   {
+    "isin": "DE0009773010",
+    "por_que": "Mismo caso que Raiffeisen: ==desfase de un día==. −3,4 % el lunes y +1,1 % hoy, siguiendo a Corea y Taiwán con retraso. No es que los emergentes subieran el martes (EEM −3,0 %)."
+   },
+   {
+    "isin": "LU1481687926",
+    "por_que": "Gestión de futuros (sigue tendencias). ==Gana cuando las tendencias se prolongan==: probable posición corta en bolsa y en petróleo (mínimos de cuatro meses), y larga en bonos, que subieron de precio. Clase cubierta a euros: sin efecto divisa."
+   },
+   {
+    "isin": "LU0511423146",
+    "por_que": "Medianas indias. +0,56 % en dólares y ==+0,75 % en euros: el euro cedió un 0,2 % frente al dólar==, y eso suma para el inversor en euros."
+   },
+   {
+    "isin": "LU1948826299",
+    "por_que": "Infraestructuras cotizadas (redes eléctricas, gasoductos, torres). ==Ingresos regulados y estables: refugio relativo== cuando caen las bolsas y los tipos largos no suben (10 años de EE. UU. −2 pb)."
+   },
+   {
+    "isin": "IE00BYSJTY39",
+    "por_que": "Igual que Nordea: ==infraestructuras y servicios públicos como refugio==. Sus flujos de caja se parecen a los de un bono, y un 10 años estable les favorece frente a la tecnología."
+   }
+  ],
+  "bajan": [
+   {
+    "isin": "LU0542501423",
+    "por_que": "==Clase de reparto (DIS): cortó su dividendo anual el día 15==; en 2024 cayó un −4,94 % el día equivalente. Lo que queda es mercado: el Brent −1,9 %, compensado en parte por oro y plata.",
+    "fuentes": [
+     {
+      "t": "StockEvents (calendario de dividendos de fondos Allianz, diciembre 2026)",
+      "u": "https://stockevents.app/en/event/dividends/43425206"
+     }
+    ]
+   },
+   {
+    "isin": "LU0293313911",
+    "por_que": "Emergentes con mucho Corea y Taiwán, que cayeron un 3,5 % y un 2,5 %. ==Además, clase «D» de Allianz con reparto el 15== (el 15-12-2025 cayó un −3,07 %): parte de la caída es el dividendo."
+   },
+   {
+    "isin": "LU1211504847",
+    "por_que": "Asia-Pacífico de alto dividendo: ==reparto anual el 15 (clase «D»), grande por ser de alto dividendo==, más la caída de Hang Seng (−1,1 %), Corea y Taiwán. El 15-12-2025 cayó un −3,21 % por lo mismo."
+   },
+   {
+    "isin": "LU0273689215",
+    "por_que": "Gran China con mucho Taiwán (chips) y Hong Kong: ==Taiex −2,5 % y Hang Seng −1,1 %==, con datos chinos de consumo flojos (ventas minoristas +0,5 %). Clase de acumulación: es mercado, no reparto."
+   },
+   {
+    "isin": "LU0342677829",
+    "por_que": "Bolsa global de crecimiento (mucho EE. UU.). ==Recoge con un día de retraso la caída de Wall Street del lunes== (Nasdaq 100 −1,4 %), y es clase «D» de Allianz con reparto en torno al 15.",
+    "fuentes": [
+     {
+      "t": "StockEvents (dividendo de diciembre 2026)",
+      "u": "https://stockevents.app/en/event/dividends/46908565"
+     }
+    ]
+   },
+   {
+    "isin": "LU0256839191",
+    "por_que": "Europa de crecimiento: ==ASML (9 %) y ASM International, en la venta de chips==; y banca (HSBC, BBVA, Fineco) con el sector en mínimos desde junio. −3,4 % frente al −1,2 % del Stoxx 600: el exceso puede deberse a que es clase de reparto («A») de Allianz, que cortó cupón el 15 (posible, no confirmado)."
+   },
+   {
+    "isin": "LU0401357313",
+    "por_que": "Taiwán puro (97 %): TSMC, MediaTek, ASE. ==Taiex −2,5 % por las dudas sobre la IA== y el frenazo de Nvidia en China; el fondo cae más (−3,35 %) por su sesgo a chips y a medianas tecnológicas. Lleva −9,7 % desde el 10 de diciembre."
+   },
+   {
+    "isin": "LU1128910137",
+    "por_que": "Mineras de oro y plata. ==Valora con retraso==: recoge la caída del lunes (plata −3,6 %, oro −1,4 %), multiplicada por el apalancamiento de las mineras. DWS Gold, valorado al cierre, ya sube un 0,4 % con el rebote del oro."
+   }
+  ],
+  "por_clase": [
+   {
+    "clase": "Renta variable",
+    "texto": "Mediana −1,15 % (748 fondos). Asia emergente, Taiwán y chips, a la cola; India, infraestructuras y defensa, arriba."
+   },
+   {
+    "clase": "Renta fija",
+    "texto": "Mediana 0,0 %: los bonos apenas se movieron. Las caídas de 2–6 % en bonos de Allianz son repartos de cupón, no pérdidas."
+   },
+   {
+    "clase": "Monetarios",
+    "texto": "Los de dólar suben +0,2 % y los de libra bajan −0,2 % solo por divisa: el euro cedió frente al dólar y ganó frente a la libra tras el mal dato de empleo británico."
+   }
+  ]
  },
  "agenda": [
   {
@@ -436,5 +529,5 @@
    "def": "Exchange Traded Fund, fondo que cotiza en bolsa como una acción."
   }
  ],
- "generado": "2026-12-15T23:30"
+ "generado": "2026-12-16T10:05"
 }
