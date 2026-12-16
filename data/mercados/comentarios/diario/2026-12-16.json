@@ -1,0 +1,422 @@
+{
+ "periodo": "diario",
+ "clave": "2026-12-16",
+ "fase": "mercado",
+ "titulo": "Los chips rescatan a Wall Street; Europa cae por un PMI flojo y el dólar sube",
+ "resumen": "Día partido en dos. Wall Street cortó la racha de ventas: ==Nasdaq 100 +2,0 % y S&P 500 +1,2 % (6.974)==, con el Dow Jones +0,4 % (47.916), que rompe cinco sesiones de caídas, y el Russell 2000 +0,8 %. ==El rebote lo encabezaron los chips==: Nvidia subió en torno a un 3 % tras marcar el martes su nivel más bajo desde mayo de 2025, acompañada de Micron, AMD y Broadcom. No hubo una noticia que cambie el fondo: ==es sobre todo compra de oportunidad tras una caída fuerte== del sector y antes de los resultados de Micron del jueves. El VIX (volatilidad del S&P 500) bajó de 25,4 a 23,8.\n\nEuropa, en cambio, cerró antes de que el rebote estadounidense cogiera fuerza y con un dato propio malo: ==el PMI (índice de gestores de compras) compuesto de la zona euro cayó a 51,3, mínimo de seis meses== (se esperaba 52,0), con la industria en 52,1 y los servicios en 50,9. ==Francia fue lo peor: su actividad se contrae al ritmo más rápido desde mayo==, y el CAC 40 cedió un 1,4 % (8.013). DAX −1,3 %, IBEX 35 −1,2 % (18.644), Euro Stoxx 50 −1,0 % y Stoxx 600 −0,9 %, en mínimos de tres semanas y quinta caída seguida. A la debilidad se suma ==la subida de tipos del Banco Central Europeo (BCE) que se da por hecha mañana==: subir el precio del dinero con la economía frenando pesa en los beneficios esperados. Defensa (−2,7 %, tras rebajar Citi a TKMS) y lujo (Kering) restaron más.\n\nEn el resto de activos mandó el dólar. ==El índice dólar (DXY) subió un 0,8 %, a 106,6, máximo desde marzo de 2025==, porque las ventas minoristas de noviembre en EE. UU. salieron sólidas y ==refuerzan la subida de la Reserva Federal (Fed) en enero, con ≈80 % de probabilidad==. El euro cedió a 1,070 $ (−0,3 %). Ese dólar fuerte hundió el oro (−1,6 %, 3.678 $), que camina hacia su peor año desde 2013. El petróleo rebotó desde mínimos de cuatro meses (==Brent +2,0 % a 84,9 $, WTI +3,5 %==) por un descenso inesperado de inventarios en EE. UU. y nuevos ataques a petroleros. El gas europeo TTF cayó un 6,6 % (67 €/MWh) sin noticia concreta localizada.\n\nEn Asia, ==Taiwán (+2,1 %) y Corea (+0,7 %) recuperaron parte del desplome del martes== en chips, mientras Japón (−0,2 %), Hong Kong (−0,8 %) e India (−0,6 %) cedieron. Los emergentes (ETF EEM) subieron un 1,9 % en dólares.",
+ "claves": [
+  "==Rebote de los chips en EE. UU.==: Nasdaq 100 +2,0 % y S&P 500 +1,2 %; el Dow corta cinco caídas seguidas.",
+  "==PMI de la zona euro en mínimo de seis meses (51,3)==, con Francia en contracción: Europa cae en torno a un 1 %.",
+  "==Ventas minoristas sólidas en EE. UU.==: más apuestas por la subida de la Fed en enero (≈80 %) y TIR al alza (10 años 4,90 %).",
+  "==Dólar en máximos desde marzo de 2025== (DXY 106,6): el oro cae un 1,6 % y el euro baja a 1,070 $.",
+  "Petróleo +2–3,5 % desde mínimos de cuatro meses por caída de inventarios; gas europeo −6,6 %.",
+  "Mañana, ==BCE (subida de 25 pb descontada) y Banco de Inglaterra==, y resultados de Micron."
+ ],
+ "suben": [
+  {
+   "activo": "Nasdaq 100",
+   "cambio": "+2,0 % (26.253)",
+   "por_que": "==Rebote de los semiconductores==: Nvidia (+≈3 %), Micron, AMD y Broadcom tras días de fuertes caídas por las dudas sobre la financiación de la IA (inteligencia artificial). Compra de oportunidad, no cambio de fondo.",
+   "fuentes": [
+    {
+     "t": "AP / ABC News (Nvidia lidera el rebote)",
+     "u": "https://abcnews.com/Business/wireStory/nvidia-leads-wall-street-higher-us-stock-market-138964575"
+    },
+    {
+     "t": "Yahoo Finance (directo 16-12: chips y dólar)",
+     "u": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sinks-sp-500-and-nasdaq-drift-higher-as-nvidia-stock-rebounds-144013819.html"
+    }
+   ]
+  },
+  {
+   "activo": "S&P 500",
+   "cambio": "+1,2 % (6.974)",
+   "por_que": "Arrastrado por la tecnología, su mayor peso. ==Primera subida en tres sesiones== pese a TIR más altas: el mercado puso por delante el rebote de los chips y un consumo fuerte.",
+   "fuentes": [
+    {
+     "t": "World Today News (el Dow corta cinco caídas)",
+     "u": "https://www.world-today-news.com/dow-jumps-200-points-to-snap-five-day-slide-sp-500-gains-1-2/"
+    },
+    {
+     "t": "AP / ABC News (Nvidia lidera el rebote)",
+     "u": "https://abcnews.com/Business/wireStory/nvidia-leads-wall-street-higher-us-stock-market-138964575"
+    }
+   ]
+  },
+  {
+   "activo": "Taiex (Taiwán)",
+   "cambio": "+2,1 % (36.867)",
+   "por_que": "==Recupera parte del −2,5 % del martes==, en la estela de la mejora de los futuros de chips de EE. UU. Sin noticia concreta localizada: rebote técnico en TSMC y proveedores.",
+   "fuentes": []
+  },
+  {
+   "activo": "MSCI Emergentes (ETF EEM)",
+   "cambio": "+1,9 % (en USD)",
+   "por_que": "Mucho peso de Taiwán y Corea, justo lo que rebotó. ==Sube pese al dólar fuerte==, que suele restar a los emergentes.",
+   "fuentes": []
+  },
+  {
+   "activo": "Petróleo WTI / Brent",
+   "cambio": "+3,5 % (78,7 $) / +2,0 % (84,9 $)",
+   "por_que": "Rebote desde mínimos de cuatro meses: ==los inventarios de crudo de EE. UU. bajaron en vez de subir== y siguen los ataques a petroleros en Oriente Medio. El exceso de oferta esperado para 2027 limita la subida.",
+   "fuentes": [
+    {
+     "t": "EnergyNow (rebote del crudo por caída de inventarios)",
+     "u": "https://energynow.com/2026/12/oil-prices-rebound-from-four-month-lows-as-unexpected-u-s-crude-inventory-draw-offsets-oversupply-concerns/"
+    },
+    {
+     "t": "IBTimes (Brent a 84 $: inventarios y ataques a petroleros)",
+     "u": "https://www.ibtimes.com.au/oil-prices-rebound-us-stockpile-drop-middle-east-attacks-1880618"
+    }
+   ]
+  },
+  {
+   "activo": "Índice dólar (DXY)",
+   "cambio": "+0,8 % (106,6)",
+   "por_que": "==Máximo desde marzo de 2025==: ventas minoristas sólidas y Fed que probablemente subirá en enero, mientras el BCE y la zona euro dan señales de freno económico.",
+   "fuentes": [
+    {
+     "t": "Kalkine (índice dólar en máximos desde marzo de 2025)",
+     "u": "https://kalkine.com/news/general-news/dollar-index-climbs-to-10638-highest-since-march-2025-on-fed-hike-bets"
+    },
+    {
+     "t": "Finimize (ventas minoristas fuertes, dólar y apuestas de subida)",
+     "u": "https://finimize.com/content/strong-us-retail-sales-lifted-the-dollar-and-rate-bets"
+    }
+   ]
+  },
+  {
+   "activo": "Cobre",
+   "cambio": "+1,8 %",
+   "por_que": "Acompaña al rebote de la tecnología (centros de datos y redes eléctricas consumen mucho cobre). Sin noticia concreta.",
+   "fuentes": []
+  }
+ ],
+ "bajan": [
+  {
+   "activo": "CAC 40 (Francia)",
+   "cambio": "−1,4 % (8.013)",
+   "por_que": "==El PMI francés muestra la contracción más rápida desde mayo==; lujo (Kering) y defensa, a la baja. Francia es la parte más débil de la zona euro.",
+   "fuentes": [
+    {
+     "t": "Yahoo Finance (PMI flojo hunde a Europa)",
+     "u": "https://finance.yahoo.com/markets/world-indices/articles/european-shares-slide-soft-euro-180023438.html"
+    },
+    {
+     "t": "FinScans (PMI compuesto 51,3)",
+     "u": "https://finscans.com/news/2026/12/16/eurozone-composite-pmi-slips-to-513-in-december-as-growth"
+    }
+   ]
+  },
+  {
+   "activo": "DAX (Alemania)",
+   "cambio": "−1,3 % (24.823)",
+   "por_que": "PMI más flojo de lo previsto y ==defensa en caída (−2,7 % el sector) tras rebajar Citi a TKMS==; además, la subida del BCE de mañana encarece la financiación de la industria.",
+   "fuentes": [
+    {
+     "t": "Reuters vía Kitco (Europa, mínimo de tres semanas)",
+     "u": "https://www.kitco.com/news/off-the-wire/2026-12-16/european-shares-three-week-low-business-activity-data-rate-outlook"
+    }
+   ]
+  },
+  {
+   "activo": "IBEX 35 (España)",
+   "cambio": "−1,2 % (18.644)",
+   "por_que": "Se suma a la caída europea. ==La banca, que gana con tipos altos, no compensó== el temor a menos crecimiento.",
+   "fuentes": [
+    {
+     "t": "Reuters vía Kitco (Europa, mínimo de tres semanas)",
+     "u": "https://www.kitco.com/news/off-the-wire/2026-12-16/european-shares-three-week-low-business-activity-data-rate-outlook"
+    }
+   ]
+  },
+  {
+   "activo": "Stoxx Europe 600",
+   "cambio": "−0,9 % (629)",
+   "por_que": "==Quinta caída seguida y mínimo de tres semanas==: PMI en mínimos de seis meses y BCE a punto de subir por tercera vez en el año.",
+   "fuentes": [
+    {
+     "t": "Reuters vía Kitco (Europa, mínimo de tres semanas)",
+     "u": "https://www.kitco.com/news/off-the-wire/2026-12-16/european-shares-three-week-low-business-activity-data-rate-outlook"
+    },
+    {
+     "t": "Yahoo Finance (PMI flojo hunde a Europa)",
+     "u": "https://finance.yahoo.com/markets/world-indices/articles/european-shares-slide-soft-euro-180023438.html"
+    }
+   ]
+  },
+  {
+   "activo": "Oro",
+   "cambio": "−1,6 % (3.678 $)",
+   "por_que": "==Dólar fuerte y más apuestas de subida de la Fed==: el oro no paga intereses, así que pierde atractivo cuando suben los tipos, y se encarece para quien compra en otras divisas.",
+   "fuentes": [
+    {
+     "t": "Reuters vía Kitco (oro cae con el dólar)",
+     "u": "https://www.kitco.com/news/off-the-wire/2026-12-16/gold-falls-firm-dollar-sticky-inflation-keeps-interest-rates-focus"
+    },
+    {
+     "t": "Yahoo Finance (oro: ¿peor año desde 2013?)",
+     "u": "https://finance.yahoo.com/personal-finance/investing/article/gold-price-today-wednesday-december-16-2026-will-gold-prices-have-their-worst-year-since-2013-122231793.html"
+    }
+   ]
+  },
+  {
+   "activo": "Gas natural europeo (TTF)",
+   "cambio": "−6,6 % (67,0 €/MWh)",
+   "por_que": "Fuerte caída sin noticia concreta localizada; ==encadena descensos desde niveles altos== y la debilidad del PMI apunta a menos demanda industrial.",
+   "fuentes": []
+  },
+  {
+   "activo": "Trigo",
+   "cambio": "−2,9 %",
+   "por_que": "El dólar fuerte encarece el trigo estadounidense para los compradores extranjeros y frena las exportaciones. Sin noticia concreta.",
+   "fuentes": []
+  },
+  {
+   "activo": "Euro / dólar",
+   "cambio": "−0,3 % (1,070)",
+   "por_que": "==Diferencia de ciclos==: datos fuertes en EE. UU. frente a un PMI europeo en mínimos de seis meses.",
+   "fuentes": [
+    {
+     "t": "Kalkine (índice dólar en máximos desde marzo de 2025)",
+     "u": "https://kalkine.com/news/general-news/dollar-index-climbs-to-10638-highest-since-march-2025-on-fed-hike-bets"
+    }
+   ]
+  }
+ ],
+ "drivers": [
+  {
+   "tema": "Rebote de los chips de IA",
+   "texto": "Tras varias sesiones de ventas por las dudas sobre cómo se financia el gasto en IA, ==Nvidia y la memoria rebotaron con fuerza==. Es más compra de oportunidad que cambio de tendencia: la prueba llega mañana con los resultados de Micron.",
+   "fuentes": [
+    {
+     "t": "AP / ABC News (Nvidia lidera el rebote)",
+     "u": "https://abcnews.com/Business/wireStory/nvidia-leads-wall-street-higher-us-stock-market-138964575"
+    },
+    {
+     "t": "Yahoo Finance (directo 16-12: chips y dólar)",
+     "u": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sinks-sp-500-and-nasdaq-drift-higher-as-nvidia-stock-rebounds-144013819.html"
+    }
+   ]
+  },
+  {
+   "tema": "Zona euro: PMI en mínimo de seis meses",
+   "texto": "El PMI compuesto cayó a 51,3 (52,0 esperado). ==Por encima de 50 sigue creciendo, pero cada vez menos==, y Francia ya se contrae. Llega justo antes de que el BCE suba tipos, lo que alimenta el temor a frenar más la economía en 2027.",
+   "fuentes": [
+    {
+     "t": "FinScans (PMI compuesto 51,3)",
+     "u": "https://finscans.com/news/2026/12/16/eurozone-composite-pmi-slips-to-513-in-december-as-growth"
+    },
+    {
+     "t": "Reuters vía Kitco (Europa, mínimo de tres semanas)",
+     "u": "https://www.kitco.com/news/off-the-wire/2026-12-16/european-shares-three-week-low-business-activity-data-rate-outlook"
+    }
+   ]
+  },
+  {
+   "tema": "Reserva Federal (Fed) y dólar",
+   "texto": "Ventas minoristas sólidas en noviembre tras el IPP (índice de precios de producción) subyacente caliente del martes: ==el mercado da en torno a un 80 % a otra subida en la reunión del 26–27 de enero==. Eso empuja el dólar a máximos de 21 meses y castiga al oro.",
+   "fuentes": [
+    {
+     "t": "Finimize (ventas minoristas fuertes, dólar y apuestas de subida)",
+     "u": "https://finimize.com/content/strong-us-retail-sales-lifted-the-dollar-and-rate-bets"
+    },
+    {
+     "t": "Kalkine (índice dólar en máximos desde marzo de 2025)",
+     "u": "https://kalkine.com/news/general-news/dollar-index-climbs-to-10638-highest-since-march-2025-on-fed-hike-bets"
+    },
+    {
+     "t": "Reuters vía Kitco (oro cae con el dólar)",
+     "u": "https://www.kitco.com/news/off-the-wire/2026-12-16/gold-falls-firm-dollar-sticky-inflation-keeps-interest-rates-focus"
+    }
+   ]
+  },
+  {
+   "tema": "Petróleo",
+   "texto": "Rebote desde mínimos de cuatro meses por ==una caída inesperada de los inventarios de crudo de EE. UU.== y tensión con petroleros en Oriente Medio. El exceso de oferta previsto para 2027 sigue siendo el freno.",
+   "fuentes": [
+    {
+     "t": "EnergyNow (rebote del crudo por caída de inventarios)",
+     "u": "https://energynow.com/2026/12/oil-prices-rebound-from-four-month-lows-as-unexpected-u-s-crude-inventory-draw-offsets-oversupply-concerns/"
+    },
+    {
+     "t": "IBTimes (Brent a 84 $: inventarios y ataques a petroleros)",
+     "u": "https://www.ibtimes.com.au/oil-prices-rebound-us-stockpile-drop-middle-east-attacks-1880618"
+    }
+   ]
+  }
+ ],
+ "tipos": {
+  "texto": "En EE. UU. ==los tipos subieron en todos los plazos largos, unos 5–6 pb==: 10 años al 4,90 % (+6 pb), 5 años al 4,73 % (+5 pb) y 30 años al 5,30 % (+5,5 pb). Tres motivos se suman. Primero, ==unas ventas minoristas sólidas mantienen viva la subida de la Fed en enero== (≈80 %): si el consumo aguanta, la inflación cuesta más de bajar. Segundo, ==el rebote de las bolsas retiró dinero de los bonos refugio== que los había sostenido el martes. Tercero, el petróleo subió un 2–3,5 %, lo que eleva la inflación esperada. La volatilidad de los bonos (índice MOVE) bajó un 6,5 %, señal de un movimiento ordenado. El 2 años (dato de la Reserva Federal solo hasta el martes, 4,67 %, −5 pb) aún no recoge el día.\n\nEn la zona euro, el dato del BCE solo llega hasta el martes (AAA 10 años 3,16 %, prácticamente plano). Según la prensa, ==el Bund (bono alemán a 10 años) se mantuvo cerca del 3,11 %, en mínimos desde agosto==: el PMI flojo y la búsqueda de refugio por la venta de tecnología empujan hacia abajo, mientras la inflación de EE. UU. y la subida del BCE de mañana (al 2,75 % la facilidad de depósito) empujan hacia arriba. ==El diferencial de Francia con Alemania sigue en torno a 130 pb== (OAT 10 años ≈4,40 %), alto por su déficit y ahora también por una economía que se contrae.",
+  "puntos": [
+   {
+    "bono": "EE. UU. 10 años",
+    "cambio": "+5,6 pb (4,90 %)",
+    "por_que": "==Ventas minoristas sólidas → Fed que sube en enero==; menos demanda de refugio al rebotar las bolsas y petróleo al alza.",
+    "fuentes": [
+     {
+      "t": "Finimize (ventas minoristas fuertes, dólar y apuestas de subida)",
+      "u": "https://finimize.com/content/strong-us-retail-sales-lifted-the-dollar-and-rate-bets"
+     },
+     {
+      "t": "Yahoo Finance (directo 16-12: chips y dólar)",
+      "u": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sinks-sp-500-and-nasdaq-drift-higher-as-nvidia-stock-rebounds-144013819.html"
+     }
+    ]
+   },
+   {
+    "bono": "EE. UU. 5 años",
+    "cambio": "+5,2 pb (4,73 %)",
+    "por_que": "Tramo muy sensible a la senda de la Fed en 2027: ==más subidas probables, más rentabilidad exigida==.",
+    "fuentes": []
+   },
+   {
+    "bono": "EE. UU. 30 años",
+    "cambio": "+5,5 pb (5,30 %)",
+    "por_que": "Acompaña al resto; el petróleo más caro eleva la inflación esperada a largo plazo.",
+    "fuentes": []
+   },
+   {
+    "bono": "EE. UU. 2 años",
+    "cambio": "−5 pb el martes (4,67 %); dato del miércoles aún no publicado",
+    "por_que": "La Reserva Federal publica con un día de retraso. Por la prensa, el tramo corto subió también al reforzarse la subida de enero.",
+    "fuentes": []
+   },
+   {
+    "bono": "Zona euro AAA 10 años (≈ Bund)",
+    "cambio": "+0,3 pb el martes (3,16 %); miércoles ≈ estable",
+    "por_que": "==Fuerzas opuestas==: PMI débil y refugio frente a la inflación de EE. UU. y la subida del BCE.",
+    "fuentes": [
+     {
+      "t": "Investing.com (TIR europeas estables antes del BCE)",
+      "u": "https://in.investing.com/news/forex-news/euro-yields-steady-before-ecb-hike-as-ai-rout-counters-us-inflation-sting-5760120"
+     }
+    ]
+   },
+   {
+    "bono": "Diferencial Francia–Alemania",
+    "cambio": "≈ 130 pb",
+    "por_que": "Alto por el déficit francés; ==el PMI de Francia, el peor de la zona, no ayuda==.",
+    "fuentes": [
+     {
+      "t": "Ideal Investisseur (diferencial OAT–Bund)",
+      "u": "https://www.ideal-investisseur.fr/en/markets/oat-bund-spread.html"
+     }
+    ]
+   }
+  ],
+  "fuentes": [
+   {
+    "t": "Finimize (ventas minoristas fuertes, dólar y apuestas de subida)",
+    "u": "https://finimize.com/content/strong-us-retail-sales-lifted-the-dollar-and-rate-bets"
+   },
+   {
+    "t": "Investing.com (TIR europeas estables antes del BCE)",
+    "u": "https://in.investing.com/news/forex-news/euro-yields-steady-before-ecb-hike-as-ai-rout-counters-us-inflation-sting-5760120"
+   },
+   {
+    "t": "Ideal Investisseur (diferencial OAT–Bund)",
+    "u": "https://www.ideal-investisseur.fr/en/markets/oat-bund-spread.html"
+   }
+  ]
+ },
+ "fondos": {
+  "texto": "",
+  "suben": [],
+  "bajan": []
+ },
+ "agenda": [
+  {
+   "fecha": "2026-12-17",
+   "evento": "Reunión del BCE (con proyecciones) y del Banco de Inglaterra (BoE)",
+   "por_que_importa": "Subida de 25 pb del BCE al 2,75 % descontada: ==importa si las proyecciones recogen el frenazo del PMI== y qué deja abierto para 2027."
+  },
+  {
+   "fecha": "2026-12-17",
+   "evento": "Resultados de Micron",
+   "por_que_importa": "==Prueba de fuego para el rebote de los chips== y para la demanda de memoria para IA."
+  },
+  {
+   "fecha": "2026-12-18",
+   "evento": "Decisión del Banco de Japón (BoJ)",
+   "por_que_importa": "Se espera subida al 1,50 %: ==un yen más fuerte== afecta al Nikkei y a los fondos con Japón."
+  },
+  {
+   "fecha": "2026-12-21",
+   "evento": "Anthropic entra en el Nasdaq 100",
+   "por_que_importa": "Los fondos indexados tendrán que comprar el valor: flujo comprador en el índice."
+  },
+  {
+   "fecha": "2027-01-27",
+   "evento": "Reunión de la Fed (26–27 de enero)",
+   "por_que_importa": "==≈80 % de probabilidad de otra subida de 25 pb==: cada dato de inflación y empleo hasta entonces moverá dólar, oro y bonos."
+  }
+ ],
+ "glosario": [
+  {
+   "sigla": "PMI",
+   "def": "Índice de gestores de compras (Purchasing Managers' Index): encuesta mensual a empresas; por encima de 50 la actividad crece, por debajo se contrae."
+  },
+  {
+   "sigla": "BCE",
+   "def": "Banco Central Europeo."
+  },
+  {
+   "sigla": "Fed",
+   "def": "Reserva Federal, el banco central de EE. UU."
+  },
+  {
+   "sigla": "BoE",
+   "def": "Bank of England, el banco central del Reino Unido."
+  },
+  {
+   "sigla": "BoJ",
+   "def": "Bank of Japan, el banco central de Japón."
+  },
+  {
+   "sigla": "IPP",
+   "def": "Índice de precios de producción (en inglés PPI): precios que cobran los productores; adelanta la inflación al consumo."
+  },
+  {
+   "sigla": "IA",
+   "def": "Inteligencia artificial."
+  },
+  {
+   "sigla": "TIR",
+   "def": "Tasa interna de rentabilidad: lo que rinde un bono si se compra hoy y se mantiene hasta su vencimiento."
+  },
+  {
+   "sigla": "pb",
+   "def": "Punto básico: una centésima de punto porcentual (0,01 %)."
+  },
+  {
+   "sigla": "DXY",
+   "def": "Índice dólar (U.S. Dollar Index): valor del dólar frente a una cesta de seis divisas, sobre todo el euro."
+  },
+  {
+   "sigla": "VIX",
+   "def": "Índice de volatilidad implícita del S&P 500 (CBOE Volatility Index); sube con el miedo."
+  },
+  {
+   "sigla": "MOVE",
+   "def": "Índice de volatilidad de los bonos del Tesoro de EE. UU. (Merrill Lynch Option Volatility Estimate)."
+  },
+  {
+   "sigla": "OAT",
+   "def": "Obligations assimilables du Trésor: bonos del Estado francés."
+  },
+  {
+   "sigla": "TTF",
+   "def": "Title Transfer Facility: mercado de referencia del gas natural en Europa (Países Bajos)."
+  },
+  {
+   "sigla": "WTI",
+   "def": "West Texas Intermediate: petróleo de referencia de EE. UU."
+  },
+  {
+   "sigla": "ETF",
+   "def": "Exchange-Traded Fund: fondo que cotiza en bolsa como una acción."
+  }
+ ],
+ "generado": "2026-12-16T23:20"
+}
