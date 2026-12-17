@@ -1,0 +1,426 @@
+{
+ "periodo": "diario",
+ "clave": "2026-12-17",
+ "fase": "mercado",
+ "titulo": "Nvidia y los chips disparan al Nasdaq (+4,4 %); el BCE sube al 2,75 % y el BoE se queda quieto",
+ "resumen": "El mejor día en meses para Wall Street: ==Nasdaq 100 +4,4 % y S&P 500 +3,2 % (7.197)==, con el Dow Jones +2,2 % (48.970) y el Russell 2000 +2,3 %. Lo encabezó ==Nvidia, que llegó a subir en torno a un 10 %== tras dos noticias. La primera: según Pekín, ==Donald Trump dijo a Xi Jinping que EE. UU. está dispuesto a exportar más chips a China==; la Casa Blanca lo matizó («no cambia la política de exportación»), pero el mercado lo leyó como menos riesgo de perder el mercado chino. La segunda: informaciones de que Anthropic busca financiación para comprar más chips de Nvidia, que ==alivia la duda de cómo se paga el gasto en inteligencia artificial (IA)==, el miedo que hundió al sector la semana pasada. Al ser un rebote desde mínimos del año, las posiciones bajistas cerradas a la fuerza amplificaron el movimiento. El VIX (volatilidad del S&P 500) bajó de 23,8 a 20,4.\n\nEuropa también rebotó con fuerza y rompió cinco sesiones de caídas: ==Euro Stoxx 50 +1,7 %, FTSE MIB (Italia) +2,0 %==, DAX +1,4 %, IBEX 35 +1,0 % (18.838) y CAC 40 +0,8 %. Y lo hizo ==pese a que el Banco Central Europeo (BCE) subió los tipos 25 puntos básicos (pb), al 2,75 %==, la tercera subida del año. Estaba descontada, así que no sorprendió; el BCE la justificó por ==una perturbación energética, iniciada en marzo, más persistente de lo esperado==, y ve la inflación en el 2 % solo en 2029. No se comprometió a más subidas (decidirá reunión a reunión), lo que el mercado leyó como un final de ciclo cercano. El Banco de Inglaterra (BoE), en cambio, ==sorprendió al mantener el tipo en el 4 % por 5 votos a 4==, cuando el mercado daba un 80 % a una subida; el FTSE 100 ganó un 0,9 %.\n\nEn Asia, que cotizó antes de la sesión estadounidense, los chips ya tiraban por el rebote del miércoles y la noticia Trump–Xi: ==Taiex (Taiwán) +3,8 %==, Nikkei +2,8 % y Kospi +1,9 %; China quedó al margen (Hang Seng −0,3 %, Shanghái plano). En el resto de activos, ==el dólar cedió desde máximos de 21 meses== (índice dólar −0,5 %), y eso, junto con el apetito por el riesgo, impulsó a los metales: ==plata +5,3 %, cobre +5,0 %== (cortes de suministro en China y R. D. del Congo) y oro +2,1 %. El petróleo siguió subiendo (WTI +2,9 %, Brent +1,5 %). Bitcoin, +4,4 %. Tras el cierre, Micron batió previsiones de ingresos, pero ==sus acciones caían más de un 5 % fuera de hora==: mañana puede enfriar parte del rebote de los chips.",
+ "claves": [
+  "==Nasdaq 100 +4,4 % y S&P 500 +3,2 %==: Nvidia (≈ +10 %) lidera tras la noticia de que Trump estaría abierto a exportar más chips a China.",
+  "El BCE sube los tipos al ==2,75 %== (tercera subida del año) por la energía; no promete más y deja la puerta abierta.",
+  "==El BoE mantiene el 4 % por 5–4==, contra lo que esperaba el mercado; avisa de una posible subida en febrero.",
+  "Las TIR (tasas internas de rentabilidad) de EE. UU. suben ==unos 8 pb== por el apetito por riesgo y un paro semanal muy bajo.",
+  "El dólar cede desde máximos y los metales rebotan: ==plata +5,3 %, cobre +5,0 %==.",
+  "Micron supera en ingresos, pero cae >5 % tras el cierre: riesgo para los chips el viernes."
+ ],
+ "suben": [
+  {
+   "activo": "Nasdaq 100",
+   "cambio": "+4,39 %",
+   "por_que": "Mejor sesión en meses. ==Nvidia subió en torno a un 10 %== por dos razones: la lectura china de la cena Trump–Xi (más chips hacia China = más ventas potenciales) y la financiación de nuevas compras de chips para IA, que ==calma el miedo a que el gasto en IA se frene por falta de dinero==. Al partir de mínimos del año, el cierre de posiciones bajistas amplificó la subida.",
+   "fuentes": [
+    {
+     "t": "Yahoo Finance",
+     "u": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html"
+    },
+    {
+     "t": "IBTimes",
+     "u": "https://www.ibtimes.com.au/nvidia-shares-surge-china-chip-signals-anthropic-financing-1880831"
+    },
+    {
+     "t": "CNBC",
+     "u": "https://www.cnbc.com/2026/12/16/us-export-more-chips-china.html"
+    }
+   ]
+  },
+  {
+   "activo": "Taiex (Taiwán)",
+   "cambio": "+3,80 %",
+   "por_que": "Bolsa dominada por TSMC y la cadena de chips de IA: ==recogió el rebote de los semiconductores del miércoles== en EE. UU. y la noticia de más exportaciones de chips a China.",
+   "fuentes": [
+    {
+     "t": "CNBC",
+     "u": "https://www.cnbc.com/2026/12/16/us-export-more-chips-china.html"
+    }
+   ]
+  },
+  {
+   "activo": "S&P 500",
+   "cambio": "+3,19 % (7.197)",
+   "por_que": "Arrastrado por el peso de la tecnología (Nvidia, Broadcom, AMD) y por una subida amplia: ==el VIX bajó un 14 %==, señal de que se deshicieron coberturas.",
+   "fuentes": [
+    {
+     "t": "Yahoo Finance",
+     "u": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html"
+    },
+    {
+     "t": "AP / Local10",
+     "u": "https://www.local10.com/business/2026/12/17/us-futures-poised-to-extend-rally-after-wall-street-posts-its-best-day-in-weeks/"
+    }
+   ]
+  },
+  {
+   "activo": "Plata",
+   "cambio": "+5,33 %",
+   "por_que": "Rebote tras caer un 3,4 % el miércoles. ==Le ayudan el dólar más débil== (abarata el metal para quien compra en otras divisas) y su uso industrial, que se beneficia del mayor apetito por riesgo.",
+   "fuentes": [
+    {
+     "t": "Nasdaq (sesión previa)",
+     "u": "https://www.nasdaq.com/articles/gold-slumps-us-dollar-advances-following-surge-crude-oil-prices"
+    }
+   ]
+  },
+  {
+   "activo": "Cobre",
+   "cambio": "+5,02 %",
+   "por_que": "Rebota desde mínimos de un año por ==problemas de suministro en China y la R. D. del Congo==, con el dólar cediendo.",
+   "fuentes": [
+    {
+     "t": "Investing.com",
+     "u": "https://investing.com/news/commodities-news/copper-rebounds-from-oneyear-low-on-supply-fears-93CH-5093316"
+    }
+   ]
+  },
+  {
+   "activo": "FTSE MIB (Italia)",
+   "cambio": "+2,04 %",
+   "por_que": "La bolsa europea que más subió. Tiene mucho peso de bancos, a los que ==tipos más altos del BCE les ensanchan el margen== de intereses; además rebote tras cinco caídas seguidas.",
+   "fuentes": [
+    {
+     "t": "El Boletín",
+     "u": "https://www.elboletin.com/las-bolsas-europeas-cierran-con-fuertes-subidas-pese-al-nuevo-encarecimiento-del-dinero-en-la-eurozona/"
+    }
+   ]
+  },
+  {
+   "activo": "Euro Stoxx 50",
+   "cambio": "+1,72 %",
+   "por_que": "Rebote tras cinco sesiones en rojo, contagiado por los chips de EE. UU. La subida del BCE ==ya estaba descontada== y su mensaje abierto no añadió presión.",
+   "fuentes": [
+    {
+     "t": "El Boletín",
+     "u": "https://www.elboletin.com/las-bolsas-europeas-cierran-con-fuertes-subidas-pese-al-nuevo-encarecimiento-del-dinero-en-la-eurozona/"
+    },
+    {
+     "t": "Capital",
+     "u": "https://capital.es/economia/el-bce-sube-los-tipos-al-2-75-y-deja-abierta-su-trayectoria-para-2027/243200"
+    }
+   ]
+  },
+  {
+   "activo": "Petróleo WTI",
+   "cambio": "+2,90 % (80,6 $)",
+   "por_que": "Sigue la subida del miércoles, cuando ==Trump mostró reservas a firmar un acuerdo con Irán==, lo que alarga el riesgo sobre la oferta. No hallé una noticia nueva concreta del jueves; el mayor apetito por riesgo también ayudó.",
+   "fuentes": [
+    {
+     "t": "Nasdaq",
+     "u": "https://www.nasdaq.com/articles/gold-slumps-us-dollar-advances-following-surge-crude-oil-prices"
+    }
+   ]
+  }
+ ],
+ "bajan": [
+  {
+   "activo": "VIX (volatilidad S&P 500)",
+   "cambio": "−14,3 % (20,4)",
+   "por_que": "Con la bolsa subiendo con fuerza, ==los inversores venden coberturas== (opciones de protección) y la volatilidad esperada cae.",
+   "fuentes": [
+    {
+     "t": "Yahoo Finance",
+     "u": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html"
+    }
+   ]
+  },
+  {
+   "activo": "Gas natural EE. UU. (Henry Hub)",
+   "cambio": "−6,72 %",
+   "por_que": "Sin noticia concreta localizada; suele moverse por las previsiones de temperatura en diciembre y por los inventarios semanales. Lo marco como movimiento sin causa confirmada.",
+   "fuentes": []
+  },
+  {
+   "activo": "Índice dólar (DXY)",
+   "cambio": "−0,52 % (106,1)",
+   "por_que": "Recoge beneficios ==tras tocar máximos desde abril de 2025==. Con la bolsa subiendo, baja la demanda de dólares como refugio, y el BCE subiendo tipos da algo de apoyo al euro.",
+   "fuentes": [
+    {
+     "t": "FXStreet",
+     "u": "https://www.fxstreet.com/news/fx-today-ecb-raises-boe-holds-and-the-boj-decides-on-friday-202612171749"
+    }
+   ]
+  },
+  {
+   "activo": "Euro / yen",
+   "cambio": "−0,44 %",
+   "por_que": "El yen se aprecia ==antes de la decisión del Banco de Japón (BoJ) del viernes==, donde el mercado ve posible otra subida de tipos.",
+   "fuentes": [
+    {
+     "t": "FXStreet",
+     "u": "https://www.fxstreet.com/news/fx-today-ecb-raises-boe-holds-and-the-boj-decides-on-friday-202612171749"
+    }
+   ]
+  },
+  {
+   "activo": "Hang Seng (Hong Kong)",
+   "cambio": "−0,27 %",
+   "por_que": "China no se sumó al rally de chips: ==la noticia de las exportaciones no se tradujo en compras de tecnológicas chinas==, que compiten con Nvidia. Sin otra causa clara.",
+   "fuentes": []
+  },
+  {
+   "activo": "Euro / franco suizo",
+   "cambio": "−0,26 %",
+   "por_que": "El franco se aprecia levemente; movimiento pequeño sin noticia concreta.",
+   "fuentes": []
+  },
+  {
+   "activo": "Sensex (India)",
+   "cambio": "−0,27 %",
+   "por_que": "Movimiento menor, sin noticia concreta: India tiene poco peso en chips y no se benefició del rebote tecnológico.",
+   "fuentes": []
+  }
+ ],
+ "drivers": [
+  {
+   "tema": "Chips e inteligencia artificial (IA)",
+   "texto": "Tras caer a mínimos desde mayo de 2025, ==Nvidia rebotó cerca de un 10 %==. Dos noticias: la versión china de que Trump ofreció a Xi exportar más chips (la Casa Blanca dice que la política no cambia) y la financiación de nuevas compras de chips para IA. El mecanismo es el mismo: ==más demanda futura asegurada para los fabricantes de chips==, justo lo que el mercado dudaba.",
+   "fuentes": [
+    {
+     "t": "CNBC",
+     "u": "https://www.cnbc.com/2026/12/16/us-export-more-chips-china.html"
+    },
+    {
+     "t": "ABC News",
+     "u": "https://abcnews.com/Politics/trump-tells-xi-us-export-chips-china-chinese/story?id=138974735"
+    },
+    {
+     "t": "IBTimes",
+     "u": "https://www.ibtimes.com.au/nvidia-shares-surge-china-chip-signals-anthropic-financing-1880831"
+    }
+   ]
+  },
+  {
+   "tema": "Banco Central Europeo (BCE)",
+   "texto": "==Sube 25 pb: depósito al 2,75 %==, refinanciación al 2,90 %, en vigor el 23 de diciembre. Lo atribuye a la energía, cuyo choque dura más de lo esperado, y ve la inflación en el 2 % en 2029. No fija senda: reunión a reunión. Fue la última subida de Lagarde; la próxima decisión será con Pablo Hernández de Cos al frente.",
+   "fuentes": [
+    {
+     "t": "BCE",
+     "u": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.es.html"
+    },
+    {
+     "t": "Capital",
+     "u": "https://capital.es/economia/el-bce-sube-los-tipos-al-2-75-y-deja-abierta-su-trayectoria-para-2027/243200"
+    },
+    {
+     "t": "Euribor.com.es",
+     "u": "https://www.euribor.com.es/2026/12/17/el-bce-sube-los-tipos-al-275-y-aleja-el-2-de/"
+    },
+    {
+     "t": "Reuters vía Investing",
+     "u": "https://www.investing.com/news/economy-news/instant-view-ecb-raises-rates-for-third-time-this-year-5092678"
+    }
+   ]
+  },
+  {
+   "tema": "Banco de Inglaterra (BoE)",
+   "texto": "==Mantiene el 4 % por 5 votos a 4==, cuando el mercado daba un 80 % a una subida. Bailey cree que aún no hay motivos para dos subidas seguidas, pero deja abierta una ==para febrero==.",
+   "fuentes": [
+    {
+     "t": "Bank of England",
+     "u": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026"
+    },
+    {
+     "t": "Newshub",
+     "u": "https://www.newshub.co.uk/economy/2026/12/17/bank-of-england-holds-rates-at-4-by-a-single-vote/"
+    }
+   ]
+  },
+  {
+   "tema": "Empleo en EE. UU.",
+   "texto": "==Peticiones iniciales de subsidio de paro: 181.000==, muy por debajo de las ~195.000 esperadas (aunque las continuadas subieron). Un mercado laboral firme sostiene la idea de que la Reserva Federal (Fed) seguirá subiendo en enero. El Philly Fed (encuesta industrial de Filadelfia) bajó a 2,3, flojo.",
+   "fuentes": [
+    {
+     "t": "investingLive",
+     "u": "https://investinglive.com/news/us-initial-claims-for-the-current-week-181k-vs-195k-estimate"
+    },
+    {
+     "t": "MLQ",
+     "u": "https://mlq.ai/news/us-jobless-claims-fall-to-181000-again-as-philly-fed-index-slips-to-23/"
+    }
+   ]
+  },
+  {
+   "tema": "Micron (tras el cierre)",
+   "texto": "Batió previsiones de ingresos y prevé unos 68.000 millones de dólares el próximo trimestre, pero ==cae más de un 5 % fuera de hora==: tras subir un 170 % en el año, el listón era altísimo. Puede frenar a los chips el viernes.",
+   "fuentes": [
+    {
+     "t": "CNBC",
+     "u": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html"
+    }
+   ]
+  }
+ ],
+ "tipos": {
+  "texto": "En EE. UU. ==los tipos subieron con la bolsa: el 10 años +8 pb, al 4,97 %==, el 5 años +8 pb (4,81 %) y el 30 años +7 pb (5,36 %). El mecanismo es doble. Primero, ==sin miedo no hay huida a refugio==: el dinero que salió de la bolsa los días anteriores y se refugió en bonos volvió a las acciones. Segundo, ==el paro semanal (181.000) apunta a un mercado laboral sólido==, lo que sostiene que la Fed vuelva a subir en enero. El dato del 2 años de la fuente oficial (FRED) va con un día de retraso (4,71 % el miércoles); según la prensa, el tramo corto también subió.\n\nEn la zona euro, ==el 2 años alemán subió unos 7 pb, hasta el 3,04 %==, tras la subida del BCE: el tramo corto refleja directamente el tipo oficial, y el BCE no descartó más subidas. El 10 años se movió poco, porque ==un BCE que sube con la economía frenando (PMI en mínimos de seis meses) apunta a menos inflación y crecimiento a largo plazo==, y eso aplana la curva. El dato oficial del BCE para la curva AAA llega con un día de retraso (10 años 3,15 % el miércoles, plano). En Reino Unido, el BoE sin cambios rebajó las expectativas de subida a corto plazo.",
+  "puntos": [
+   {
+    "bono": "EE. UU. 10 años",
+    "cambio": "+7,6 pb (4,97 %)",
+    "por_que": "==Rotación de bonos a bolsa== con el rally tecnológico y paro semanal muy bajo, que mantiene viva una subida de la Fed en enero.",
+    "fuentes": [
+     {
+      "t": "Newsquawk",
+      "u": "https://www.newsquawk.com/headlines/us-market-wrap-stocks-rally-in-tech-led-rebound-weighing-on-bonds"
+     },
+     {
+      "t": "investingLive",
+      "u": "https://investinglive.com/news/us-initial-claims-for-the-current-week-181k-vs-195k-estimate"
+     }
+    ]
+   },
+   {
+    "bono": "EE. UU. 2 años",
+    "cambio": "+4 pb (4,71 %, dato del miércoles); jueves al alza según prensa",
+    "por_que": "Muy ligado a la Fed: el dato de empleo refuerza ==la apuesta de una subida en enero==.",
+    "fuentes": [
+     {
+      "t": "Newsquawk",
+      "u": "https://www.newsquawk.com/headlines/us-market-wrap-stocks-rally-in-tech-led-rebound-weighing-on-bonds"
+     }
+    ]
+   },
+   {
+    "bono": "EE. UU. 30 años",
+    "cambio": "+6,6 pb (5,36 %)",
+    "por_que": "Mismo efecto de salida del refugio, más la prima por plazo alta por el déficit público.",
+    "fuentes": [
+     {
+      "t": "Newsquawk",
+      "u": "https://www.newsquawk.com/headlines/us-market-wrap-stocks-rally-in-tech-led-rebound-weighing-on-bonds"
+     }
+    ]
+   },
+   {
+    "bono": "Alemania 2 años",
+    "cambio": "≈ +7 pb (3,04 %, prensa)",
+    "por_que": "==Sigue al tipo del BCE==, que subió 25 pb y no descartó más.",
+    "fuentes": [
+     {
+      "t": "Reuters vía Investing",
+      "u": "https://ca.investing.com/news/economy-news/euro-zone-yields-tick-up-after-ecb-hikes-rates-traders-focus-on-outlook-5018967"
+     }
+    ]
+   },
+   {
+    "bono": "Zona euro AAA 10 años (≈ Bund)",
+    "cambio": "−0,6 pb (3,15 %, dato del miércoles); jueves casi plano según prensa",
+    "por_que": "El largo apenas reacciona: ==subir tipos con la economía frenando enfría la inflación futura==, y compensa la subida del corto.",
+    "fuentes": [
+     {
+      "t": "Reuters vía Investing",
+      "u": "https://ca.investing.com/news/economy-news/euro-zone-yields-tick-up-after-ecb-hikes-rates-traders-focus-on-outlook-5018967"
+     }
+    ]
+   }
+  ],
+  "fuentes": [
+   {
+    "t": "BCE",
+    "u": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.es.html"
+   },
+   {
+    "t": "Reuters vía Investing",
+    "u": "https://ca.investing.com/news/economy-news/euro-zone-yields-tick-up-after-ecb-hikes-rates-traders-focus-on-outlook-5018967"
+   },
+   {
+    "t": "Newsquawk",
+    "u": "https://www.newsquawk.com/headlines/us-market-wrap-stocks-rally-in-tech-led-rebound-weighing-on-bonds"
+   }
+  ]
+ },
+ "fondos": {
+  "texto": "",
+  "suben": [],
+  "bajan": []
+ },
+ "agenda": [
+  {
+   "fecha": "2026-12-18",
+   "evento": "Decisión del Banco de Japón (BoJ)",
+   "por_que_importa": "Una subida fortalecería el yen y presionaría a la bolsa japonesa; también movería las TIR globales."
+  },
+  {
+   "fecha": "2026-12-18",
+   "evento": "Reacción a los resultados de Micron",
+   "por_que_importa": "Cae >5 % fuera de hora: dirá si el rebote de los chips aguanta."
+  },
+  {
+   "fecha": "2026-12-21",
+   "evento": "Anthropic entra en el Nasdaq 100",
+   "por_que_importa": "Reajuste de carteras de los fondos indexados al índice."
+  },
+  {
+   "fecha": "2026-12-23",
+   "evento": "Entran en vigor los nuevos tipos del BCE (depósito 2,75 %)",
+   "por_que_importa": "Encarece hipotecas variables y mejora la remuneración de depósitos y monetarios."
+  },
+  {
+   "fecha": "2027-01-27",
+   "evento": "Reunión de la Fed (26–27 de enero)",
+   "por_que_importa": "El mercado descuenta otra subida; empleo e inflación de diciembre decidirán."
+  },
+  {
+   "fecha": "2027-02-04",
+   "evento": "Reunión del Banco de Inglaterra",
+   "por_que_importa": "Cuatro de nueve votaron ya por subir: posible alza al 4,25 %."
+  }
+ ],
+ "glosario": [
+  {
+   "sigla": "BCE",
+   "def": "Banco Central Europeo: fija los tipos de interés de la zona euro."
+  },
+  {
+   "sigla": "BoE",
+   "def": "Bank of England, Banco de Inglaterra."
+  },
+  {
+   "sigla": "BoJ",
+   "def": "Bank of Japan, Banco de Japón."
+  },
+  {
+   "sigla": "Fed",
+   "def": "Reserva Federal, banco central de EE. UU."
+  },
+  {
+   "sigla": "IA",
+   "def": "Inteligencia artificial."
+  },
+  {
+   "sigla": "pb",
+   "def": "Puntos básicos: 1 pb = 0,01 puntos porcentuales."
+  },
+  {
+   "sigla": "TIR",
+   "def": "Tasa interna de rentabilidad de un bono: lo que rinde si se mantiene hasta el vencimiento. Sube cuando el precio del bono baja."
+  },
+  {
+   "sigla": "VIX",
+   "def": "Índice de volatilidad esperada del S&P 500, el «índice del miedo»."
+  },
+  {
+   "sigla": "DXY",
+   "def": "Índice del dólar frente a una cesta de seis grandes divisas."
+  },
+  {
+   "sigla": "PMI",
+   "def": "Purchasing Managers' Index, índice de gestores de compras; por encima de 50 indica expansión."
+  },
+  {
+   "sigla": "FRED",
+   "def": "Federal Reserve Economic Data, base de datos de la Fed de San Luis."
+  },
+  {
+   "sigla": "AAA",
+   "def": "Máxima calificación crediticia; la curva AAA del BCE es la de los países euro mejor calificados (≈ Alemania)."
+  }
+ ],
+ "generado": "2026-12-17T23:25"
+}
