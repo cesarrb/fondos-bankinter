@@ -1,0 +1,567 @@
+{
+ "periodo": "quincenal",
+ "clave": "2026-12-1",
+ "fase": "completo",
+ "titulo": "La Fed y el coste de la IA hunden Wall Street (−6,1 %) y Taiwán (−12 %); Brent −13 %",
+ "resumen": "La primera quincena de diciembre ==deshizo el rebote de finales de noviembre y llevó al S&P 500 a un mínimo nuevo (6.893, −6,1 %)==, por debajo del suelo del pánico de noviembre. No hubo un único golpe, sino ==dos fuerzas que se reforzaron==. La primera, ==una Reserva Federal (Fed) que subió al 4,00–4,25 % el día 9 y anticipó dos alzas más en 2027==, con una inflación (IPC del 3,7 % y precios de producción subyacentes al doble de lo previsto) que no le da motivo para parar. La segunda, ==la duda de quién paga el gasto en inteligencia artificial (IA)== si el dinero es cada vez más caro: OpenAI por debajo de su objetivo de ingresos, el retraso del informe trimestral de Nvidia, la revisión de sus envíos de chips en Taiwán y, sobre todo, ==la congelación de un centro de datos para Anthropic por falta de financiación== (día 10).\n\nLas dos semanas fueron distintas. La primera acabó plana en Wall Street (S&P 500 −0,01 %) y ==Europa subió un 2 %== con Airbus, la defensa y la rotación hacia salud y consumo básico. La segunda fue ==la del ajuste: Fed dura, IPC sin alivio, el centro de datos parado y el jueves 10 negro (S&P 500 −2,9 %)==. El lunes 14 y el martes 15 remataron la quincena con banca y chips a la baja. ==El castigo fue mayor cuanto más IA había en el índice==: Taiwán −12,2 %, Kospi −4,0 %, Nasdaq 100 −4,9 %. Pero también cayeron ==las pequeñas (Russell 2000 −6,0 %) y el Dow (−6,1 %)==, más sensibles a los tipos y a la banca. Europa cedió bastante menos (Euro Stoxx 50 −1,4 %), y ==el Ibex (−2,7 %, 18.878) peor que sus vecinos por su peso en banca==.\n\nFuera de la bolsa, ==la energía dio la sorpresa a la baja: Brent −13 % (83,2 $) y gas europeo TTF −16,5 %==. La Cámara de Representantes votó limitar la guerra con Irán y Eisenkot sustituyó a Netanyahu en Israel, lo que desinfló la prima de guerra; luego pesó el miedo a una demanda más débil. ==Bitcoin se hundió un 25,7 % (44.230 $)== por el miedo a que la computación cuántica rompa su criptografía. ==Los bonos hicieron de refugio== (10 años de EE. UU. −8 pb, Bund −15 pb), el dólar ganó un 1,5 % frente al euro y el oro apenas un 2 %. Brasil (−8,9 %) sumó a todo esto sus dudas fiscales.\n\nEn los fondos, ==la renta variable cae un 2,3 % de mediana== y ==solo la renta fija (+0,35 %) y los monetarios (+0,11 %) acaban en positivo==. Arriba, ciberseguridad y defensa (+8 % a +9 %) y los fondos inversos; abajo, blockchain, Taiwán y Brasil (−10 % a −16 %).",
+ "claves": [
+  "==Wall Street, a mínimos de la corrección==: S&P 500 −6,1 % (6.893), Dow −6,1 %, Russell 2000 −6,0 %, Nasdaq 100 −4,9 %; VIX de 22 a 25,4.",
+  "==La Fed sube al 4,00–4,25 % y prevé dos alzas más en 2027==; el IPC (3,7 %) y el IPP subyacente (+0,4 %) dejan en ≈ 80 % otra en enero.",
+  "==¿Quién paga la IA?==: OpenAI por debajo de objetivo, Nvidia bajo revisión y Nscale congela el centro de datos de Anthropic. ==Taiwán −12,2 %==.",
+  "==Europa resiste mejor (Euro Stoxx 50 −1,4 %, CAC −0,3 %)== por su poca tecnología; ==el Ibex (−2,7 %) sufre por la banca==.",
+  "==Se desinfla la prima de guerra==: Brent −13 % y TTF −16,5 % tras el voto del Congreso de EE. UU. y la salida de Netanyahu.",
+  "==Bonos refugio y curvas a la baja==: 10 años EE. UU. 4,84 % (−8 pb), Bund AAA 3,16 % (−15 pb); high yield +31 pb. Bitcoin −25,7 %."
+ ],
+ "suben": [
+  {
+   "activo": "Gas natural EE. UU. (Henry Hub)",
+   "cambio": "+13,9 % (3,85 $)",
+   "por_que": "Va al revés que el gas europeo porque ==depende del tiempo en EE. UU. y de la exportación==: previsiones de más frío para enero, exportaciones de gas natural licuado (GNL) casi en récord y ==cierre de apuestas bajistas== (quien vendió en corto recompra y empuja el precio). Tocó máximos de diez meses el día 10.",
+   "fuentes": [
+    {
+     "t": "Longbridge",
+     "u": "https://longbridge.com/en/news/308700966"
+    }
+   ]
+  },
+  {
+   "activo": "Euro / franco suizo",
+   "cambio": "+1,8 % (0,932)",
+   "por_que": "Rareza de la quincena: ==el franco se debilitó pese al miedo==, cuando lo normal es que se aprecie. Sin noticia concreta; la explicación más probable es ==el diferencial de tipos==: el Banco Nacional Suizo (BNS) sigue en el 0 % mientras el Banco Central Europeo (BCE) se prepara para subir, así que se usan francos baratos para comprar activos en euros y dólares. Para el inversor en euros, ==los fondos en francos pierden valor==.",
+   "fuentes": [
+    {
+     "t": "FXStreet (septiembre)",
+     "u": "https://www.fxstreet.com/news/swiss-franc-snb-intervention-bias-dialed-down-societe-generale-202609240902"
+    }
+   ]
+  },
+  {
+   "activo": "Oro",
+   "cambio": "+2,0 % (3.738 $)",
+   "por_que": "==Refugio limitado==: subió con la caída de bitcoin y la bolsa (+3,9 % en la primera semana), pero ==una Fed que sube tipos y un dólar fuerte le restan atractivo== porque no paga cupón y se encarece para quien compra en otra divisa. La plata acabó plana tras ir de +7 % a −3 %.",
+   "fuentes": [
+    {
+     "t": "FXStreet",
+     "u": "https://www.fxstreet.com/analysis/us-ppi-surprise-fuels-80-fed-rate-hike-odds-gold-reclaims-3-700-as-bitcoin-slides-below-45-000-202612151735"
+    }
+   ]
+  },
+  {
+   "activo": "Dólar (índice DXY)",
+   "cambio": "+1,3 % (euro −1,5 %, 1,073 $)",
+   "por_que": "==Una Fed que sube y anticipa más subidas== hace más rentable tener dólares; la subida del BCE del día 17 ya estaba descontada y no compensa. Además, ==en días de miedo el dólar actúa de refugio==. Mecanismo para el inversor: los fondos en dólares sin cubrir ganan en euros.",
+   "fuentes": [
+    {
+     "t": "CNBC",
+     "u": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html"
+    }
+   ]
+  },
+  {
+   "activo": "Bonos (bajan las TIR)",
+   "cambio": "EE. UU. 10 años −8 pb; Bund AAA −15 pb",
+   "por_que": "==Huida a refugio== desde la bolsa y ==el petróleo un 13 % más barato==, que rebaja la inflación esperada. Detalle en el bloque de tipos.",
+   "fuentes": [
+    {
+     "t": "CNBC",
+     "u": "https://www.cnbc.com/2026/12/11/oil-wti-brent-hormuz-iran-israel.html"
+    }
+   ]
+  },
+  {
+   "activo": "VIX (volatilidad del S&P 500)",
+   "cambio": "+15,7 % (25,4)",
+   "por_que": "El miedo subió en la segunda semana y ==se mantuvo por encima de 20 todos los días desde el 4==, aunque sin el pico de 35,9 de noviembre: ==fue una caída escalonada, no un pánico==.",
+   "fuentes": [
+    {
+     "t": "TipRanks",
+     "u": "https://www.tipranks.com/news/stocks-close-lower-as-nvidias-problems-mount-and-openais-growth-stalls"
+    }
+   ]
+  }
+ ],
+ "bajan": [
+  {
+   "activo": "Bitcoin",
+   "cambio": "−25,7 % (44.230 $)",
+   "por_que": "==El aviso de la NSA (Agencia de Seguridad Nacional de EE. UU.) sobre la criptografía poscuántica== desató el día 3–5 ventas, liquidaciones apalancadas y salidas de los fondos cotizados (ETF). La amenaza no es inmediata, pero ==el mercado descuenta el riesgo antes de que haya solución==. Después, la Fed dura le quitó el rebote.",
+   "fuentes": [
+    {
+     "t": "CoinDesk",
+     "u": "https://www.coindesk.com/markets/2026/12/03/live-updates-bitcoin-nosedives-below-usd53-000-as-quantum-fears-grip-crypto"
+    },
+    {
+     "t": "CoinMarketCap",
+     "u": "https://coinmarketcap.com/academy/article/bitcoin-price-below-50k-quantum-ai-selloff"
+    }
+   ]
+  },
+  {
+   "activo": "Taiex (Taiwán)",
+   "cambio": "−12,2 % (36.100)",
+   "por_que": "==La fábrica de chips de la IA==: la revisión de Nvidia sobre envíos de chips controlados en Taiwán (lunes 7, −5 %), las dudas de financiación de los centros de datos y el jueves negro de Nueva York (−5,3 % el viernes 11). Venía de subir mucho en 2026, así que ==había mucho beneficio que recoger==.",
+   "fuentes": [
+    {
+     "t": "Nacionale",
+     "u": "https://www.nacionale.com/en/articles/why-did-taiwan-stocks-fall-today-nvidia-shipments-review-taiex-tsmc-december-7"
+    },
+    {
+     "t": "Quartz",
+     "u": "https://qz.com/nscale-pausing-anthropic-data-center-west-virginia-121026"
+    }
+   ]
+  },
+  {
+   "activo": "Petróleo Brent / gas TTF",
+   "cambio": "−13,1 % (83,2 $) / −16,5 % (71,7 €)",
+   "por_que": "Pese a los ataques en Ormuz, ==la Cámara de EE. UU. votó limitar la guerra con Irán y Eisenkot desbancó a Netanyahu==: menos riesgo de corte de suministro. Después, ==pesó más el miedo a una demanda débil== y el Brent marcó mínimos de cuatro meses. El gas cayó por debajo de 70 € con importaciones de GNL casi en récord. ==El Senado aún no ha votado==: parte de la caída es reversible.",
+   "fuentes": [
+    {
+     "t": "Al-Monitor",
+     "u": "https://www.al-monitor.com/originals/2026/12/oil-plunges-nearly-6-after-iran-war-powers-vote-netanyahu-ouster"
+    },
+    {
+     "t": "Investing.com",
+     "u": "https://www.investing.com/news/commodities-news/oil-prices-fall-to-fourmonth-low-as-demand-worries-outweigh-shipping-threats-5088032"
+    }
+   ]
+  },
+  {
+   "activo": "Bovespa (Brasil)",
+   "cambio": "−8,9 % (162.500)",
+   "por_que": "==Diez caídas en once sesiones== que casi borran lo ganado en 2026. Se juntaron ==la decepción fiscal== (el futuro ministro de Hacienda, Trabuco, no concretó el ajuste y el nuevo paquete no convenció), ==los tipos altos en EE. UU.==, que sacan dinero de los emergentes, y ==materias primas a la baja== (petróleo para Petrobras, cobre y hierro para Vale).",
+   "fuentes": [
+    {
+     "t": "SBT News",
+     "u": "https://sbtnews.sbt.com.br/noticia/economia/ibovespa-fecha-em-baixa-de-2-e-dolar-vai-a-r-5-58"
+    },
+    {
+     "t": "Band",
+     "u": "https://www.band.com.br/economia/expectativa-com-pacote-fiscal-e-com-juros-altos-nos-eua-pressionam-ibovespa"
+    },
+    {
+     "t": "Times Brasil (CNBC)",
+     "u": "https://timesbrasil.com.br/investimentos/bolsa/ibovespa-fecha-na-minima-do-dia-e-caminha-para-zerar-ganhos-de-2026/"
+    }
+   ]
+  },
+  {
+   "activo": "S&P 500 / Dow Jones",
+   "cambio": "−6,1 % (6.893) / −6,1 %",
+   "por_que": "==Tipos más altos durante más tiempo rebajan el valor actual de los beneficios futuros== y encarecen la financiación de la IA. A la tecnología se sumaron Tesla (−11 % el día 7 al romper la fusión con SpaceX), ==la banca (JPMorgan −3 % el 14)== y la salud. ==El sector tecnológico ya está más de un 20 % por debajo de su máximo==.",
+   "fuentes": [
+    {
+     "t": "CNBC",
+     "u": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html"
+    },
+    {
+     "t": "GuruFocus",
+     "u": "https://www.gurufocus.com/news/9242543/tesla-tsla-shares-fall-11-after-calledoff-spacex-acquisition-talks"
+    },
+    {
+     "t": "FXStreet",
+     "u": "https://www.fxstreet.com/analysis/us-ppi-surprise-fuels-80-fed-rate-hike-odds-gold-reclaims-3-700-as-bitcoin-slides-below-45-000-202612151735"
+    }
+   ]
+  },
+  {
+   "activo": "Russell 2000 (pequeñas EE. UU.)",
+   "cambio": "−6,0 %",
+   "por_que": "Las pequeñas ==se financian más con deuda a tipo variable==, así que cada subida de la Fed les pesa directamente en los beneficios; ==peor semana de la quincena la de la Fed (−4,6 %)==.",
+   "fuentes": [
+    {
+     "t": "CNBC",
+     "u": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html"
+    }
+   ]
+  },
+  {
+   "activo": "Kospi (Corea) / Nikkei",
+   "cambio": "−4,0 % / −3,1 %",
+   "por_que": "Corea llegó a subir un 5,7 % en la primera semana gracias al ==fondo estatal de estabilización y a la recompra de SK Hynix==; luego lo devolvió todo. El día 15, con ==la recompra casi agotada (99 %)==, perdió los 5.000 puntos. Japón sufrió con SoftBank y los chips.",
+   "fuentes": [
+    {
+     "t": "Korea Times",
+     "u": "https://www.koreatimes.co.kr/economy/20261215/kospi-barely-holds-5000-as-sk-hynix-buyback-winds-down"
+    }
+   ]
+  },
+  {
+   "activo": "Ibex 35",
+   "cambio": "−2,7 % (18.878)",
+   "por_que": "Peor que Europa (Stoxx 600 −1,4 %) por ==su peso en banca==, que cayó a mínimos desde junio el día 15, y porque ==apenas aprovechó la subida europea de la primera semana== (la mayoría de PP y Vox ya estaba descontada; Grifols −9 % el día 2). Las eléctricas, con los tipos largos a la baja, lo sostuvieron.",
+   "fuentes": [
+    {
+     "t": "Capital",
+     "u": "https://capital.es/economia/mercados-e-inversion/el-ibex-cierra-con-una-caida-del-0-13-pero-mantiene-los-19-000-puntos/242398"
+    },
+    {
+     "t": "Yahoo Finanzas",
+     "u": "https://finance.yahoo.com/markets/world-indices/articles/european-shares-open-lower-tech-082326480.html"
+    }
+   ]
+  }
+ ],
+ "drivers": [
+  {
+   "tema": "Reserva Federal (Fed): subida y dos más en 2027",
+   "texto": "Subida unánime de 25 pb al 4,00–4,25 % el día 9. Lo duro fue ==la previsión de dos alzas más en 2027==. Los datos de la quincena no dieron motivo para cambiar: ofertas de empleo en máximos desde 2024, paro semanal en mínimos desde 1969 (aunque el empleo de noviembre fue de −6.000), ==IPC del 3,7 % e IPP subyacente al doble de lo esperado==. El mercado da en torno a un 80 % a otra subida en enero. Mecanismo: ==dinero más caro abarata lo que vale por sus beneficios lejanos== (tecnología, pequeñas) y fortalece el dólar.",
+   "fuentes": [
+    {
+     "t": "CNBC",
+     "u": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html"
+    },
+    {
+     "t": "CNBC",
+     "u": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html"
+    },
+    {
+     "t": "FXStreet",
+     "u": "https://www.fxstreet.com/analysis/us-ppi-surprise-fuels-80-fed-rate-hike-odds-gold-reclaims-3-700-as-bitcoin-slides-below-45-000-202612151735"
+    },
+    {
+     "t": "BLS",
+     "u": "https://www.bls.gov/news.release/jolts.htm"
+    }
+   ]
+  },
+  {
+   "tema": "¿Quién paga la inteligencia artificial (IA)?",
+   "texto": "La quincena pasó de la euforia (alianza Nvidia–Cerebras, memorias) a la duda. ==OpenAI va un 20 % por debajo de su objetivo de ingresos==, Nvidia retrasó su informe trimestral (10-Q), revisa envíos en Taiwán y su consejero delegado admitió desvíos de chips a China. El golpe definitivo: ==Nscale congeló un campus de 45.000 millones para Anthropic por no cerrar la financiación==. Oracle batió previsiones, pero ==quemó 24.000 millones de caja libre==. Lección: ==con tipos altos, el mercado exige ver quién financia los centros de datos==.",
+   "fuentes": [
+    {
+     "t": "TipRanks",
+     "u": "https://www.tipranks.com/news/stocks-close-lower-as-nvidias-problems-mount-and-openais-growth-stalls"
+    },
+    {
+     "t": "Quartz",
+     "u": "https://qz.com/nscale-pausing-anthropic-data-center-west-virginia-121026"
+    },
+    {
+     "t": "The Hill",
+     "u": "https://thehill.com/policy/technology/6272465-jensen-huang-house-intelligence-committee-meeting-national-security/"
+    },
+    {
+     "t": "ZeroHedge",
+     "u": "https://www.zerohedge.com/markets/futures-rise-after-oracle-beat-masks-24-billion-cash-bonfire-nvidia-halts-china-shipments"
+    }
+   ]
+  },
+  {
+   "tema": "Irán e Israel: se desinfla la prima de guerra",
+   "texto": "Los ataques a buques en Ormuz sostuvieron el crudo hasta el día 8, pero ==el voto de la Cámara de EE. UU. (213–208) para limitar la guerra y la salida de Netanyahu== el día 11 recortaron el riesgo de corte. ==Energía más barata = menos inflación esperada==, lo que frena la subida de los tipos largos y da algo de margen al BCE. Falta el voto del Senado.",
+   "fuentes": [
+    {
+     "t": "CNBC",
+     "u": "https://www.cnbc.com/2026/12/11/oil-wti-brent-hormuz-iran-israel.html"
+    },
+    {
+     "t": "Al-Monitor",
+     "u": "https://www.al-monitor.com/originals/2026/12/oil-plunges-nearly-6-after-iran-war-powers-vote-netanyahu-ouster"
+    }
+   ]
+  },
+  {
+   "tema": "Rotación hacia Europa, defensa y defensivos",
+   "texto": "Con la tecnología bajo sospecha, ==el dinero buscó negocios estables o con demanda asegurada==: defensa (Rheinmetall, Kongsberg, Leonardo), Airbus (+6,4 % por las entregas de noviembre), salud y consumo básico. ==Europa, con poca tecnología, cayó la cuarta parte que Wall Street==. La ciberseguridad ganó con el susto cuántico: si hay que cambiar el cifrado, alguien lo vende.",
+   "fuentes": [
+    {
+     "t": "TradingSat",
+     "u": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-catapulte-par-airbus-le-cac-40-se-reconcilie-avec-les-8300-points-1174856.html"
+    }
+   ]
+  },
+  {
+   "tema": "Bancos centrales sincronizados",
+   "texto": "La quincena cerró a la espera de ==subidas casi a la vez del BCE y del Banco de Inglaterra (BoE) el día 17 y del Banco de Japón (BoJ) el 18==. Ya estaban descontadas, así que ==Europa no se movió antes==; lo que importa es si abren la puerta a más.",
+   "fuentes": [
+    {
+     "t": "GazeWire",
+     "u": "https://gazewire.com/economy/macroeconomics/global-bonds-pause-as-g7-central-banks-prepare-synchronized-rate-hikes"
+    }
+   ]
+  }
+ ],
+ "tipos": {
+  "texto": "En EE. UU. ==las TIR (tasas internas de rentabilidad) hicieron un viaje de ida y vuelta y acabaron algo más abajo==: el 10 años pasó del 4,92 % al 5,08 % el día 3 y terminó en el 4,84 % (−8 pb); el 2 años, del 4,74 % al 4,86 % y de vuelta al 4,67 % (−7 pb); el 30 años bajó 6 pb (5,24 %). En la primera semana ==los datos de empleo fuertes dieron por segura la subida del día 9== y empujaron los tramos cortos. En la segunda mandaron tres fuerzas a la baja: ==una Fed más dura hoy frena la inflación de mañana== (por eso el día de la subida los tipos largos bajaron), ==la huida a refugio desde la bolsa== y ==el petróleo un 13 % más barato==, que rebaja la inflación esperada. La subasta a 10 años del día 8 salió con buena demanda. ==La curva sigue casi plana (≈ 17 pb entre 2 y 10 años)==: el mercado ve tipos altos ahora y una economía más floja después. ==El diferencial high yield (bonos de alto rendimiento) se amplió 31 pb (3,91 %)==: con la bolsa a la baja, se pide más prima a las empresas endeudadas.\n\nEn la zona euro ==la curva AAA del BCE bajó más que la estadounidense: 10 años −15 pb (3,16 %) y 2 años −10 pb (2,92 %)==, con el Bund cerca de mínimos desde agosto (≈ 3,10 %). El tramo largo bajó por el refugio y ==por el gas y el petróleo baratos==; el corto, menos, porque ==la subida del BCE del 17 de diciembre se da por hecha== (la inflación, en el 3,7 %, casi dobla el objetivo). ==La prima de riesgo española se estrechó a ≈ 54 pb tras las elecciones== y no se movió después; Italia y Francia no tuvieron sobresaltos (no hay serie de diferenciales en el panel; dato de prensa).",
+  "puntos": [
+   {
+    "bono": "EE. UU. 2 años",
+    "cambio": "−7 pb (4,67 %); máximo 4,86 %",
+    "por_que": "Subió con los datos de empleo de la primera semana y ==bajó tras la Fed y con la bolsa==; no bajó más porque ==el mercado da ≈ 80 % a otra subida en enero==.",
+    "fuentes": [
+     {
+      "t": "CNBC",
+      "u": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html"
+     },
+     {
+      "t": "FXStreet",
+      "u": "https://www.fxstreet.com/analysis/us-ppi-surprise-fuels-80-fed-rate-hike-odds-gold-reclaims-3-700-as-bitcoin-slides-below-45-000-202612151735"
+     }
+    ]
+   },
+   {
+    "bono": "EE. UU. 10 años",
+    "cambio": "−8 pb (4,84 %); máximo 5,08 %",
+    "por_que": "==Refugio y petróleo barato== pesaron más que la Fed dura; una Fed creíble reduce la prima por inflación futura.",
+    "fuentes": [
+     {
+      "t": "CNBC",
+      "u": "https://www.cnbc.com/2026/12/11/oil-wti-brent-hormuz-iran-israel.html"
+     }
+    ]
+   },
+   {
+    "bono": "EE. UU. 30 años",
+    "cambio": "−6 pb (5,24 %)",
+    "por_que": "Baja algo menos: en el plazo más largo pesa ==la prima por plazo== (déficit y oferta de deuda), que no cambió.",
+    "fuentes": []
+   },
+   {
+    "bono": "Zona euro AAA 10 años (≈ Bund)",
+    "cambio": "−15 pb (3,16 %)",
+    "por_que": "==Tercera y cuarta semanas de bajada==: refugio desde la bolsa y energía más barata, que rebaja la inflación esperada en Europa más que en EE. UU.",
+    "fuentes": [
+     {
+      "t": "GazeWire",
+      "u": "https://gazewire.com/economy/macroeconomics/global-bonds-pause-as-g7-central-banks-prepare-synchronized-rate-hikes"
+     }
+    ]
+   },
+   {
+    "bono": "Zona euro AAA 2 años",
+    "cambio": "−10 pb (2,92 %)",
+    "por_que": "Baja menos que el largo porque ==la subida del BCE del 17-D ya está en precio==.",
+    "fuentes": [
+     {
+      "t": "GazeWire",
+      "u": "https://gazewire.com/economy/macroeconomics/global-bonds-pause-as-g7-central-banks-prepare-synchronized-rate-hikes"
+     }
+    ]
+   },
+   {
+    "bono": "Prima de riesgo España / Italia / Francia",
+    "cambio": "España ≈ 54 pb; sin cambios relevantes",
+    "por_que": "Tras las elecciones del 29 de noviembre, ==la mayoría de PP y Vox se leyó como estabilidad==; en días de miedo el Bund baja algo más que el bono español, pero sin tensión.",
+    "fuentes": []
+   },
+   {
+    "bono": "Diferencial high yield EE. UU.",
+    "cambio": "+31 pb (3,91 %)",
+    "por_que": "Se estrechó hasta el día 3 y luego ==se amplió con la bolsa y la Fed==: más tipos encarecen la deuda de las empresas más endeudadas.",
+    "fuentes": []
+   }
+  ],
+  "fuentes": [
+   {
+    "t": "CNBC",
+    "u": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html"
+   },
+   {
+    "t": "CNBC",
+    "u": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html"
+   },
+   {
+    "t": "GazeWire",
+    "u": "https://gazewire.com/economy/macroeconomics/global-bonds-pause-as-g7-central-banks-prepare-synchronized-rate-hikes"
+   }
+  ]
+ },
+ "fondos": {
+  "texto": "Con 3.408 fondos (1.296 de Bankinter, 2.012 de IronIA y 100 de ABANCA), ==la renta variable cae un 2,32 % de mediana==, mixtos −0,98 %, materias primas e inmobiliario −2,86 %, alternativos −0,01 %, ==renta fija +0,35 % y monetarios +0,11 %==. La renta variable cae bastante menos que el S&P 500 (−6,1 %) porque ==el dólar subió un 1,5 % frente al euro== y amortiguó en euros lo invertido en EE. UU., y porque ==Europa cayó poco==.\n\nArriba, ==ciberseguridad y defensa (+7,8 % a +8,6 %)==, los fondos inversos (que ganan cuando cae la bolsa) e India (+4 % a +5 %). Abajo, ==blockchain (−10 % a −16 %), Taiwán (−11 % a −12 %) y Brasil (−10,6 % a −11 %)==. Ojo con los datos que no son mercado: ==varias clases de reparto de Allianz cortaron dividendo el día 15== (de ahí caídas de hasta −6 % en fondos de bonos emergentes), y ==algunos fondos pequeños de IronIA muestran saltos que no cuadran con sus índices==.",
+  "suben": [
+   {
+    "isin": "LU2228268293",
+    "por_que": "Alternativo de Quadriga (+17 %). ==No tenemos su cartera en el panel y el salto no cuadra con ningún mercado==: puede deberse a posiciones cortas o en tendencia (bolsa, bitcoin, petróleo a la baja) o a un valor liquidativo (VL) atípico. Tómese con cautela."
+   },
+   {
+    "isin": "LU2286300988",
+    "por_que": "Ciberseguridad (Rubrik, CrowdStrike, Palo Alto, Netskope, Cloudflare). ==La gran ganadora del susto cuántico==: si hay que cambiar el cifrado, estas empresas lo venden. Sube un 8,6 % con el Nasdaq 100 a −4,9 %. En Bankinter."
+   },
+   {
+    "isin": "NO0013528356",
+    "por_que": "Defensa europea (Melrose, Kongsberg, MTU, Rolls-Royce, Rheinmetall, Thales). ==La rotación hacia lo que tiene demanda asegurada== por el rearme europeo, con días de +2 % a +3 % en el sector. En Bankinter."
+   },
+   {
+    "isin": "LU1822851884",
+    "por_que": "Defensa global (Kongsberg, Leonardo, RTX, Saab, Rheinmetall, Indra). ==Mismo motor que el anterior==; su parte estadounidense resta algo frente al puramente europeo. En Bankinter."
+   },
+   {
+    "isin": "LU1345291485",
+    "por_que": "Temático tecnológico de IronIA (+6,9 %). Sin cartera en el panel; ==sube con la tecnología a la baja, así que probablemente pesa ciberseguridad o software== y poco los chips. No encontramos explicación concreta."
+   },
+   {
+    "isin": "ES0164384010",
+    "por_que": "==Fondo inverso del S&P 500==: gana lo que pierde el índice (+6,3 % frente a −6,1 %). Herramienta de cobertura, no de largo plazo. En Bankinter."
+   },
+   {
+    "isin": "ES0174115032",
+    "por_que": "Mixto flexible de Gesalcalá (+5,5 %). ==Sin cartera en el panel y otro fondo de la misma gestora cae un 10 %==: probable posición concreta o VL atípico. Tómese con cautela."
+   },
+   {
+    "isin": "FR0013396926",
+    "por_que": "Estrategia de dispersión: ==gana cuando los valores de un índice se mueven muy distintos entre sí==. En una quincena con chips y bitcoin hundiéndose y defensa o salud subiendo, la dispersión fue alta."
+   }
+  ],
+  "bajan": [
+   {
+    "isin": "LU2638914734",
+    "por_que": "Blockchain (−16,3 %): ==mineras de bitcoin y empresas ligadas a las criptomonedas==, que amplifican el −25,7 % de bitcoin por el miedo cuántico. El R-co Thematic Blockchain cae un 9,8 %."
+   },
+   {
+    "isin": "LU0401357313",
+    "por_que": "Taiwán (TSMC, MediaTek, ASE): ==el centro de la tormenta de la IA== (revisión de Nvidia en Taiwán, dudas de financiación). Cae como el Taiex (−12,2 %). En Bankinter."
+   },
+   {
+    "isin": "ES0110407162",
+    "por_que": "Pequeñas compañías globales de Andbank (−11,8 %). Sin cartera en el panel; ==las pequeñas sufren más con tipos altos== (Russell 2000 −6 %), pero la caída es el doble: probable concentración en pocos valores."
+   },
+   {
+    "isin": "LU0265313147",
+    "por_que": "Brasil en dólares (ABANCA): ==−12,3 % en dólares y −10,9 % en euros==; la subida del dólar amortigua. Diez caídas en once sesiones del Bovespa por las dudas fiscales y las materias primas."
+   },
+   {
+    "isin": "LU0270816068",
+    "por_que": "Taiwán en dólares (TSMC, ASE, MediaTek, Hon Hai): ==−12,1 % en dólares, −10,8 % en euros== por el efecto divisa. En Bankinter."
+   },
+   {
+    "isin": "LU0551369712",
+    "por_que": "Brasil (Itaú, Vale, Nu, Petrobras, Embraer): ==petróleo y cobre a la baja== pesan en Petrobras y Vale, y la banca sufre con las dudas fiscales. En Bankinter."
+   },
+   {
+    "isin": "IE00BB7N4179",
+    "por_que": "Brasil cubierto al euro (Petrobras, Axia, Bradesco, Nu, Suzano). ==Al estar cubierto no recibe el colchón del dólar==, por eso cae más que el Bovespa en reales. En Bankinter."
+   },
+   {
+    "isin": "LU0616856935",
+    "por_que": "Brasil (B3, Weg, Axia, Embraer, Vale): mismo motor fiscal y de tipos; ==más peso en industria y servicios públicos==, que sufren con tipos altos. En Bankinter."
+   }
+  ],
+  "por_clase": [
+   {
+    "clase": "Renta variable",
+    "texto": "Mediana ==−2,32 %== (1.652 fondos). Ganan ciberseguridad, defensa, India y los inversos; pierden blockchain, Taiwán, Brasil, Corea y tecnología de chips. ==El dólar fuerte suavizó las caídas en euros de los fondos de EE. UU.== sin cubrir."
+   },
+   {
+    "clase": "Renta fija",
+    "texto": "Mediana ==+0,35 %== (1.050). ==La bajada de las TIR da plusvalía a los bonos==, sobre todo a los de más plazo y en dólares. Abajo, deuda emergente (−5,7 % a −6,1 %): ==dólar fuerte y, en Allianz, el corte de dividendo del día 15==."
+   },
+   {
+    "clase": "Monetarios",
+    "texto": "Mediana +0,11 %. Los de dólares suben ≈ 2 % por la divisa; ==los de francos suizos caen ≈ 1,8 % por el franco débil==; el Allianz Treasury Short Term cae por el reparto de dividendo, no por pérdidas."
+   },
+   {
+    "clase": "Mixtos",
+    "texto": "Mediana −0,98 %: ==la parte de bonos compensa algo más de la mitad de la caída de la bolsa==. Los extremos (Cinvest, Merch-Oportunidades) son fondos pequeños con posiciones concentradas."
+   },
+   {
+    "clase": "Alternativos",
+    "texto": "Mediana −0,01 %: ==dispersión y gestión de futuros ganan== con tendencias claras a la baja; los de bolsa con cobertura parcial pierden."
+   },
+   {
+    "clase": "Materias primas e inmobiliario",
+    "texto": "Mediana ==−2,86 %==: el petróleo y el gas pesan más que el oro; solo el de metales preciosos sube (+1 %)."
+   }
+  ]
+ },
+ "agenda": [
+  {
+   "fecha": "2026-12-17",
+   "evento": "Reuniones del BCE (con proyecciones) y del Banco de Inglaterra (BoE); resultados de Micron",
+   "por_que_importa": "Subida de 25 pb descontada en el BCE: lo que mueve los tipos es ==si anticipa más subidas en 2027==. Micron dirá si la demanda de memorias para IA aguanta."
+  },
+  {
+   "fecha": "2026-12-18",
+   "evento": "Decisión del Banco de Japón (BoJ) y vencimiento trimestral de derivados",
+   "por_que_importa": "Una subida en Japón encarece las operaciones financiadas en yenes y puede ==forzar ventas en otros mercados==; el vencimiento suele traer volatilidad."
+  },
+  {
+   "fecha": "2026-12-21",
+   "evento": "Anthropic entra en el Nasdaq 100",
+   "por_que_importa": "Los fondos indexados deberán comprarla y ==vender otras tecnológicas para hacerle hueco==."
+  }
+ ],
+ "glosario": [
+  {
+   "sigla": "Fed",
+   "def": "Reserva Federal, banco central de EE. UU."
+  },
+  {
+   "sigla": "BCE",
+   "def": "Banco Central Europeo."
+  },
+  {
+   "sigla": "BoE",
+   "def": "Banco de Inglaterra."
+  },
+  {
+   "sigla": "BoJ",
+   "def": "Banco de Japón."
+  },
+  {
+   "sigla": "BNS",
+   "def": "Banco Nacional Suizo (SNB en inglés)."
+  },
+  {
+   "sigla": "IA",
+   "def": "Inteligencia artificial."
+  },
+  {
+   "sigla": "IPC",
+   "def": "Índice de precios de consumo: mide la inflación que pagan los hogares."
+  },
+  {
+   "sigla": "IPP",
+   "def": "Índice de precios de producción: precios que cobran las empresas; adelanta la inflación al consumo."
+  },
+  {
+   "sigla": "TIR",
+   "def": "Tasa interna de rentabilidad: lo que rinde un bono si se compra hoy y se mantiene hasta su vencimiento."
+  },
+  {
+   "sigla": "pb",
+   "def": "Punto básico: 0,01 puntos porcentuales."
+  },
+  {
+   "sigla": "VIX",
+   "def": "Índice de volatilidad esperada del S&P 500; por encima de 20 indica nerviosismo y de 30, miedo alto."
+  },
+  {
+   "sigla": "High yield",
+   "def": "Bonos de alto rendimiento: emitidos por empresas con peor calidad crediticia."
+  },
+  {
+   "sigla": "GNL",
+   "def": "Gas natural licuado, transportado en barco."
+  },
+  {
+   "sigla": "TTF",
+   "def": "Title Transfer Facility: mercado de referencia del gas natural europeo (Países Bajos)."
+  },
+  {
+   "sigla": "NSA",
+   "def": "National Security Agency: Agencia de Seguridad Nacional de EE. UU."
+  },
+  {
+   "sigla": "ETF",
+   "def": "Exchange-traded fund: fondo cotizado en bolsa."
+  },
+  {
+   "sigla": "10-Q",
+   "def": "Informe trimestral que las cotizadas de EE. UU. deben presentar ante el regulador (SEC)."
+  },
+  {
+   "sigla": "SEC",
+   "def": "Securities and Exchange Commission: regulador bursátil de EE. UU."
+  },
+  {
+   "sigla": "VL",
+   "def": "Valor liquidativo: precio diario de la participación de un fondo."
+  },
+  {
+   "sigla": "DXY",
+   "def": "Índice del dólar frente a una cesta de seis divisas (sobre todo el euro)."
+  }
+ ],
+ "generado": "2026-12-17T12:05"
+}
