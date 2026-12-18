@@ -1,7 +1,7 @@
 {
  "periodo": "diario",
  "clave": "2026-12-17",
- "fase": "mercado",
+ "fase": "completo",
  "titulo": "Nvidia y los chips disparan al Nasdaq (+4,4 %); el BCE sube al 2,75 % y el BoE se queda quieto",
  "resumen": "El mejor día en meses para Wall Street: ==Nasdaq 100 +4,4 % y S&P 500 +3,2 % (7.197)==, con el Dow Jones +2,2 % (48.970) y el Russell 2000 +2,3 %. Lo encabezó ==Nvidia, que llegó a subir en torno a un 10 %== tras dos noticias. La primera: según Pekín, ==Donald Trump dijo a Xi Jinping que EE. UU. está dispuesto a exportar más chips a China==; la Casa Blanca lo matizó («no cambia la política de exportación»), pero el mercado lo leyó como menos riesgo de perder el mercado chino. La segunda: informaciones de que Anthropic busca financiación para comprar más chips de Nvidia, que ==alivia la duda de cómo se paga el gasto en inteligencia artificial (IA)==, el miedo que hundió al sector la semana pasada. Al ser un rebote desde mínimos del año, las posiciones bajistas cerradas a la fuerza amplificaron el movimiento. El VIX (volatilidad del S&P 500) bajó de 23,8 a 20,4.\n\nEuropa también rebotó con fuerza y rompió cinco sesiones de caídas: ==Euro Stoxx 50 +1,7 %, FTSE MIB (Italia) +2,0 %==, DAX +1,4 %, IBEX 35 +1,0 % (18.838) y CAC 40 +0,8 %. Y lo hizo ==pese a que el Banco Central Europeo (BCE) subió los tipos 25 puntos básicos (pb), al 2,75 %==, la tercera subida del año. Estaba descontada, así que no sorprendió; el BCE la justificó por ==una perturbación energética, iniciada en marzo, más persistente de lo esperado==, y ve la inflación en el 2 % solo en 2029. No se comprometió a más subidas (decidirá reunión a reunión), lo que el mercado leyó como un final de ciclo cercano. El Banco de Inglaterra (BoE), en cambio, ==sorprendió al mantener el tipo en el 4 % por 5 votos a 4==, cuando el mercado daba un 80 % a una subida; el FTSE 100 ganó un 0,9 %.\n\nEn Asia, que cotizó antes de la sesión estadounidense, los chips ya tiraban por el rebote del miércoles y la noticia Trump–Xi: ==Taiex (Taiwán) +3,8 %==, Nikkei +2,8 % y Kospi +1,9 %; China quedó al margen (Hang Seng −0,3 %, Shanghái plano). En el resto de activos, ==el dólar cedió desde máximos de 21 meses== (índice dólar −0,5 %), y eso, junto con el apetito por el riesgo, impulsó a los metales: ==plata +5,3 %, cobre +5,0 %== (cortes de suministro en China y R. D. del Congo) y oro +2,1 %. El petróleo siguió subiendo (WTI +2,9 %, Brent +1,5 %). Bitcoin, +4,4 %. Tras el cierre, Micron batió previsiones de ingresos, pero ==sus acciones caían más de un 5 % fuera de hora==: mañana puede enfriar parte del rebote de los chips.",
  "claves": [
@@ -336,9 +336,75 @@
   ]
  },
  "fondos": {
-  "texto": "",
-  "suben": [],
-  "bajan": []
+  "texto": "Día de un solo color en los fondos: ==los 20 que más suben son todos de renta variable tecnológica o de crecimiento==, de EE. UU. y de Asia (+4,4 a +7,2 %). Es el reflejo directo del ==rebote de los chips (Nasdaq 100 +4,4 %, Taiex +3,8 %)== tras la noticia Trump–Xi sobre exportaciones a China y la financiación de Anthropic para comprar chips. La mediana de renta variable sube ==+1,65 %==; mixtos +0,56 %, alternativos +0,27 %, monetarios planos. La renta fija baja (mediana −0,17 %): ==las TIR de EE. UU. subieron unos 8 pb== al volver el dinero del refugio a la bolsa, y el BCE subió tipos.\n\nTres detalles. Primero, ==muchas de las que más suben son clases cubiertas a euros (EUR H)==: el dólar cedió un 0,5 %, y eso restó unas décimas a las clases en euros sin cubrir que invierten en EE. UU.; las cubiertas no lo sufren. Segundo, entre las que bajan hay ==fondos de gestión de tendencia, que pierden en los giros bruscos==, y dos fondos austriacos que probablemente valoran con cierres del miércoles, cuando Europa aún caía. Tercero, ==el ranking es parcial: 1.387 fondos de unos 3.400== (faltan VL, valores liquidativos, por publicar y no hay datos de ABANCA). Aviso para mañana: ==Micron caía más de un 5 % tras el cierre==, y los fondos con mucha memoria (SK hynix, Micron, SanDisk) pueden devolver parte del viernes.",
+  "suben": [
+   {
+    "isin": "LU0401357313",
+    "por_que": "==74 % en tecnología taiwanesa== (TSMC 9,6 %, MediaTek 8,5 %, ASE 5,1 %). El Taiex subió un 3,8 %, pero el fondo casi el doble: probablemente ==recoge también el rebote del miércoles (+2,1 %)== que otros fondos de Taiwán ya ajustaron ese día con un valor razonable, o ajusta ahora por el salto de los chips en EE. UU. Clase en euros sin cubrir: el dólar taiwanés, ligado al dólar, restó algo."
+   },
+   {
+    "isin": "LU1861216510",
+    "por_que": "==89 % tecnología, con Lumentum, Nvidia, Micron, SanDisk y AMD== como mayores posiciones: justo los valores que lideraron el rebote. Clase ==cubierta a euros==, así que no le resta la caída del dólar. Al pesar Micron un 3,7 %, su caída fuera de hora puede notarse el viernes."
+   },
+   {
+    "isin": "LU1602119973",
+    "por_que": "La cadena de chips de la inteligencia artificial (IA) al completo: ==Nvidia 9,8 %, TSMC 7,7 %, AMD 6,8 %==, Samsung, Broadcom, ASML y SK hynix. Nvidia subió en torno a un 10 % con la noticia Trump–Xi. Clase cubierta a euros: sin efecto divisa."
+   },
+   {
+    "isin": "IE00BJM0B969",
+    "por_que": "==Equipos de semiconductores y memoria: Lam Research 10 %, Applied Materials 9,5 %, SK hynix 8,8 %==, Nvidia 7,3 %. Son los que más se benefician si EE. UU. vuelve a vender más tecnología a China. Sube un 5,7 % pese a tener ==un 7 % en liquidez== y a ser clase en euros sin cubrir."
+   },
+   {
+    "isin": "LU1881514423",
+    "por_que": "Tecnología global (sin cartera detallada en nuestros datos): ==beta alta al Nasdaq==, que subió un 4,4 % en su mejor día en meses."
+   },
+   {
+    "isin": "LU2484078832",
+    "por_que": "Fondo de IA: ==TSMC 9,6 %, Nvidia 7,8 %, Alphabet 7,3 %, SK hynix 5,7 %==, AMD, Broadcom y Micron. La noticia de que ==Anthropic busca dinero para comprar más chips== alivió la duda sobre quién paga el gasto en IA, el miedo que hundió al sector la semana pasada."
+   },
+   {
+    "isin": "LU1206943596",
+    "por_que": "Emergentes con mucha memoria y Taiwán: SK hynix 8,3 %, Samsung y TSMC (vía CFD, contratos por diferencias) y ==un 7 % en futuros del índice de Taiwán==. Usa derivados, así que ==amplifica el movimiento== del Kospi (+1,9 %) y del Taiex (+3,8 %)."
+   },
+   {
+    "isin": "LU1822773716",
+    "por_que": "Tecnología de gran capitalización: Nvidia 8,9 %, Microsoft, Apple, Broadcom, TSMC. Curiosidad: ==tiene un 2,3 % en Anthropic== (no cotiza), protagonista de la noticia del día. Clase cubierta a euros."
+   }
+  ],
+  "bajan": [
+   {
+    "isin": "IE00BWX5WY35",
+    "por_que": "Gestión de tendencia en futuros (CTA, asesor de operaciones en materias primas): tras semanas de bolsa a la baja y dólar en máximos de 21 meses, ==estos fondos suelen ir cortos en bolsa y largos en dólar==. El giro brusco del jueves (bolsa +3 %, dólar −0,5 %, metales arriba) ==les pilla a contrapié==. Sin cartera detallada para confirmarlo."
+   },
+   {
+    "isin": "AT0000A1TW05",
+    "por_que": "Bolsas de Europa Central (Polonia, Hungría, Chequia). Baja en un día de subidas generalizadas: lo más probable es que ==su VL refleje los cierres del miércoles==, quinta sesión de caídas en Europa. El rebote del jueves debería verse en el VL siguiente. Dato a vigilar."
+   },
+   {
+    "isin": "IE00B246KL88",
+    "por_que": "Deuda pública de la zona euro a más de 20 años: con una duración tan larga, ==−0,9 % equivale a una subida de unos 4–5 pb en el tramo muy largo==. El BCE subió tipos y, con la bolsa al alza, ==salió dinero del refugio de los bonos==. El 10 años se movió menos, según la prensa."
+   },
+   {
+    "isin": "LU0232535426",
+    "por_que": "Renta fija de corta duración cubierta a euros: ==−0,74 % es mucho para un fondo así== (el 2 años de EE. UU. subió solo unos puntos básicos). ==Dato raro==: puede ser un ajuste del VL o un reparto; conviene revisarlo con el VL de mañana."
+   },
+   {
+    "isin": "LU0865489412",
+    "por_que": "Bonos corporativos de EE. UU. con cobertura a euros. ==Con una duración de unos 7 años, +8 pb en la TIR restan alrededor de un 0,5 %==; el resto, de los diferenciales. Sin efecto divisa por la cobertura."
+   },
+   {
+    "isin": "LU0817825630",
+    "por_que": "Renta fija global: ==le afectan a la vez la subida de las TIR de EE. UU. (+8 pb) y la del 2 años alemán (+7 pb) tras el BCE==. Es un movimiento de tipos, no de crédito."
+   },
+   {
+    "isin": "AT0000A0WM11",
+    "por_que": "Bolsa europea de gran capitalización que baja en un día en que el Euro Stoxx 50 subió un 1,7 %: como el otro fondo austriaco, ==probablemente valora con cierres del miércoles==, cuando Europa aún caía. Desfase de VL, no del mercado."
+   },
+   {
+    "isin": "LU0070215933",
+    "por_que": "Bonos de EE. UU. en dólares: ==−0,61 % en dólares por la subida de las TIR (+8 pb en el 10 años)== y −0,68 % en euros. La diferencia, pequeña, es el efecto divisa del dólar más débil."
+   }
+  ]
  },
  "agenda": [
   {
@@ -420,7 +486,19 @@
   {
    "sigla": "AAA",
    "def": "Máxima calificación crediticia; la curva AAA del BCE es la de los países euro mejor calificados (≈ Alemania)."
+  },
+  {
+   "sigla": "VL",
+   "def": "Valor liquidativo: precio de una participación de un fondo, calculado cada día."
+  },
+  {
+   "sigla": "CTA",
+   "def": "Commodity Trading Advisor (asesor de operaciones en materias primas): fondos que siguen tendencias con futuros."
+  },
+  {
+   "sigla": "CFD",
+   "def": "Contrato por diferencias: derivado que replica la subida o bajada de una acción sin comprarla."
   }
  ],
- "generado": "2026-12-17T23:25"
+ "generado": "2026-12-18T09:41"
 }
