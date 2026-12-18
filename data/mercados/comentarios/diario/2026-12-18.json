@@ -1,0 +1,431 @@
+{
+  "periodo": "diario",
+  "clave": "2026-12-18",
+  "fase": "mercado",
+  "titulo": "Tercer día de subidas pese al tropiezo de Micron; el BoJ sube al 1,5 % y el VIX se hunde",
+  "resumen": "Wall Street encadenó ==su tercera sesión al alza==: S&P 500 +1,5 %, Nasdaq 100 +1,5 % y Dow Jones +1,2 %. Lo llamativo es que subió ==pese a que Micron cayó entre un 6 % y un 8 %==: el fabricante de memorias batió previsiones, pero avisó de los controles a la exportación, la debilidad de China y las nuevas reglas para centros de datos. Tras un +15 % del índice de chips en dos días, el mercado recogió beneficios en semiconductores y ==rotó hacia consumo discrecional y el resto del índice==. La semana se cierra con el Nasdaq 100 +5,8 % y el S&P 500 +3,3 %.\n\nHoy vencían opciones por ==unos 7,6 billones de dólares, el mayor vencimiento de la historia== («triple hechicería»). Al cerrarse esas coberturas, la volatilidad implícita se desinfla: ==el VIX cae un 14,7 %, hasta 17,4==, y acumula −25 % en la semana. El cierre transcurrió sin sobresaltos.\n\nEn Asia, el ==Banco de Japón (BoJ) subió los tipos al 1,5 %==, máximo desde 1995 y tercera subida del año, con dos votos en contra. Como Ueda no prometió más subidas, ==el yen no se fortaleció== (el euro gana un 0,1 % frente al yen) y el Nikkei sube un 1,1 %. Europa se sumó al rebote de los chips de la víspera y al tono de Wall Street: Euro Stoxx 50 +1,2 %, DAX +1,2 %, Ibex 35 +0,9 %.\n\nFuera de la bolsa, ==el dólar se fortalece (DXY +0,4 %)== y eso pesa sobre el oro (−1,6 %) y los emergentes (EEM −0,8 %). El petróleo recoge beneficios (Brent −1,7 %, a 88 $) tras una semana de +4 % por los ataques a petroleros en Oriente Medio. Los bonos de EE. UU. apenas se mueven: ==el 10 años sigue rozando el 5 %== con la Fed casi segura de volver a subir en enero.",
+  "claves": [
+    "==S&P 500 +1,5 % y Nasdaq 100 +1,5 %==, tercer día al alza; en la semana, el Nasdaq 100 gana un 5,8 %.",
+    "Micron cae entre un 6 % y un 8 % por sus avisos sobre China y la exportación, pero ==el mercado rota a otros sectores== y no se contagia.",
+    "Vencimiento de opciones récord (≈ 7,6 billones de dólares): ==el VIX se desinfla un 14,7 %, hasta 17,4==.",
+    "==El BoJ sube al 1,5 %== (máximo desde 1995), pero sin pistas de más subidas: el yen no reacciona.",
+    "Dólar fuerte (DXY +0,4 %): ==oro −1,6 %== y emergentes −0,8 %.",
+    "Brent −1,7 % (88 $) por recogida de beneficios; aun así sube un ==4 % en la semana por los ataques a petroleros==."
+  ],
+  "suben": [
+    {
+      "activo": "Nasdaq 100",
+      "cambio": "+1,53 %",
+      "por_que": "Tercera subida seguida pese a Micron. ==La caída de un valor no frenó la entrada de dinero== tras la señal de Trump sobre la venta de chips a China; el resto de grandes tecnológicas sostuvo el índice. +5,8 % en la semana.",
+      "fuentes": [
+        {
+          "t": "Reuters (vía Investing.com)",
+          "u": "https://www.investing.com/news/stock-market-news/equities-climb-in-broad-rally-but-micron-warning-weighs-on-semis-5095535"
+        },
+        {
+          "t": "Finimize",
+          "u": "https://finimize.com/content/triple-witching-loomed-as-tech-led-wall-street-higher"
+        }
+      ]
+    },
+    {
+      "activo": "S&P 500",
+      "cambio": "+1,46 %",
+      "por_que": "Subida amplia, ==liderada por consumo discrecional== más que por los chips: rotación desde los semiconductores, que ya habían subido un 15 % en dos días.",
+      "fuentes": [
+        {
+          "t": "Reuters (vía Investing.com)",
+          "u": "https://www.investing.com/news/stock-market-news/equities-climb-in-broad-rally-but-micron-warning-weighs-on-semis-5095535"
+        }
+      ]
+    },
+    {
+      "activo": "Euro Stoxx 50 / DAX",
+      "cambio": "+1,15 %",
+      "por_que": "Europa recoge con un día de retraso el rebote tecnológico de Wall Street. ==Los chips europeos se recuperaron tras abrir a la baja== por Micron.",
+      "fuentes": [
+        {
+          "t": "MLQ.ai",
+          "u": "https://mlq.ai/news/european-stocks-close-up-12-as-chip-stocks-recover-and-wall-street-rallies/"
+        }
+      ]
+    },
+    {
+      "activo": "Nikkei 225",
+      "cambio": "+1,11 %",
+      "por_que": "El BoJ sube tipos pero ==sin anunciar más subidas==: se despeja la incertidumbre, el yen no se fortalece y los exportadores lo agradecen. +5 % en la semana.",
+      "fuentes": [
+        {
+          "t": "Bloomberg",
+          "u": "https://www.bloomberg.com/news/live-blog/2026-12-18/bank-of-japan-monetary-policy-decision"
+        },
+        {
+          "t": "FXStreet",
+          "u": "https://www.fxstreet.com/analysis/bank-of-japan-hikes-three-times-in-a-year-for-the-first-time-since-1989-202612181626"
+        }
+      ]
+    },
+    {
+      "activo": "Bitcoin",
+      "cambio": "+1,93 %",
+      "por_que": "Acompaña al apetito por riesgo del Nasdaq, aunque ==sigue un 4 % abajo en la semana== por el dólar fuerte y la Fed restrictiva. Sin noticia propia relevante.",
+      "fuentes": []
+    },
+    {
+      "activo": "Cobre",
+      "cambio": "+0,95 %",
+      "por_que": "Prolonga el rebote de la víspera (+5 %) con el buen tono de la bolsa; ==el dólar fuerte limita la subida==.",
+      "fuentes": []
+    },
+    {
+      "activo": "Gas natural europeo (TTF)",
+      "cambio": "+0,95 %",
+      "por_que": "Leve rebote tras caer un 6 % en la semana; ==la tensión en Oriente Medio mantiene una prima de riesgo== en la energía.",
+      "fuentes": [
+        {
+          "t": "CNBC / Reuters",
+          "u": "https://www.cnbc.com/2026/12/18/oil-price-today-wti-brent-hormuz.html"
+        }
+      ]
+    }
+  ],
+  "bajan": [
+    {
+      "activo": "VIX (volatilidad del S&P 500)",
+      "cambio": "−14,7 % (17,4)",
+      "por_que": "==El vencimiento récord de opciones cierra coberturas== y desinfla la volatilidad implícita; con la bolsa subiendo tres días, sobra protección. −25 % en la semana.",
+      "fuentes": [
+        {
+          "t": "Coinpaper",
+          "u": "https://coinpaper.com/40733/stock-market-today-s-and-p-500-and-nasdaq-rise-ahead-of-7-6-trillion-triple-witching"
+        },
+        {
+          "t": "Reuters (vía Investing.com)",
+          "u": "https://www.investing.com/news/stock-market-news/equities-climb-in-broad-rally-but-micron-warning-weighs-on-semis-5095535"
+        }
+      ]
+    },
+    {
+      "activo": "Micron (no está en el panel)",
+      "cambio": "≈ −6 % / −8 %",
+      "por_que": "Batió previsiones, pero ==avisó sobre controles a la exportación, China y reglas de centros de datos==. Tras el +15 % de los chips en dos días, la excusa perfecta para recoger beneficios.",
+      "fuentes": [
+        {
+          "t": "Reuters (vía Investing.com)",
+          "u": "https://www.investing.com/news/stock-market-news/equities-climb-in-broad-rally-but-micron-warning-weighs-on-semis-5095535"
+        },
+        {
+          "t": "Finimize",
+          "u": "https://finimize.com/content/triple-witching-loomed-as-tech-led-wall-street-higher"
+        }
+      ]
+    },
+    {
+      "activo": "Brent",
+      "cambio": "−1,71 % (88,1 $)",
+      "por_que": "Recogida de beneficios tras dos sesiones de fuertes subidas. ==Sigue +4 % en la semana por los ataques iraníes a al menos ocho petroleros==, muchos fuera del estrecho de Ormuz.",
+      "fuentes": [
+        {
+          "t": "CNBC / Reuters",
+          "u": "https://www.cnbc.com/2026/12/18/oil-price-today-wti-brent-hormuz.html"
+        },
+        {
+          "t": "Yahoo Finance",
+          "u": "https://finance.yahoo.com/energy/articles/oil-heads-5-weekly-gain-043244612.html"
+        }
+      ]
+    },
+    {
+      "activo": "Oro",
+      "cambio": "−1,62 %",
+      "por_que": "==El dólar se fortalece y la Fed apunta a más subidas==: el oro no da rentabilidad, así que pierde atractivo cuando suben los tipos y se encarece para quien compra en otras divisas.",
+      "fuentes": [
+        {
+          "t": "Kitco",
+          "u": "https://www.kitco.com/charts/gold"
+        },
+        {
+          "t": "MINING.COM",
+          "u": "https://www.mining.com/web/gold-price-dips-to-two-week-low-as-dollar-yields-rise-fed-hike-concerns-loom/"
+        }
+      ]
+    },
+    {
+      "activo": "Emergentes (EEM)",
+      "cambio": "−0,83 %",
+      "por_que": "==El dólar fuerte penaliza a los emergentes==: encarece su deuda en dólares y resta valor a sus bolsas para el inversor en dólares. China (−0,3 %) y Corea (−0,2 %) cierran a la baja.",
+      "fuentes": []
+    },
+    {
+      "activo": "Euro frente al dólar",
+      "cambio": "−0,07 % (1,070)",
+      "por_que": "El índice del dólar (DXY) sube un 0,4 %, sobre todo frente al yen y la libra; ==la Fed sube tipos a más ritmo que el resto==. El euro aguanta mejor tras la subida del BCE.",
+      "fuentes": [
+        {
+          "t": "CNBC",
+          "u": "https://cnbc.com/2026/12/18/treasury-yields-bonds-fed.html"
+        }
+      ]
+    }
+  ],
+  "drivers": [
+    {
+      "tema": "Micron y la rotación sectorial",
+      "texto": "Micron dio buenas cifras pero un aviso sobre China y la exportación. ==El mercado no lo leyó como el fin del rally==: vendió chips, que venían de +15 % en dos días, y compró otros sectores. Por eso los índices subieron aunque el sector estrella cayera.",
+      "fuentes": [
+        {
+          "t": "Reuters (vía Investing.com)",
+          "u": "https://www.investing.com/news/stock-market-news/equities-climb-in-broad-rally-but-micron-warning-weighs-on-semis-5095535"
+        },
+        {
+          "t": "Finimize",
+          "u": "https://finimize.com/content/triple-witching-loomed-as-tech-led-wall-street-higher"
+        }
+      ]
+    },
+    {
+      "tema": "Vencimiento trimestral de opciones («triple hechicería»)",
+      "texto": "El tercer viernes del último mes del trimestre vencen a la vez opciones y futuros sobre índices y acciones. Hoy, ==unos 7,6 billones de dólares, récord==. Al vencer, los operadores deshacen coberturas: ==baja la demanda de protección y cae el VIX==.",
+      "fuentes": [
+        {
+          "t": "Coinpaper",
+          "u": "https://coinpaper.com/40733/stock-market-today-s-and-p-500-and-nasdaq-rise-ahead-of-7-6-trillion-triple-witching"
+        },
+        {
+          "t": "Reuters (vía Investing.com)",
+          "u": "https://www.investing.com/news/stock-market-news/equities-climb-in-broad-rally-but-micron-warning-weighs-on-semis-5095535"
+        }
+      ]
+    },
+    {
+      "tema": "Banco de Japón (BoJ)",
+      "texto": "Sube 25 pb, al ==1,5 %, máximo desde 1995==, con un 7–2. Ueda dijo que el ritmo de futuras subidas no está decidido y que preocupa que ==un yen débil encarezca las importaciones==. Sin pistas de más subidas, el yen apenas reaccionó.",
+      "fuentes": [
+        {
+          "t": "Bloomberg",
+          "u": "https://www.bloomberg.com/news/live-blog/2026-12-18/bank-of-japan-monetary-policy-decision"
+        },
+        {
+          "t": "FXStreet",
+          "u": "https://www.fxstreet.com/analysis/bank-of-japan-hikes-three-times-in-a-year-for-the-first-time-since-1989-202612181626"
+        },
+        {
+          "t": "piQ Markets",
+          "u": "https://piqmarkets.com/story/boj-raises-rates-to-1-5-a-31-year-high-in-7-2-vote"
+        }
+      ]
+    },
+    {
+      "tema": "Petróleo y Oriente Medio",
+      "texto": "Ataques iraníes a al menos ocho petroleros el jueves, el peor día desde que empezó la guerra en febrero. ==Vuelve la prima de riesgo geopolítico==; hoy, recogida de beneficios.",
+      "fuentes": [
+        {
+          "t": "CNBC / Reuters",
+          "u": "https://www.cnbc.com/2026/12/18/oil-price-today-wti-brent-hormuz.html"
+        },
+        {
+          "t": "Yahoo Finance",
+          "u": "https://finance.yahoo.com/energy/articles/oil-heads-5-weekly-gain-043244612.html"
+        }
+      ]
+    },
+    {
+      "tema": "Reserva Federal (Fed)",
+      "texto": "El mercado da ==más de un 80 % de probabilidad a otra subida en enero==. Williams (Fed de Nueva York) cree que el auge de la inversión en IA (inteligencia artificial) exige tipos algo más altos. Sostiene el dólar y frena el oro.",
+      "fuentes": [
+        {
+          "t": "Investing.com",
+          "u": "https://in.investing.com/news/economic-indicators/feds-williams-says-the-ai-boom-will-likely-push-interest-rates-higher-5765462"
+        },
+        {
+          "t": "CNBC",
+          "u": "https://cnbc.com/2026/12/18/treasury-yields-bonds-fed.html"
+        }
+      ]
+    }
+  ],
+  "tipos": {
+    "texto": "En EE. UU., ==los tipos apenas se movieron tras dos días de subidas==: el 10 años +1 pb (4,98 %), el 5 años +1 pb (4,82 %) y el 30 años +1 pb (5,37 %). El 2 años, según la prensa, quedó ==plano en torno al 4,80 %== (el dato oficial de FRED va con un día de retraso: el jueves subió 10 pb). Hubo dos fuerzas opuestas. Por un lado, ==la bolsa sube y no hay huida a refugio==, lo que no ayuda a los bonos. Por otro, sin datos relevantes hoy, nada cambia la apuesta de una subida de la Fed en enero. Por eso ==la curva sigue muy plana==: solo 18 pb entre el 2 y el 10 años, frente a 74 pb en enero. Es la señal de un mercado que espera tipos altos durante mucho tiempo.\n\nEn la zona euro, el último dato del Banco Central Europeo (BCE) es el del jueves: ==el 2 años AAA subió 10 pb (2,97 %) y el 10 años 6 pb (3,21 %)== al subir el BCE los tipos al 2,75 %. El viernes por la mañana el Bund alemán a 10 años cotizaba ==en torno al 3,18 %, con ligera compra de bonos== tras el salto de la víspera. La subida del BoJ apenas pesó en Europa al no prometer más. No hay datos fiables del cierre de los diferenciales de Francia, Italia y España; la prensa no destaca movimientos.",
+    "puntos": [
+      {
+        "bono": "EE. UU. 2 años",
+        "cambio": "≈ 0 pb (≈ 4,80 %, prensa)",
+        "por_que": "Lo fija la Fed: ==más de un 80 % de probabilidad de subida en enero== ya descontado. Sin datos nuevos, se queda quieto. FRED solo tiene hasta el jueves (4,81 %, +10 pb).",
+        "fuentes": [
+          {
+            "t": "CNBC",
+            "u": "https://cnbc.com/2026/12/18/treasury-yields-bonds-fed.html"
+          }
+        ]
+      },
+      {
+        "bono": "EE. UU. 10 años",
+        "cambio": "+1 pb (4,98 %)",
+        "por_que": "Estable bajo el 5 %: ==ni huida a refugio ni datos nuevos==. Williams sostiene la idea de tipos algo más altos por la inversión en IA.",
+        "fuentes": [
+          {
+            "t": "CNBC",
+            "u": "https://cnbc.com/2026/12/18/treasury-yields-bonds-fed.html"
+          },
+          {
+            "t": "Investing.com",
+            "u": "https://in.investing.com/news/economic-indicators/feds-williams-says-the-ai-boom-will-likely-push-interest-rates-higher-5765462"
+          }
+        ]
+      },
+      {
+        "bono": "EE. UU. 30 años",
+        "cambio": "+1 pb (5,37 %)",
+        "por_que": "Prima por plazo alta por el déficit y la inflación energética; ==sin cambios hoy==.",
+        "fuentes": [
+          {
+            "t": "CNBC",
+            "u": "https://cnbc.com/2026/12/18/treasury-yields-bonds-fed.html"
+          }
+        ]
+      },
+      {
+        "bono": "Zona euro AAA 2 años",
+        "cambio": "+10 pb (2,97 %, dato del jueves)",
+        "por_que": "Reacción a ==la subida del BCE al 2,75 %== y a que deja la puerta abierta a más. El dato del viernes aún no está publicado.",
+        "fuentes": [
+          {
+            "t": "Newsquawk",
+            "u": "https://www.newsquawk.com/headlines/daily-us-opening-news---18th-december-2026"
+          }
+        ]
+      },
+      {
+        "bono": "Zona euro AAA 10 años (≈ Bund)",
+        "cambio": "+6 pb el jueves; ligera bajada el viernes (≈ 3,18 % Bund)",
+        "por_que": "El jueves subió con el BCE; ==el viernes por la mañana se compraron algo de bonos== tras el salto. Cierre pendiente de la fuente oficial.",
+        "fuentes": [
+          {
+            "t": "Newsquawk",
+            "u": "https://www.newsquawk.com/headlines/daily-us-opening-news---18th-december-2026"
+          }
+        ]
+      },
+      {
+        "bono": "Diferencial de crédito de alto rendimiento EE. UU.",
+        "cambio": "−18 pb (3,71 %, dato del jueves)",
+        "por_que": "==Con la bolsa al alza, los inversores piden menos prima== por prestar a empresas arriesgadas.",
+        "fuentes": []
+      }
+    ],
+    "fuentes": [
+      {
+        "t": "CNBC",
+        "u": "https://cnbc.com/2026/12/18/treasury-yields-bonds-fed.html"
+      },
+      {
+        "t": "Investing.com",
+        "u": "https://in.investing.com/news/economic-indicators/feds-williams-says-the-ai-boom-will-likely-push-interest-rates-higher-5765462"
+      },
+      {
+        "t": "Newsquawk",
+        "u": "https://www.newsquawk.com/headlines/daily-us-opening-news---18th-december-2026"
+      }
+    ]
+  },
+  "fondos": {
+    "texto": "",
+    "suben": [],
+    "bajan": []
+  },
+  "agenda": [
+    {
+      "fecha": "2026-12-21",
+      "evento": "Anthropic entra en el Nasdaq 100",
+      "por_que_importa": "Los fondos indexados al índice deben reajustar sus carteras: ==flujos de compra y venta forzados==."
+    },
+    {
+      "fecha": "2026-12-23",
+      "evento": "Entran en vigor los nuevos tipos del BCE (depósito al 2,75 %)",
+      "por_que_importa": "Encarece hipotecas variables y ==mejora la remuneración de depósitos y fondos monetarios==."
+    },
+    {
+      "fecha": "2026-12-24",
+      "evento": "Nochebuena: sesiones reducidas o cierres (Wall Street cierra antes; varias bolsas europeas no abren)",
+      "por_que_importa": "Con poco volumen, ==los movimientos pueden exagerarse==."
+    },
+    {
+      "fecha": "2026-12-25",
+      "evento": "Navidad: bolsas cerradas en EE. UU. y Europa",
+      "por_que_importa": "Sin VL (valor liquidativo) en muchos fondos ese día."
+    },
+    {
+      "fecha": "2027-01-27",
+      "evento": "Reunión de la Fed (26–27 de enero)",
+      "por_que_importa": "==El mercado descuenta otra subida==; los datos de empleo e inflación de diciembre decidirán."
+    },
+    {
+      "fecha": "2027-02-04",
+      "evento": "Reunión del Banco de Inglaterra (BoE)",
+      "por_que_importa": "Cuatro de nueve votaron ya por subir: posible alza al 4,25 %."
+    }
+  ],
+  "glosario": [
+    {
+      "sigla": "BoJ",
+      "def": "Bank of Japan: el banco central de Japón."
+    },
+    {
+      "sigla": "BCE",
+      "def": "Banco Central Europeo: fija los tipos de interés de la zona euro."
+    },
+    {
+      "sigla": "BoE",
+      "def": "Bank of England: el banco central del Reino Unido."
+    },
+    {
+      "sigla": "Fed",
+      "def": "Federal Reserve (Reserva Federal): el banco central de EE. UU."
+    },
+    {
+      "sigla": "VIX",
+      "def": "Volatility Index: mide la volatilidad que esperan las opciones del S&P 500 a 30 días; el «índice del miedo»."
+    },
+    {
+      "sigla": "Triple hechicería",
+      "def": "Triple witching: tercer viernes de marzo, junio, septiembre y diciembre, cuando vencen a la vez opciones y futuros sobre índices y acciones."
+    },
+    {
+      "sigla": "DXY",
+      "def": "U.S. Dollar Index: valor del dólar frente a una cesta de seis divisas (euro, yen, libra…)."
+    },
+    {
+      "sigla": "EEM",
+      "def": "iShares MSCI Emerging Markets: fondo cotizado que replica las bolsas emergentes."
+    },
+    {
+      "sigla": "TIR",
+      "def": "Tasa interna de rentabilidad: lo que rinde un bono si se compra hoy y se mantiene hasta el vencimiento."
+    },
+    {
+      "sigla": "pb",
+      "def": "Punto básico: una centésima de punto porcentual (0,01 %)."
+    },
+    {
+      "sigla": "FRED",
+      "def": "Federal Reserve Economic Data: base de datos de la Fed de San Luis; publica algunos tipos con un día de retraso."
+    },
+    {
+      "sigla": "AAA",
+      "def": "Máxima calificación crediticia; la curva AAA del BCE agrupa la deuda de los países euro con esa nota (≈ Alemania)."
+    },
+    {
+      "sigla": "TTF",
+      "def": "Title Transfer Facility: mercado holandés de referencia del precio del gas natural en Europa."
+    },
+    {
+      "sigla": "IA",
+      "def": "Inteligencia artificial."
+    },
+    {
+      "sigla": "VL",
+      "def": "Valor liquidativo: precio diario de una participación de un fondo."
+    }
+  ],
+  "generado": "2026-12-18T23:15"
+}
