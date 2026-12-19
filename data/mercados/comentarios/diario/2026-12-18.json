@@ -1,16 +1,16 @@
 {
   "periodo": "diario",
   "clave": "2026-12-18",
-  "fase": "mercado",
+  "fase": "completo",
   "titulo": "Tercer día de subidas pese al tropiezo de Micron; el BoJ sube al 1,5 % y el VIX se hunde",
-  "resumen": "Wall Street encadenó ==su tercera sesión al alza==: S&P 500 +1,5 %, Nasdaq 100 +1,5 % y Dow Jones +1,2 %. Lo llamativo es que subió ==pese a que Micron cayó entre un 6 % y un 8 %==: el fabricante de memorias batió previsiones, pero avisó de los controles a la exportación, la debilidad de China y las nuevas reglas para centros de datos. Tras un +15 % del índice de chips en dos días, el mercado recogió beneficios en semiconductores y ==rotó hacia consumo discrecional y el resto del índice==. La semana se cierra con el Nasdaq 100 +5,8 % y el S&P 500 +3,3 %.\n\nHoy vencían opciones por ==unos 7,6 billones de dólares, el mayor vencimiento de la historia== («triple hechicería»). Al cerrarse esas coberturas, la volatilidad implícita se desinfla: ==el VIX cae un 14,7 %, hasta 17,4==, y acumula −25 % en la semana. El cierre transcurrió sin sobresaltos.\n\nEn Asia, el ==Banco de Japón (BoJ) subió los tipos al 1,5 %==, máximo desde 1995 y tercera subida del año, con dos votos en contra. Como Ueda no prometió más subidas, ==el yen no se fortaleció== (el euro gana un 0,1 % frente al yen) y el Nikkei sube un 1,1 %. Europa se sumó al rebote de los chips de la víspera y al tono de Wall Street: Euro Stoxx 50 +1,2 %, DAX +1,2 %, Ibex 35 +0,9 %.\n\nFuera de la bolsa, ==el dólar se fortalece (DXY +0,4 %)== y eso pesa sobre el oro (−1,6 %) y los emergentes (EEM −0,8 %). El petróleo recoge beneficios (Brent −1,7 %, a 88 $) tras una semana de +4 % por los ataques a petroleros en Oriente Medio. Los bonos de EE. UU. apenas se mueven: ==el 10 años sigue rozando el 5 %== con la Fed casi segura de volver a subir en enero.",
+  "resumen": "Wall Street encadenó ==su tercera sesión al alza==: S&P 500 +1,5 %, Nasdaq 100 +1,5 % y Dow Jones +1,2 %. Lo llamativo es que subió ==pese a que Micron cayó entre un 6 % y un 8 %==: el fabricante de memorias batió previsiones, pero avisó de los controles a la exportación, la debilidad de China y las nuevas reglas para centros de datos. Tras un +15 % del índice de chips en dos días, el mercado recogió beneficios en semiconductores y ==rotó hacia consumo discrecional y el resto del índice==. La semana se cierra con el Nasdaq 100 +5,8 % y el S&P 500 +3,3 %.\n\nHoy vencían opciones por ==unos 7,6 billones de dólares, el mayor vencimiento de la historia== («triple hechicería»). Al cerrarse esas coberturas, la volatilidad implícita se desinfla: ==el VIX cae un 14,7 %, hasta 17,4==, y acumula −25 % en la semana. El cierre transcurrió sin sobresaltos.\n\nEn Asia, el ==Banco de Japón (BoJ) subió los tipos al 1,5 %==, máximo desde 1995 y tercera subida del año, con dos votos en contra. Como Ueda no prometió más subidas, ==el yen no se fortaleció== (el euro gana un 0,1 % frente al yen) y el Nikkei sube un 1,2 %. Europa se sumó al rebote de los chips de la víspera y al tono de Wall Street: Euro Stoxx 50 +1,2 %, DAX +1,2 %, Ibex 35 +0,9 %.\n\nFuera de la bolsa, ==el dólar se fortalece (DXY +0,2 %)== y eso pesa sobre el oro (−1,5 %) y los emergentes (EEM −0,8 %). El petróleo ==llegó a ceder casi un 2 % durante la sesión, pero cerró casi plano== (Brent +0,4 %, a 90 $; WTI −0,3 %): la prima de riesgo por los ataques a petroleros en Oriente Medio se mantiene y ==el Brent gana un 6,2 % en la semana==. Los bonos de EE. UU. apenas se mueven: ==el 10 años sigue rozando el 5 %== con la Fed casi segura de volver a subir en enero.",
   "claves": [
     "==S&P 500 +1,5 % y Nasdaq 100 +1,5 %==, tercer día al alza; en la semana, el Nasdaq 100 gana un 5,8 %.",
     "Micron cae entre un 6 % y un 8 % por sus avisos sobre China y la exportación, pero ==el mercado rota a otros sectores== y no se contagia.",
     "Vencimiento de opciones récord (≈ 7,6 billones de dólares): ==el VIX se desinfla un 14,7 %, hasta 17,4==.",
     "==El BoJ sube al 1,5 %== (máximo desde 1995), pero sin pistas de más subidas: el yen no reacciona.",
-    "Dólar fuerte (DXY +0,4 %): ==oro −1,6 %== y emergentes −0,8 %.",
-    "Brent −1,7 % (88 $) por recogida de beneficios; aun así sube un ==4 % en la semana por los ataques a petroleros==."
+    "Dólar fuerte (DXY +0,2 %): ==oro −1,5 %== y emergentes −0,8 %.",
+    "El Brent cierra casi plano (+0,4 %, 90 $) tras ceder en la sesión; ==+6,2 % en la semana por los ataques a petroleros==."
   ],
   "suben": [
     {
@@ -52,7 +52,7 @@
     },
     {
       "activo": "Nikkei 225",
-      "cambio": "+1,11 %",
+      "cambio": "+1,20 %",
       "por_que": "El BoJ sube tipos pero ==sin anunciar más subidas==: se despeja la incertidumbre, el yen no se fortalece y los exportadores lo agradecen. +5 % en la semana.",
       "fuentes": [
         {
@@ -68,19 +68,13 @@
     {
       "activo": "Bitcoin",
       "cambio": "+1,93 %",
-      "por_que": "Acompaña al apetito por riesgo del Nasdaq, aunque ==sigue un 4 % abajo en la semana== por el dólar fuerte y la Fed restrictiva. Sin noticia propia relevante.",
-      "fuentes": []
-    },
-    {
-      "activo": "Cobre",
-      "cambio": "+0,95 %",
-      "por_que": "Prolonga el rebote de la víspera (+5 %) con el buen tono de la bolsa; ==el dólar fuerte limita la subida==.",
+      "por_que": "Acompaña al apetito por riesgo del Nasdaq, aunque ==en la semana apenas recupera lo perdido== por el dólar fuerte y la Fed restrictiva. Sin noticia propia relevante.",
       "fuentes": []
     },
     {
       "activo": "Gas natural europeo (TTF)",
-      "cambio": "+0,95 %",
-      "por_que": "Leve rebote tras caer un 6 % en la semana; ==la tensión en Oriente Medio mantiene una prima de riesgo== en la energía.",
+      "cambio": "+2,72 %",
+      "por_que": "Rebote tras caer un 6 % en los tres días anteriores (−4 % en la semana); ==la tensión en Oriente Medio mantiene una prima de riesgo== en la energía.",
       "fuentes": [
         {
           "t": "CNBC / Reuters",
@@ -121,9 +115,9 @@
       ]
     },
     {
-      "activo": "Brent",
-      "cambio": "−1,71 % (88,1 $)",
-      "por_que": "Recogida de beneficios tras dos sesiones de fuertes subidas. ==Sigue +4 % en la semana por los ataques iraníes a al menos ocho petroleros==, muchos fuera del estrecho de Ormuz.",
+      "activo": "Petróleo WTI (Brent +0,4 %)",
+      "cambio": "−0,32 % (81,3 $)",
+      "por_que": "Recogida de beneficios durante la sesión tras dos días de fuertes subidas; el Brent llegó a caer un 1,7 % y ==cerró en positivo, en 90 $==. ==La semana suma +6 % por los ataques iraníes a al menos ocho petroleros==, muchos fuera del estrecho de Ormuz.",
       "fuentes": [
         {
           "t": "CNBC / Reuters",
@@ -136,8 +130,14 @@
       ]
     },
     {
+      "activo": "Cobre",
+      "cambio": "−0,53 %",
+      "por_que": "Leve recogida tras subir un 3,6 % la víspera; ==el dólar fuerte encarece el metal== para quien compra en otras divisas.",
+      "fuentes": []
+    },
+    {
       "activo": "Oro",
-      "cambio": "−1,62 %",
+      "cambio": "−1,52 %",
       "por_que": "==El dólar se fortalece y la Fed apunta a más subidas==: el oro no da rentabilidad, así que pierde atractivo cuando suben los tipos y se encarece para quien compra en otras divisas.",
       "fuentes": [
         {
@@ -153,13 +153,13 @@
     {
       "activo": "Emergentes (EEM)",
       "cambio": "−0,83 %",
-      "por_que": "==El dólar fuerte penaliza a los emergentes==: encarece su deuda en dólares y resta valor a sus bolsas para el inversor en dólares. China (−0,3 %) y Corea (−0,2 %) cierran a la baja.",
+      "por_que": "==El dólar fuerte penaliza a los emergentes==: encarece su deuda en dólares y resta valor a sus bolsas para el inversor en dólares. En Asia el día fue mixto (Corea −0,1 %, Taiwán +0,4 %, Hong Kong +0,6 %); ==la caída llega en la sesión americana==, con el dólar subiendo.",
       "fuentes": []
     },
     {
       "activo": "Euro frente al dólar",
       "cambio": "−0,07 % (1,070)",
-      "por_que": "El índice del dólar (DXY) sube un 0,4 %, sobre todo frente al yen y la libra; ==la Fed sube tipos a más ritmo que el resto==. El euro aguanta mejor tras la subida del BCE.",
+      "por_que": "El índice del dólar (DXY) sube un 0,2 %, sobre todo frente al yen y la libra; ==la Fed sube tipos a más ritmo que el resto==. El euro aguanta mejor tras la subida del BCE.",
       "fuentes": [
         {
           "t": "CNBC",
@@ -217,7 +217,7 @@
     },
     {
       "tema": "Petróleo y Oriente Medio",
-      "texto": "Ataques iraníes a al menos ocho petroleros el jueves, el peor día desde que empezó la guerra en febrero. ==Vuelve la prima de riesgo geopolítico==; hoy, recogida de beneficios.",
+      "texto": "Ataques iraníes a al menos ocho petroleros el jueves, el peor día desde que empezó la guerra en febrero. ==Vuelve la prima de riesgo geopolítico==; hoy cedió en la sesión pero ==cerró casi plano (Brent 90 $)==.",
       "fuentes": [
         {
           "t": "CNBC / Reuters",
@@ -329,9 +329,76 @@
     ]
   },
   "fondos": {
-    "texto": "",
-    "suben": [],
-    "bajan": []
+    "texto": "Día positivo para los fondos de bolsa (==mediana de renta variable +0,9 %==; mixtos +0,6 %; renta fija +0,1 %) pero con dos lecturas que no cuadran a simple vista con el mercado del viernes.\n\nPrimero, ==muchos fondos de bolsa de EE. UU. suben más que el propio índice== (+3 % a +4 % frente al +1,5 % del S&P 500). La razón es el ==desfase de valoración==: varios fondos, sobre todo los que se compran en IronIA y los alemanes de DWS, calculan su valor liquidativo (VL) con precios del día anterior o de media sesión. El jueves subieron solo un +2 % cuando el S&P ganó un 3,2 %, así que ==el VL del viernes recoge la parte del rally del jueves que faltaba==. Sumando los dos días cuadran con el mercado (≈ +5,5 %). Como el dólar casi no se movió frente al euro (−0,1 %), ==no hay efecto divisa== relevante.\n\nSegundo, lo que baja es Asia tecnológica (Taiwán y la «Gran China», que en realidad es medio Taiwán), ==que devuelve parte de un +8 % a +11 % en dos días== tras el aviso de Micron, y los fondos de ==mineras de oro, que siguen al oro (−1,5 %)== al subir el dólar. Ojo con dos datos raros: un mixto moderado (Ethna Dynamisch) que sube un 3,3 % y un fondo de renta fija (T. Rowe Price) que cae un 1,3 % en un día sin movimiento de tipos.\n\n==Atención==: este viernes solo hay VL de 1.368 fondos (Bankinter e IronIA; ABANCA aún no ha publicado), frente a unos 3.100 en un día normal; ==el ranking puede cambiar cuando lleguen los demás==.",
+    "suben": [
+      {
+        "isin": "LU1548497772",
+        "por_que": "Fondo de IA (inteligencia artificial) de Allianz: ==83 % en EE. UU. y 60 % tecnología== (Nvidia 7,5 %, TSMC, Broadcom, Lam Research, Micron 3,3 %). Clase cubierta a euros (H2): sin efecto divisa. Suma +3,8 % el jueves y +4,0 % el viernes, ==más que el Nasdaq aun con Micron cayendo==: le ayuda su parte de «IA ampliada» (GE Vernova, Caterpillar, Morgan Stanley, Eli Lilly), que se benefició de la rotación del viernes. Subida llamativa; conviene vigilar si se corrige el lunes."
+      },
+      {
+        "isin": "DE0008474149",
+        "por_que": "Fondo de fondos: ==99,5 % en el DWS Invest Artificial Intelligence==. El jueves solo sumó un +0,5 % con el Nasdaq +4,4 %: ==su VL va un día retrasado==, así que el +3,9 % del viernes es en realidad el rally de Nvidia del jueves."
+      },
+      {
+        "isin": "IE00BJM0B969",
+        "por_que": "Muy concentrado en ==equipos para fabricar chips y memoria==: Lam Research 10 %, Applied Materials 9,5 %, SK hynix 8,8 %, Nvidia 7 %, SanDisk 5 %. Lleva +9,6 % en dos días. Que suba con Micron a la baja indica que el mercado ==separó a los proveedores de equipos del fabricante de memoria==; no hay noticia concreta que lo confirme, así que parte puede ser desfase de precios."
+      },
+      {
+        "isin": "AT0000A2HQE9",
+        "por_que": "Bolsa estadounidense de gran capitalización con criterios sostenibles (IronIA). ==Desfase de valoración==: +2,3 % el jueves y +3,5 % el viernes, frente a +3,2 % y +1,5 % del S&P 500. En los dos días, en línea con el índice."
+      },
+      {
+        "isin": "DE0008490897",
+        "por_que": "Crecimiento de EE. UU. (DWS, IronIA): mismo patrón que el anterior, ==recoge el viernes parte del rally tecnológico del jueves== (+2,0 % y +3,5 %). Sin efecto divisa relevante: el dólar casi plano frente al euro."
+      },
+      {
+        "isin": "LU0985193357",
+        "por_que": "==Dato raro==: un mixto moderado que sube un 3,3 %, más que muchos fondos de bolsa pura. En la semana ya se movió fuerte (−2,1 % el día 11), lo que indica que hoy lleva mucha más bolsa (o derivados) que un mixto típico. No tenemos su cartera; ==conviene confirmar el VL== antes de sacar conclusiones."
+      },
+      {
+        "isin": "LU2295319565",
+        "por_que": "Crecimiento agresivo de Morgan Stanley: Tesla 9,6 %, Cloudflare 8 %, Affirm 6,8 %, SpaceX, Shopify y Strategy (bitcoin +1,9 %). ==El viernes lideró el consumo discrecional (Tesla)==, y estos valores de beta alta amplifican las subidas del Nasdaq."
+      },
+      {
+        "isin": "IE00B82M6789",
+        "por_que": "Bolsa global de BNY Mellon (IronIA), mayoritariamente EE. UU.: ==+2,0 % el jueves y +3,1 % el viernes==, otro caso de VL con precios retrasados. En conjunto, en línea con el MSCI World de los dos días."
+      }
+    ],
+    "bajan": [
+      {
+        "isin": "LU0401357313",
+        "por_que": "Bolsa de Taiwán: ==98 % Taiwán y 74 % tecnología== (TSMC 9,6 %, MediaTek 8,5 %, ASE, Elite Material, MPI). Venía de +4,1 % y +7,2 % el 16 y el 17. ==Devuelve parte con el aviso de Micron==, que pesó sobre la cadena asiática de memoria y servidores de IA. El Taiex cerró +0,4 % sostenido por TSMC; el fondo, con más proveedores de IA de beta alta, cae más."
+      },
+      {
+        "isin": "LU0326422689",
+        "por_que": "Mineras de oro (Barrick, Agnico Eagle, Newmont, Wheaton), clase cubierta a euros. ==El oro cae un 1,5 % por el dólar fuerte y la Fed restrictiva==, y las mineras lo amplifican: sus beneficios dependen del precio del oro menos un coste de extracción casi fijo."
+      },
+      {
+        "isin": "LU0273159177",
+        "por_que": "Mismo motivo: ==mineras de oro y metales preciosos== (Newmont 10 %, Agnico Eagle, AngloGold, Gold Fields). Oro −1,5 % y plata −1,3 %. También disponible en ABANCA."
+      },
+      {
+        "isin": "LU0273689215",
+        "por_que": "«Gran China» de Goldman Sachs: ==subió un 3,5 % y un 4,8 % el 16 y el 17== mientras Hong Kong caía, señal de que lleva mucho Taiwán tecnológico. El viernes ==devuelve parte, como el fondo de Taiwán==, aunque Hong Kong sube un 0,6 %."
+      },
+      {
+        "isin": "LU2954937988",
+        "por_que": "==Dato raro==: renta fija flexible cubierta a euros que cae un 1,3 % en un día en que los tipos no se movieron (10 años EE. UU. +1 pb). Cartera muy defensiva (28 % liquidez, índices de crédito CDX, bonos del Tesoro). Lo más probable es ==un reparto de dividendo (clase de distribución)==, que resta del VL sin ser una pérdida."
+      },
+      {
+        "isin": "IE00BDH6RQ67",
+        "por_que": "Bolsa india (Eternal, ICICI Bank, Bajaj Finance, HDFC Bank). El Sensex sube solo un 0,1 % y cae un 1,1 % en la semana. El fondo está en ==consumo, financieras y tecnología de crecimiento==, las que más sufren con el dólar fuerte y la salida de capital extranjero de los emergentes."
+      },
+      {
+        "isin": "LU0273690064",
+        "por_que": "Asia sin Japón de Goldman Sachs (IronIA): ==+3,4 % el jueves con el rebote de los chips== y −1,1 % el viernes. Recogida de beneficios en Taiwán y Corea (Kospi −0,1 %) tras el aviso de Micron y con el dólar fuerte."
+      },
+      {
+        "isin": "LU0522352946",
+        "por_que": "«Gran China» de JPMorgan: ==53 % Taiwán/Hong Kong y 43 % China==, con TSMC 9,8 %, Tencent, Alibaba y MediaTek. Tras +1,6 % y +3,2 % los días 16 y 17, ==devuelve parte por su peso en Taiwán tecnológico==. Tiene un 23 % en liquidez, que amortigua la caída."
+      }
+    ],
+    "por_clase": []
   },
   "agenda": [
     {
@@ -427,5 +494,5 @@
       "def": "Valor liquidativo: precio diario de una participación de un fondo."
     }
   ],
-  "generado": "2026-12-18T23:15"
+  "generado": "2026-12-19T10:00"
 }
