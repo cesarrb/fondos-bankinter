@@ -1,87 +1,565 @@
 {
-  "periodo": "diario",
-  "clave": "2026-12-21",
-  "fase": "mercado",
-  "titulo": "Cuarto día de subidas con Asia tirando de los chips; el 10 años de EE. UU. vuelve al 5 %",
-  "resumen": "La semana de Navidad arranca con ==la cuarta sesión seguida de subidas en Wall Street==: S&P 500 +0,7 %, Dow Jones +0,5 % y Nasdaq 100 +0,3 %. Es la continuación del rebote de las empresas ligadas a la inteligencia artificial (IA), que la semana pasada llegaron a dejar al índice casi un 12 % por debajo de su máximo. El Nasdaq 100 subió menos porque ==Anthropic cayó un 9,2 % en su primer día dentro del índice==: los fondos indexados tuvieron que comprarla el viernes y hoy parte de esa demanda forzada desapareció. General Motors, la otra incorporación, ganó un 3 %.\n\n==Asia fue la región más fuerte==: Taiex (Taiwán) +2,8 %, Kospi (Corea) +2,6 % y Nikkei (Japón) +1,6 %, con ==compras en tecnología, SoftBank y defensa== al contagiarse el mejor tono de Wall Street del viernes. En Europa, ==el DAX subió un 1,3 %== y el FTSE MIB un 1,1 %, impulsados por defensa, chips y bancos; el Ibex 35 ganó un 0,7 % (19.138 puntos) liderado por la banca, aunque ==Enagás cayó por la propuesta de la CNMC para retribuir el gas en 2027==. Suiza, más defensiva, se quedó plana (SMI +0,03 %).\n\nEl contrapunto vino de los bonos: ==el 10 años de EE. UU. sube 3 pb y cierra en el 5,01 %==, a la espera del dato de inflación PCE del miércoles y con el mercado dando ==un 83 % de probabilidad a otra subida de la Fed en enero==. Tipos más altos restan atractivo al oro, que no da cupón: ==el oro cae un 1,2 %== y la plata otro 1,2 %. El bitcoin pierde un 3,3 % y devuelve parte del rebote del fin de semana.\n\nEn energía, ==el gas europeo (TTF) se desploma un 7,4 %, hasta 66,4 €/MWh==, mínimo desde agosto, por la llegada récord de gas natural licuado (GNL) de EE. UU. y un tiempo más suave. El Brent cede un 1,4 % (88,8 $): ==las subidas de primera hora por los ataques a petroleros se esfumaron== ante el temor a un exceso de oferta en 2027. El cobre, en cambio, sube un 2,1 % con el apetito por el riesgo.",
-  "claves": [
-    "==Cuarta subida seguida en Wall Street==: S&P 500 +0,7 %; el Nasdaq 100 solo +0,3 % por el ==−9,2 % de Anthropic en su estreno== en el índice.",
-    "==Asia lidera==: Taiex +2,8 %, Kospi +2,6 % y Nikkei +1,6 % por tecnología y defensa.",
-    "Europa sube con ==el DAX +1,3 %== y el Ibex +0,7 % (banca arriba; Enagás abajo por la CNMC).",
-    "==El 10 años de EE. UU. vuelve al 5,01 %== (+3 pb) antes del PCE y con un 83 % de opciones de subida de la Fed en enero.",
-    "==Gas europeo −7,4 %== (mínimo desde agosto) por GNL récord; Brent −1,4 % pese a los ataques a petroleros.",
-    "Oro −1,2 % y bitcoin −3,3 %: ==los tipos al 5 % pesan sobre lo que no da renta==."
+ "periodo": "diario",
+ "clave": "2026-12-21",
+ "fase": "completo",
+ "titulo": "Cuarto día de subidas con Asia tirando de los chips; el 10 años de EE. UU. vuelve al 5 %",
+ "resumen": "La semana de Navidad arranca con ==la cuarta sesión seguida de subidas en Wall Street==: S&P 500 +0,7 %, Dow Jones +0,5 % y Nasdaq 100 +0,3 %. Es la continuación del rebote de las empresas ligadas a la inteligencia artificial (IA), que la semana pasada llegaron a dejar al índice casi un 12 % por debajo de su máximo. El Nasdaq 100 subió menos porque ==Anthropic cayó un 9,2 % en su primer día dentro del índice==: los fondos indexados tuvieron que comprarla el viernes y hoy parte de esa demanda forzada desapareció. General Motors, la otra incorporación, ganó un 3 %.\n\n==Asia fue la región más fuerte==: Taiex (Taiwán) +2,8 %, Kospi (Corea) +2,6 % y Nikkei (Japón) +1,6 %, con ==compras en tecnología, SoftBank y defensa== al contagiarse el mejor tono de Wall Street del viernes. En Europa, ==el DAX subió un 1,3 %== y el FTSE MIB un 1,1 %, impulsados por defensa, chips y bancos; el Ibex 35 ganó un 0,7 % (19.138 puntos) liderado por la banca, aunque ==Enagás cayó por la propuesta de la CNMC para retribuir el gas en 2027==. Suiza, más defensiva, se quedó plana (SMI +0,03 %).\n\nEl contrapunto vino de los bonos: ==el 10 años de EE. UU. sube 3 pb y cierra en el 5,01 %==, a la espera del dato de inflación PCE del miércoles y con el mercado dando ==un 83 % de probabilidad a otra subida de la Fed en enero==. Tipos más altos restan atractivo al oro, que no da cupón: ==el oro cae un 1,2 %== y la plata otro 1,2 %. El bitcoin pierde un 3,3 % y devuelve parte del rebote del fin de semana.\n\nEn energía, ==el gas europeo (TTF) se desploma un 7,4 %, hasta 66,4 €/MWh==, mínimo desde agosto, por la llegada récord de gas natural licuado (GNL) de EE. UU. y un tiempo más suave. El Brent cede un 1,4 % (88,8 $): ==las subidas de primera hora por los ataques a petroleros se esfumaron== ante el temor a un exceso de oferta en 2027. El cobre, en cambio, sube un 2,1 % con el apetito por el riesgo.",
+ "claves": [
+  "==Cuarta subida seguida en Wall Street==: S&P 500 +0,7 %; el Nasdaq 100 solo +0,3 % por el ==−9,2 % de Anthropic en su estreno== en el índice.",
+  "==Asia lidera==: Taiex +2,8 %, Kospi +2,6 % y Nikkei +1,6 % por tecnología y defensa.",
+  "Europa sube con ==el DAX +1,3 %== y el Ibex +0,7 % (banca arriba; Enagás abajo por la CNMC).",
+  "==El 10 años de EE. UU. vuelve al 5,01 %== (+3 pb) antes del PCE y con un 83 % de opciones de subida de la Fed en enero; ==oro −1,2 % y bitcoin −3,3 %== por lo mismo.",
+  "==Gas europeo −7,4 %== (mínimo desde agosto) por GNL récord; Brent −1,4 % pese a los ataques a petroleros.",
+  "En fondos, ==ganan ciberseguridad (Allianz Cyber +5,7 %), IA y Corea==; ==pierden India y Vietnam== (−1,2 % a −2 %) y los bonos largos."
+ ],
+ "suben": [
+  {
+   "activo": "Taiex (Taiwán)",
+   "cambio": "+2,8 %",
+   "por_que": "El índice más cargado de chips del mundo rebota tras el buen cierre del viernes en Wall Street. ==La vuelta del apetito por la IA== pesa más que el aviso de Micron y los comentarios de Trump sobre los chips fabricados en Taiwán.",
+   "fuentes": [
+    {
+     "t": "DT Next (AP)",
+     "u": "https://www.dtnext.in/news/world/asian-shares-advance-after-us-stocks-rally-to-their-best-3-day-stretch-since-two-aprils-ago"
+    }
+   ]
+  },
+  {
+   "activo": "Kospi (Corea)",
+   "cambio": "+2,6 %",
+   "por_que": "==Exportaciones récord de chips== y compras en Samsung y SK Hynix, fabricantes de memorias muy ligados a la demanda de centros de datos.",
+   "fuentes": [
+    {
+     "t": "Finexus",
+     "u": "https://api.finexus.net/api/news/earnings/139994/html"
+    }
+   ]
+  },
+  {
+   "activo": "Nikkei 225 (Japón)",
+   "cambio": "+1,6 %",
+   "por_que": "Máximo de dos semanas con ==SoftBank +7 % y fuertes compras en defensa==. La subida de tipos del Banco de Japón (BoJ) del viernes no fortaleció el yen, lo que no daña a los exportadores.",
+   "fuentes": [
+    {
+     "t": "IBTimes",
+     "u": "https://ibtimes.com.au/nikkei-rises-defence-stocks-ai-optimism-1881359"
+    }
+   ]
+  },
+  {
+   "activo": "DAX (Alemania)",
+   "cambio": "+1,3 %",
+   "por_que": "La mejor bolsa grande de Europa: ==defensa y chips tiran del índice==, en línea con Asia y con el regreso del optimismo sobre la IA.",
+   "fuentes": [
+    {
+     "t": "XTB",
+     "u": "https://xtb.com/int/market-analysis/news-and-research/market-wrap-defence-and-chip-stocks-drive-european-gains-21-12-2026"
+    },
+    {
+     "t": "Aktiencheck",
+     "u": "https://aktiencheck.de/en/artikel/warum-steigt-der-dax-heute-21-dezember-2026"
+    }
+   ]
+  },
+  {
+   "activo": "S&P 500",
+   "cambio": "+0,7 %",
+   "por_que": "Cuarto día al alza al arrancar la semana de Navidad. ==Sigue el rebote de las empresas de IA== tras la fuerte caída de la semana anterior; aun así, los tipos al 5 % frenaron las subidas durante la sesión.",
+   "fuentes": [
+    {
+     "t": "Yahoo Finance",
+     "u": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-monday-december-21-130322343.html"
+    },
+    {
+     "t": "The Washington Post (AP)",
+     "u": "https://www.washingtonpost.com/business/2026/12/21/stocks-markets-oil-rates-trump/6463d636-fcfe-11f1-80de-af242cb53285_story.html"
+    }
+   ]
+  },
+  {
+   "activo": "Ibex 35 (España)",
+   "cambio": "+0,7 %",
+   "por_que": "==La banca lidera==: unos tipos altos mantienen sus márgenes, y el tono de Wall Street ayuda. Enagás y Logista restan.",
+   "fuentes": [
+    {
+     "t": "Bolsamanía",
+     "u": "https://www.bolsamania.com/noticias/mercados-ultima-hora/el-ibex-35-cierra-con-subidas-del-071-hasta-1913850-puntos--24489950.html"
+    },
+    {
+     "t": "ad-hoc-news",
+     "u": "https://www.ad-hoc-news.de/boerse/news/marktberichte/ibex-35-closes-0-71-prozent-higher-at-19-138-50-as-banks-lead/70693487"
+    }
+   ]
+  },
+  {
+   "activo": "Cobre",
+   "cambio": "+2,1 %",
+   "por_que": "Sin noticia concreta: acompaña ==el buen tono de las bolsas asiáticas== y el apetito por el riesgo. Es un metal muy sensible a la demanda industrial y a la inversión en redes eléctricas y centros de datos.",
+   "fuentes": []
+  },
+  {
+   "activo": "Bovespa (Brasil)",
+   "cambio": "+1,4 %",
+   "por_que": "Se suma al apetito por el riesgo global; el dólar algo más débil (DXY −0,1 %) favorece a los emergentes (EEM +0,9 %).",
+   "fuentes": []
+  }
+ ],
+ "bajan": [
+  {
+   "activo": "Gas natural europeo (TTF)",
+   "cambio": "−7,4 % (66,4 €/MWh)",
+   "por_que": "==Llegadas récord de GNL, sobre todo de EE. UU.==: Asia compra menos y los cargamentos se desvían a Europa. Además, ==un tiempo más suave reduce el consumo== de las reservas. Ojo: los depósitos de la Unión Europea (UE) están al 55,7 %, el nivel más bajo en esta época en más de una década.",
+   "fuentes": [
+    {
+     "t": "PricePedia",
+     "u": "https://www.pricepedia.it/en/magazine/article/2026/12/21/european-gas-prices-hit-their-lowest-levels-since-august/"
+    },
+    {
+     "t": "Investing.com",
+     "u": "https://in.investing.com/news/commodities-news/european-natural-gas-prices-drop-as-mild-weather-eases-storage-drawdown-worries-5767827"
+    }
+   ]
+  },
+  {
+   "activo": "Bitcoin",
+   "cambio": "−3,3 %",
+   "por_que": "Devuelve parte del rebote del fin de semana. ==Con el bono de EE. UU. al 5 %==, los activos sin rentas pierden atractivo; el índice de miedo y codicia sigue en «miedo extremo».",
+   "fuentes": [
+    {
+     "t": "NewsBreak",
+     "u": "https://www.newsbreak.com/news/5081320577392-bitcoin-price-at-46-461-holds-most-of-weekend-jump-as-fear-and-greed-index-hits-13"
+    }
+   ]
+  },
+  {
+   "activo": "Gas natural EE. UU. (Henry Hub)",
+   "cambio": "−2,4 %",
+   "por_que": "Temperaturas más suaves de lo previsto reducen la demanda de calefacción.",
+   "fuentes": []
+  },
+  {
+   "activo": "Petróleo Brent",
+   "cambio": "−1,4 % (88,8 $)",
+   "por_que": "Abrió al alza por ==nuevos ataques a petroleros en Ormuz y cerca de Basora== y por los ataques hutíes a instalaciones saudíes, pero ==pesó más el exceso de oferta esperado en 2027==. El WTI sube un 0,7 % por el cambio de contrato: el de enero venció hoy.",
+   "fuentes": [
+    {
+     "t": "Invezz",
+     "u": "https://invezz.com/nz/news/2026/12/21/oil-price-today-brent-retreats-below-dollar90-as-middle-east-shipping-risks-mount/"
+    },
+    {
+     "t": "Arab News",
+     "u": "https://www.arabnews.com/energy/oil-prices-up-as-middle-east-attacks-stoke-supply-uncertainty-3017233"
+    }
+   ]
+  },
+  {
+   "activo": "Oro",
+   "cambio": "−1,2 %",
+   "por_que": "==Tipos reales altos y la apuesta por otra subida de la Fed== encarecen tener oro, que no paga intereses. Acumula dos semanas de caídas.",
+   "fuentes": [
+    {
+     "t": "Investing.com",
+     "u": "https://www.investing.com/analysis/gold-is-falling-again-as-bitcoin-driven-rally-gives-way-to-monetary-policy-reality-200692905"
+    }
+   ]
+  },
+  {
+   "activo": "Plata",
+   "cambio": "−1,2 %",
+   "por_que": "Sigue al oro por el mismo motivo (tipos al alza).",
+   "fuentes": []
+  },
+  {
+   "activo": "Sensex (India)",
+   "cambio": "−0,4 %",
+   "por_que": "==India cerró en mínimos de un mes== (Nifty −0,65 %): ==bancos públicos y farmacéuticas== lastran, con salida de capital extranjero ante el dólar fuerte y los tipos de EE. UU. al 5 %. Con poco peso en chips, no se beneficia del rebote tecnológico.",
+   "fuentes": [
+    {
+     "t": "Kotak Neo",
+     "u": "https://www.kotakneo.com/news/global-markets/world-stock-market-today-nikkei-225-kospi-and-hang-seng-rise-after-wall-street-rally-sensex-nifty-fall/"
+    },
+    {
+     "t": "Business Recorder (Reuters)",
+     "u": "https://www.brecorder.com/news/40454621/indian-share-benchmarks-end-at-one-month-low-public-sector-banks-pharma-stocks-drag"
+    }
+   ]
+  },
+  {
+   "activo": "VIX (volatilidad S&P 500)",
+   "cambio": "−2,2 % (17,0)",
+   "por_que": "Con la bolsa subiendo y la semana festiva, ==baja la demanda de coberturas==.",
+   "fuentes": []
+  }
+ ],
+ "drivers": [
+  {
+   "tema": "Rebote de la inteligencia artificial (IA)",
+   "texto": "==Cuarto día de recuperación de las tecnológicas== tras la caída de la semana anterior. Se nota sobre todo en ==las bolsas cargadas de chips (Taiwán, Corea)==. El estreno de Anthropic en el Nasdaq 100 (−9,2 %) recuerda que las entradas en índices crean ==flujos forzados== que luego se deshacen.",
+   "fuentes": [
+    {
+     "t": "CNBC",
+     "u": "https://cnbc.com/2026/12/20/stock-market-today-live-updates.html"
+    },
+    {
+     "t": "Yahoo Finance",
+     "u": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-monday-december-21-130322343.html"
+    }
+   ]
+  },
+  {
+   "tema": "Reserva Federal (Fed) e inflación PCE",
+   "texto": "El mercado da ==un 83 % de opciones a otra subida en enero== (reunión del 26–27). El miércoles llega ==el índice de precios PCE (gasto en consumo personal) de noviembre==, la medida de inflación favorita de la Fed: se espera un 3,7 % interanual. Esa espera eleva los tipos y pesa sobre el oro.",
+   "fuentes": [
+    {
+     "t": "The Hill",
+     "u": "https://thehill.com/business/6295007-bond-yields-rise-inflation-data"
+    },
+    {
+     "t": "Piq",
+     "u": "https://piqmarkets.com/story/asian-shares-rise-markets-price-83-chance-of-january-fed-hike"
+    }
+   ]
+  },
+  {
+   "tema": "Energía: geopolítica frente a exceso de oferta",
+   "texto": "En el petróleo, ==los ataques a petroleros empujan al alza y el excedente esperado en 2027 a la baja==; hoy ganó lo segundo. En el gas, ==el GNL récord de EE. UU. abarata la factura europea== aunque las reservas sigan bajas.",
+   "fuentes": [
+    {
+     "t": "Yahoo Finance",
+     "u": "https://finance.yahoo.com/energy/articles/oil-prices-remain-broadly-stable-102355613.html"
+    },
+    {
+     "t": "PricePedia",
+     "u": "https://www.pricepedia.it/en/magazine/article/2026/12/21/european-gas-prices-hit-their-lowest-levels-since-august/"
+    }
+   ]
+  },
+  {
+   "tema": "Defensa europea y japonesa",
+   "texto": "Las compañías de defensa volvieron a liderar en Alemania y Japón: ==el mercado sigue apostando por más gasto militar==, lo que explica que el DAX y el Nikkei superen a sus vecinos.",
+   "fuentes": [
+    {
+     "t": "XTB",
+     "u": "https://xtb.com/int/market-analysis/news-and-research/market-wrap-defence-and-chip-stocks-drive-european-gains-21-12-2026"
+    },
+    {
+     "t": "GazeWire",
+     "u": "https://gazewire.com/economy/capital-markets/global-equities-extend-rally-as-tokyo-tech-and-defence-names-lead"
+    }
+   ]
+  },
+  {
+   "tema": "Ciberseguridad y la bolsa a contracorriente de India y Vietnam",
+   "texto": "==Ataques informáticos en Australia y China== dispararon las empresas de ciberseguridad (Rubrik y Cloudflare +6,2 %; los ETF del sector, en máximos). En el lado contrario, ==India cerró en mínimos de un mes y Vietnam en mínimos desde marzo==, con ventas de extranjeros en bancos.",
+   "fuentes": [
+    {
+     "t": "Longbridge",
+     "u": "https://longbridge.com/en/news/309337890"
+    },
+    {
+     "t": "TokenPost",
+     "u": "https://www.tokenpost.com/news/investing/80078"
+    },
+    {
+     "t": "Business Recorder (Reuters)",
+     "u": "https://www.brecorder.com/news/40454621/indian-share-benchmarks-end-at-one-month-low-public-sector-banks-pharma-stocks-drag"
+    },
+    {
+     "t": "Index.vn",
+     "u": "https://index.vn/en/news/market-pulse-dec-21-vn-index-continues-to-plummet-foreign-investors-resume-net-selling-of-large-caps"
+    }
+   ]
+  }
+ ],
+ "tipos": {
+  "texto": "En EE. UU., ==los tipos subieron en todos los plazos==: el 5 años +4 pb (4,85 %), el 10 años +3 pb (==5,01 %, de nuevo por encima del 5 %==) y el 30 años +3 pb (5,40 %). El 2 años todavía no tiene el dato de hoy en FRED (el viernes cerró en el 4,81 %); la prensa también lo sitúa al alza. Hay dos mecanismos. Primero, ==sin huida a refugio==: con las bolsas en su cuarto día de subidas, nadie compra bonos para protegerse. Segundo, ==antes del PCE del miércoles el mercado se cubre ante una inflación alta== y mantiene un 83 % de probabilidad de subida de la Fed en enero. La caída del petróleo no bastó para compensarlo.\n\nEn la zona euro, el último dato del Banco Central Europeo (BCE) es el del viernes (AAA 10 años 3,24 %, +2 pb). Según la prensa, ==el Bund alemán a 10 años pasó del 3,18 % por la mañana al 3,21 % por la tarde==: ==contagio de EE. UU.== y el mercado da ya un 70 % de opciones a otra subida del BCE en marzo, tras la de la semana pasada. El abaratamiento del gas (menos inflación energética esperada) frenó la subida. Los diferenciales de la periferia no se movieron de forma destacada: España, unos 55 pb sobre Alemania; Italia, unos 100 pb; y Francia, unos 134 pb (==más que Italia==, por su riesgo fiscal y político).",
+  "puntos": [
+   {
+    "bono": "EE. UU. 2 años",
+    "cambio": "al alza según la prensa (FRED: 4,81 % el viernes)",
+    "por_que": "Lo fija la Fed: ==un 83 % de opciones de subida en enero==. Sin el dato oficial del día; se moverá con el PCE del miércoles.",
+    "fuentes": [
+     {
+      "t": "Piq",
+      "u": "https://piqmarkets.com/story/asian-shares-rise-markets-price-83-chance-of-january-fed-hike"
+     }
+    ]
+   },
+   {
+    "bono": "EE. UU. 10 años",
+    "cambio": "+3 pb (5,01 %)",
+    "por_que": "Vuelve al 5 %: ==bolsa al alza (sin demanda de refugio)== y cautela ante el dato de inflación.",
+    "fuentes": [
+     {
+      "t": "Finimize",
+      "u": "https://finimize.com/content/treasury-yields-hit-5-as-ai-mood-swings-return"
+     },
+     {
+      "t": "MarketScreener (Reuters)",
+      "u": "https://www.marketscreener.com/news/treasuries-us-yields-rise-as-fed-path-risk-appetite-weigh-ce7850d3db8ef422"
+     }
+    ]
+   },
+   {
+    "bono": "EE. UU. 30 años",
+    "cambio": "+3 pb (5,40 %)",
+    "por_que": "Sube en paralelo: el inversor pide ==más prima por plazo== mientras la inflación siga cerca del 3,7 %.",
+    "fuentes": []
+   },
+   {
+    "bono": "Zona euro AAA 10 años (≈ Bund)",
+    "cambio": "≈ +3 pb en la sesión (Bund 3,21 %, prensa); BCE: 3,24 % el viernes",
+    "por_que": "==Contagio de los bonos de EE. UU.== y apuestas por otra subida del BCE en marzo; el gas más barato frenó el alza.",
+    "fuentes": [
+     {
+      "t": "Aktiencheck",
+      "u": "https://aktiencheck.de/en/artikel/bundesanleihen-rendite-bei-318-prozent-bund-future-bei-12400-wird-der-handel-bis"
+     },
+     {
+      "t": "XTB",
+      "u": "https://xtb.com/int/market-analysis/news-and-research/market-wrap-defence-and-chip-stocks-drive-european-gains-21-12-2026"
+     }
+    ]
+   },
+   {
+    "bono": "Diferencial Francia–Alemania",
+    "cambio": "≈ 134 pb (sin cambio relevante)",
+    "por_que": "Francia sigue pagando ==más que Italia== por su déficit y su inestabilidad política.",
+    "fuentes": [
+     {
+      "t": "Aktiencheck",
+      "u": "https://aktiencheck.de/en/artikel/euro-staatsanleihen-frankreich-zahlt-33-basispunkte-mehr-als-italien-wer-gilt-am"
+     }
+    ]
+   },
+   {
+    "bono": "Diferencial España–Alemania",
+    "cambio": "≈ 55 pb (estable; 10 años al 3,73 %)",
+    "por_que": "Cerca de mínimos: el crecimiento español y la menor emisión neta mantienen la prima baja.",
+    "fuentes": [
+     {
+      "t": "Aktiencheck",
+      "u": "https://aktiencheck.de/en/artikel/spanien-anleihen-zehnjaehrige-373-prozent-55-basispunkte-ueber-bund-cortes-23"
+     }
+    ]
+   }
   ],
+  "fuentes": [
+   {
+    "t": "The Hill",
+    "u": "https://thehill.com/business/6295007-bond-yields-rise-inflation-data"
+   },
+   {
+    "t": "Finimize",
+    "u": "https://finimize.com/content/treasury-yields-hit-5-as-ai-mood-swings-return"
+   }
+  ]
+ },
+ "fondos": {
+  "texto": "Día de ==ganancia amplia en renta variable==: la mediana de 779 fondos de acciones sube un 0,81 %, la de mixtos un 0,41 % y la renta fija queda plana (+0,01 %). Los que más suben repiten los drivers del día: ==ciberseguridad, inteligencia artificial y chips, Corea, Japón y defensa==. Los que más bajan son casi todos de ==India y Vietnam==, las dos bolsas asiáticas que fueron a contracorriente. El euro apenas se movió frente al dólar (1,0704 → 1,0707), así que ==no hubo efecto divisa==: lo que ves en euros es casi exactamente lo que hizo la cartera.\n\nEn renta fija, ==los bonos largos pierden por la subida de tipos==: el Vanguard de deuda pública euro a más de 20 años cae un 0,61 %, lo esperable con unos 3 pb más de TIR y una duración cercana a 20 años. Los fondos de bonos en dólares también restan (−0,4 % a −0,5 %). En cambio, ==convertibles y high yield suben (+0,8 %)== porque se comportan más como acciones. Entre los alternativos, los de seguimiento de tendencia (futuros gestionados) bajan algo, castigados por el giro de oro y bonos.",
   "suben": [
-    {"activo": "Taiex (Taiwán)", "cambio": "+2,8 %", "por_que": "El índice más cargado de chips del mundo rebota tras el buen cierre del viernes en Wall Street. ==La vuelta del apetito por la IA== pesa más que el aviso de Micron y los comentarios de Trump sobre los chips fabricados en Taiwán.", "fuentes": [{"t": "DT Next (AP)", "u": "https://www.dtnext.in/news/world/asian-shares-advance-after-us-stocks-rally-to-their-best-3-day-stretch-since-two-aprils-ago"}]},
-    {"activo": "Kospi (Corea)", "cambio": "+2,6 %", "por_que": "==Exportaciones récord de chips== y compras en Samsung y SK Hynix, fabricantes de memorias muy ligados a la demanda de centros de datos.", "fuentes": [{"t": "Finexus", "u": "https://api.finexus.net/api/news/earnings/139994/html"}]},
-    {"activo": "Nikkei 225 (Japón)", "cambio": "+1,6 %", "por_que": "Máximo de dos semanas con ==SoftBank +7 % y fuertes compras en defensa==. La subida de tipos del Banco de Japón (BoJ) del viernes no fortaleció el yen, lo que no daña a los exportadores.", "fuentes": [{"t": "IBTimes", "u": "https://ibtimes.com.au/nikkei-rises-defence-stocks-ai-optimism-1881359"}]},
-    {"activo": "DAX (Alemania)", "cambio": "+1,3 %", "por_que": "La mejor bolsa grande de Europa: ==defensa y chips tiran del índice==, en línea con Asia y con el regreso del optimismo sobre la IA.", "fuentes": [{"t": "XTB", "u": "https://xtb.com/int/market-analysis/news-and-research/market-wrap-defence-and-chip-stocks-drive-european-gains-21-12-2026"}, {"t": "Aktiencheck", "u": "https://aktiencheck.de/en/artikel/warum-steigt-der-dax-heute-21-dezember-2026"}]},
-    {"activo": "S&P 500", "cambio": "+0,7 %", "por_que": "Cuarto día al alza al arrancar la semana de Navidad. ==Sigue el rebote de las empresas de IA== tras la fuerte caída de la semana anterior; aun así, los tipos al 5 % frenaron las subidas durante la sesión.", "fuentes": [{"t": "Yahoo Finance", "u": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-monday-december-21-130322343.html"}, {"t": "The Washington Post (AP)", "u": "https://www.washingtonpost.com/business/2026/12/21/stocks-markets-oil-rates-trump/6463d636-fcfe-11f1-80de-af242cb53285_story.html"}]},
-    {"activo": "Ibex 35 (España)", "cambio": "+0,7 %", "por_que": "==La banca lidera==: unos tipos altos mantienen sus márgenes, y el tono de Wall Street ayuda. Enagás y Logista restan.", "fuentes": [{"t": "Bolsamanía", "u": "https://www.bolsamania.com/noticias/mercados-ultima-hora/el-ibex-35-cierra-con-subidas-del-071-hasta-1913850-puntos--24489950.html"}, {"t": "ad-hoc-news", "u": "https://www.ad-hoc-news.de/boerse/news/marktberichte/ibex-35-closes-0-71-prozent-higher-at-19-138-50-as-banks-lead/70693487"}]},
-    {"activo": "Cobre", "cambio": "+2,1 %", "por_que": "Sin noticia concreta: acompaña ==el buen tono de las bolsas asiáticas== y el apetito por el riesgo. Es un metal muy sensible a la demanda industrial y a la inversión en redes eléctricas y centros de datos.", "fuentes": []},
-    {"activo": "Bovespa (Brasil)", "cambio": "+1,4 %", "por_que": "Se suma al apetito por el riesgo global; el dólar algo más débil (DXY −0,1 %) favorece a los emergentes (EEM +0,9 %).", "fuentes": []}
+   {
+    "isin": "LU2286300988",
+    "por_que": "==La ciberseguridad tuvo su propio motivo==: Australia confirmó un incidente en su Ministerio del Interior y China denunció código malicioso en webs de 178 organizaciones. ==Rubrik y Cloudflare subieron un 6,2 %== y CrowdStrike un 4 %; son su 1.ª, 5.ª y 2.ª posición (más Netskope y Fastly, valores medianos que se mueven mucho). Con el euro plano, el +5,7 % es casi todo mérito de la cartera."
+   },
+   {
+    "isin": "LU1590492135",
+    "por_que": "Clase cubierta a euros (sin efecto divisa) y ==muy concentrada en valores de alta beta==: Tesla (10 %), Amazon (9 %) y Nebius (8 %, nube para IA), más Micron, AMD y Meta. ==El rebote de la IA== tira de este tipo de carteras más que del índice (Nasdaq 100 +0,3 %). No hemos encontrado el dato de cada valor."
+   },
+   {
+    "isin": "LU2484078832",
+    "por_que": "Sus primeras posiciones son ==TSMC (9,6 %), Nvidia, Alphabet y SK hynix==: justo los chips que hicieron subir a ==Taiwán (+2,8 %) y Corea (+2,6 %)==."
+   },
+   {
+    "isin": "LU0542501423",
+    "por_que": "==Dato a vigilar==: un fondo de materias primas diversificado con +3,3 % no cuadra con un día de oro −1,2 % y petróleo a la baja; solo el cobre subió con fuerza. Viene de caer cerca de un 8 % el 15-12, así que ==puede ser un rebote o un desfase en la valoración==. Sin cartera en nuestros datos para comprobarlo."
+   },
+   {
+    "isin": "LU1822851884",
+    "por_que": "==Defensa, el otro motor del día==: Kongsberg, Leonardo, Rheinmetall, Saab e Indra entre sus primeras posiciones. Un 41 % de la cartera es europea, donde ==el DAX subió un 1,3 % con la defensa al frente==."
+   },
+   {
+    "isin": "LU0301637293",
+    "por_que": "Casi un tercio en ==SK hynix, Samsung y SK Square==, los fabricantes de memorias para centros de datos. Va en línea con ==el Kospi (+2,6 %)== y con las exportaciones récord de chips coreanos."
+   },
+   {
+    "isin": "LU1910165999",
+    "por_que": "Bolsa global de grandes empresas de crecimiento, en dólares: ==+2,69 % en dólares y +2,66 % en euros==. La diferencia (0,03 puntos) es el pequeño avance del euro. Se beneficia del rebote tecnológico."
+   },
+   {
+    "isin": "IE00BK5TW727",
+    "por_que": "Cartera de crecimiento con ==Nvidia, Amazon, ASML y TSMC (30 % entre las cuatro)== y Cloudflare (5,6 %), que subió un 6,2 % por la ciberseguridad."
+   }
   ],
   "bajan": [
-    {"activo": "Gas natural europeo (TTF)", "cambio": "−7,4 % (66,4 €/MWh)", "por_que": "==Llegadas récord de GNL, sobre todo de EE. UU.==: Asia compra menos y los cargamentos se desvían a Europa. Además, ==un tiempo más suave reduce el consumo== de las reservas. Ojo: los depósitos de la Unión Europea (UE) están al 55,7 %, el nivel más bajo en esta época en más de una década.", "fuentes": [{"t": "PricePedia", "u": "https://www.pricepedia.it/en/magazine/article/2026/12/21/european-gas-prices-hit-their-lowest-levels-since-august/"}, {"t": "Investing.com", "u": "https://in.investing.com/news/commodities-news/european-natural-gas-prices-drop-as-mild-weather-eases-storage-drawdown-worries-5767827"}]},
-    {"activo": "Bitcoin", "cambio": "−3,3 %", "por_que": "Devuelve parte del rebote del fin de semana. ==Con el bono de EE. UU. al 5 %==, los activos sin rentas pierden atractivo; el índice de miedo y codicia sigue en «miedo extremo».", "fuentes": [{"t": "NewsBreak", "u": "https://www.newsbreak.com/news/5081320577392-bitcoin-price-at-46-461-holds-most-of-weekend-jump-as-fear-and-greed-index-hits-13"}]},
-    {"activo": "Gas natural EE. UU. (Henry Hub)", "cambio": "−2,4 %", "por_que": "Temperaturas más suaves de lo previsto reducen la demanda de calefacción.", "fuentes": []},
-    {"activo": "Petróleo Brent", "cambio": "−1,4 % (88,8 $)", "por_que": "Abrió al alza por ==nuevos ataques a petroleros en Ormuz y cerca de Basora== y por los ataques hutíes a instalaciones saudíes, pero ==pesó más el exceso de oferta esperado en 2027==. El WTI sube un 0,7 % por el cambio de contrato: el de enero venció hoy.", "fuentes": [{"t": "Invezz", "u": "https://invezz.com/nz/news/2026/12/21/oil-price-today-brent-retreats-below-dollar90-as-middle-east-shipping-risks-mount/"}, {"t": "Arab News", "u": "https://www.arabnews.com/energy/oil-prices-up-as-middle-east-attacks-stoke-supply-uncertainty-3017233"}]},
-    {"activo": "Oro", "cambio": "−1,2 %", "por_que": "==Tipos reales altos y la apuesta por otra subida de la Fed== encarecen tener oro, que no paga intereses. Acumula dos semanas de caídas.", "fuentes": [{"t": "Investing.com", "u": "https://www.investing.com/analysis/gold-is-falling-again-as-bitcoin-driven-rally-gives-way-to-monetary-policy-reality-200692905"}]},
-    {"activo": "Plata", "cambio": "−1,2 %", "por_que": "Sigue al oro por el mismo motivo (tipos al alza).", "fuentes": []},
-    {"activo": "Sensex (India)", "cambio": "−0,4 %", "por_que": "La excepción en Asia: sin noticia concreta; India, con poco peso en chips, no se beneficia del rebote tecnológico y sufre con unos tipos de EE. UU. al 5 %.", "fuentes": [{"t": "Kotak Neo", "u": "https://www.kotakneo.com/news/global-markets/world-stock-market-today-nikkei-225-kospi-and-hang-seng-rise-after-wall-street-rally-sensex-nifty-fall/"}]},
-    {"activo": "VIX (volatilidad S&P 500)", "cambio": "−2,2 % (17,0)", "por_que": "Con la bolsa subiendo y la semana festiva, ==baja la demanda de coberturas==.", "fuentes": []}
+   {
+    "isin": "LU1586951466",
+    "por_que": "==La bolsa vietnamita cayó un 1,5 %== (VN-Index 1.618, mínimo desde marzo) con ventas de extranjeros en bancos e inmobiliarias. Ese peso hundió el fondo, ==pese a que Corea subió un 2,6 %==."
+   },
+   {
+    "isin": "IE00B0JY6M65",
+    "por_que": "==Bancos públicos indios (Indian Bank, Bank of Baroda, Union Bank, Bank of India) suman más del 20 %==, y fueron ==los que más lastraron a la bolsa india==. Clase en dólares: −1,86 % en dólares y −1,89 % en euros."
+   },
+   {
+    "isin": "LU0252216055",
+    "por_que": "==India cerró en mínimos de un mes== (Nifty −0,65 %, Sensex −0,45 %) por bancos públicos y farmacéuticas. Los fondos activos de crecimiento cayeron más que el índice."
+   },
+   {
+    "isin": "IE00B3SHDY84",
+    "por_que": "Mismo motivo: ==bolsa india en mínimos de un mes==, con salida de capital extranjero ante el dólar fuerte, los tipos de EE. UU. al 5 % y el petróleo. India no tiene el peso en chips que hizo subir a Taiwán y Corea."
+   },
+   {
+    "isin": "LU1689658778",
+    "por_que": "Medianas empresas indias, ==más castigadas que el índice principal== en un día de ventas. Clase en dólares: −1,41 % en dólares y −1,44 % en euros."
+   },
+   {
+    "isin": "LU0522352516",
+    "por_que": "==Mucha banca (ICICI, HDFC y Kotak suman un 22 %)== y Dr. Reddy's, una de las farmacéuticas que más cayeron en el Nifty."
+   },
+   {
+    "isin": "LU0511423146",
+    "por_que": "Medianas empresas indias en dólares: ==la parte más arriesgada de la bolsa india== sufre más cuando sale el capital extranjero."
+   },
+   {
+    "isin": "LU0329070915",
+    "por_que": "Su segunda posición es ==State Bank of India, el mayor banco público==, también le pesa Bharat Petroleum."
+   }
   ],
-  "drivers": [
-    {"tema": "Rebote de la inteligencia artificial (IA)", "texto": "==Cuarto día de recuperación de las tecnológicas== tras la caída de la semana anterior. Se nota sobre todo en ==las bolsas cargadas de chips (Taiwán, Corea)==. El estreno de Anthropic en el Nasdaq 100 (−9,2 %) recuerda que las entradas en índices crean ==flujos forzados== que luego se deshacen.", "fuentes": [{"t": "CNBC", "u": "https://cnbc.com/2026/12/20/stock-market-today-live-updates.html"}, {"t": "Yahoo Finance", "u": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-monday-december-21-130322343.html"}]},
-    {"tema": "Reserva Federal (Fed) e inflación PCE", "texto": "El mercado da ==un 83 % de opciones a otra subida en enero== (reunión del 26–27). El miércoles llega ==el índice de precios PCE (gasto en consumo personal) de noviembre==, la medida de inflación favorita de la Fed: se espera un 3,7 % interanual. Esa espera eleva los tipos y pesa sobre el oro.", "fuentes": [{"t": "The Hill", "u": "https://thehill.com/business/6295007-bond-yields-rise-inflation-data"}, {"t": "Piq", "u": "https://piqmarkets.com/story/asian-shares-rise-markets-price-83-chance-of-january-fed-hike"}]},
-    {"tema": "Energía: geopolítica frente a exceso de oferta", "texto": "En el petróleo, ==los ataques a petroleros empujan al alza y el excedente esperado en 2027 a la baja==; hoy ganó lo segundo. En el gas, ==el GNL récord de EE. UU. abarata la factura europea== aunque las reservas sigan bajas.", "fuentes": [{"t": "Yahoo Finance", "u": "https://finance.yahoo.com/energy/articles/oil-prices-remain-broadly-stable-102355613.html"}, {"t": "PricePedia", "u": "https://www.pricepedia.it/en/magazine/article/2026/12/21/european-gas-prices-hit-their-lowest-levels-since-august/"}]},
-    {"tema": "Defensa europea y japonesa", "texto": "Las compañías de defensa volvieron a liderar en Alemania y Japón: ==el mercado sigue apostando por más gasto militar==, lo que explica que el DAX y el Nikkei superen a sus vecinos.", "fuentes": [{"t": "XTB", "u": "https://xtb.com/int/market-analysis/news-and-research/market-wrap-defence-and-chip-stocks-drive-european-gains-21-12-2026"}, {"t": "GazeWire", "u": "https://gazewire.com/economy/capital-markets/global-equities-extend-rally-as-tokyo-tech-and-defence-names-lead"}]}
+  "por_clase": [
+   {
+    "clase": "Renta variable",
+    "texto": "Mediana +0,81 %: ==ciberseguridad, IA, Corea, Japón y defensa== suben; India, Vietnam y mercados frontera bajan."
+   },
+   {
+    "clase": "Renta fija",
+    "texto": "Plana (+0,01 %). ==Los bonos largos del euro y del dólar pierden== por la subida de TIR; convertibles y high yield suben con la bolsa."
+   },
+   {
+    "clase": "Alternativos",
+    "texto": "Mediana +0,09 %. Los de renta variable cubierta suben; ==los de futuros gestionados (tendencia) bajan== por el giro de oro y bonos."
+   }
   ],
-  "tipos": {
-    "texto": "En EE. UU., ==los tipos subieron en todos los plazos==: el 5 años +4 pb (4,85 %), el 10 años +3 pb (==5,01 %, de nuevo por encima del 5 %==) y el 30 años +3 pb (5,40 %). El 2 años todavía no tiene el dato de hoy en FRED (el viernes cerró en el 4,81 %); la prensa también lo sitúa al alza. Hay dos mecanismos. Primero, ==sin huida a refugio==: con las bolsas en su cuarto día de subidas, nadie compra bonos para protegerse. Segundo, ==antes del PCE del miércoles el mercado se cubre ante una inflación alta== y mantiene un 83 % de probabilidad de subida de la Fed en enero. La caída del petróleo no bastó para compensarlo.\n\nEn la zona euro, el último dato del Banco Central Europeo (BCE) es el del viernes (AAA 10 años 3,24 %, +2 pb). Según la prensa, ==el Bund alemán a 10 años pasó del 3,18 % por la mañana al 3,21 % por la tarde==: ==contagio de EE. UU.== y el mercado da ya un 70 % de opciones a otra subida del BCE en marzo, tras la de la semana pasada. El abaratamiento del gas (menos inflación energética esperada) frenó la subida. Los diferenciales de la periferia no se movieron de forma destacada: España, unos 55 pb sobre Alemania; Italia, unos 100 pb; y Francia, unos 134 pb (==más que Italia==, por su riesgo fiscal y político).",
-    "puntos": [
-      {"bono": "EE. UU. 2 años", "cambio": "al alza según la prensa (FRED: 4,81 % el viernes)", "por_que": "Lo fija la Fed: ==un 83 % de opciones de subida en enero==. Sin el dato oficial del día; se moverá con el PCE del miércoles.", "fuentes": [{"t": "Piq", "u": "https://piqmarkets.com/story/asian-shares-rise-markets-price-83-chance-of-january-fed-hike"}]},
-      {"bono": "EE. UU. 10 años", "cambio": "+3 pb (5,01 %)", "por_que": "Vuelve al 5 %: ==bolsa al alza (sin demanda de refugio)== y cautela ante el dato de inflación.", "fuentes": [{"t": "Finimize", "u": "https://finimize.com/content/treasury-yields-hit-5-as-ai-mood-swings-return"}, {"t": "MarketScreener (Reuters)", "u": "https://www.marketscreener.com/news/treasuries-us-yields-rise-as-fed-path-risk-appetite-weigh-ce7850d3db8ef422"}]},
-      {"bono": "EE. UU. 30 años", "cambio": "+3 pb (5,40 %)", "por_que": "Sube en paralelo: el inversor pide ==más prima por plazo== mientras la inflación siga cerca del 3,7 %.", "fuentes": []},
-      {"bono": "Zona euro AAA 10 años (≈ Bund)", "cambio": "≈ +3 pb en la sesión (Bund 3,21 %, prensa); BCE: 3,24 % el viernes", "por_que": "==Contagio de los bonos de EE. UU.== y apuestas por otra subida del BCE en marzo; el gas más barato frenó el alza.", "fuentes": [{"t": "Aktiencheck", "u": "https://aktiencheck.de/en/artikel/bundesanleihen-rendite-bei-318-prozent-bund-future-bei-12400-wird-der-handel-bis"}, {"t": "XTB", "u": "https://xtb.com/int/market-analysis/news-and-research/market-wrap-defence-and-chip-stocks-drive-european-gains-21-12-2026"}]},
-      {"bono": "Diferencial Francia–Alemania", "cambio": "≈ 134 pb (sin cambio relevante)", "por_que": "Francia sigue pagando ==más que Italia== por su déficit y su inestabilidad política.", "fuentes": [{"t": "Aktiencheck", "u": "https://aktiencheck.de/en/artikel/euro-staatsanleihen-frankreich-zahlt-33-basispunkte-mehr-als-italien-wer-gilt-am"}]},
-      {"bono": "Diferencial España–Alemania", "cambio": "≈ 55 pb (estable; 10 años al 3,73 %)", "por_que": "Cerca de mínimos: el crecimiento español y la menor emisión neta mantienen la prima baja.", "fuentes": [{"t": "Aktiencheck", "u": "https://aktiencheck.de/en/artikel/spanien-anleihen-zehnjaehrige-373-prozent-55-basispunkte-ueber-bund-cortes-23"}]}
-    ],
-    "fuentes": [
-      {"t": "The Hill", "u": "https://thehill.com/business/6295007-bond-yields-rise-inflation-data"},
-      {"t": "Finimize", "u": "https://finimize.com/content/treasury-yields-hit-5-as-ai-mood-swings-return"}
-    ]
+  "avisos": [
+   "==Allianz RCM Commodities (LU0542501423), +3,3 %==: no cuadra con las materias primas del día. Puede ser un rebote o un VL desfasado; comprobar mañana."
+  ]
+ },
+ "agenda": [
+  {
+   "fecha": "2026-12-23",
+   "evento": "Inflación PCE de noviembre en EE. UU. (se espera 3,7 % interanual)",
+   "por_que_importa": "Es la medida de inflación que más mira la Fed: ==un dato alto afianza la subida de enero== y empujaría los tipos por encima del 5 %."
   },
-  "fondos": {"texto": "", "suben": [], "bajan": []},
-  "agenda": [
-    {"fecha": "2026-12-23", "evento": "Inflación PCE de noviembre en EE. UU. (se espera 3,7 % interanual)", "por_que_importa": "Es la medida de inflación que más mira la Fed: ==un dato alto afianza la subida de enero== y empujaría los tipos por encima del 5 %."},
-    {"fecha": "2026-12-23", "evento": "Entran en vigor los nuevos tipos del BCE (depósito al 2,75 %)", "por_que_importa": "Mejora la remuneración de depósitos y ==fondos monetarios==; encarece las hipotecas variables."},
-    {"fecha": "2026-12-24", "evento": "Nochebuena: Wall Street cierra antes; varias bolsas europeas no abren", "por_que_importa": "Con poco volumen, ==los movimientos pueden exagerarse==."},
-    {"fecha": "2026-12-25", "evento": "Navidad: bolsas cerradas en EE. UU. y Europa", "por_que_importa": "Sin VL (valor liquidativo) en muchos fondos ese día."},
-    {"fecha": "2027-01-27", "evento": "Reunión de la Fed (26–27 de enero)", "por_que_importa": "==El mercado descuenta otra subida (≈ 83 %)==; decidirán los datos de inflación y empleo."},
-    {"fecha": "2027-02-04", "evento": "Reunión del Banco de Inglaterra (BoE)", "por_que_importa": "Posible subida: cuatro de nueve miembros ya votaron por subir."}
-  ],
-  "glosario": [
-    {"sigla": "IA", "def": "Inteligencia artificial."},
-    {"sigla": "Fed", "def": "Reserva Federal, el banco central de EE. UU."},
-    {"sigla": "BCE", "def": "Banco Central Europeo."},
-    {"sigla": "BoJ", "def": "Bank of Japan, el banco central de Japón."},
-    {"sigla": "BoE", "def": "Bank of England, el banco central del Reino Unido."},
-    {"sigla": "PCE", "def": "Personal Consumption Expenditures: índice de precios del gasto en consumo personal, la medida de inflación preferida por la Fed."},
-    {"sigla": "pb", "def": "Punto básico: 0,01 puntos porcentuales (100 pb = 1 %)."},
-    {"sigla": "TIR", "def": "Tasa interna de rentabilidad: lo que rinde un bono al precio actual si se mantiene hasta el vencimiento."},
-    {"sigla": "AAA", "def": "Máxima calificación crediticia; la curva AAA del BCE agrupa la deuda de los países mejor valorados de la zona euro (≈ Alemania)."},
-    {"sigla": "FRED", "def": "Federal Reserve Economic Data, base de datos de la Fed de San Luis; publica con un día de retraso."},
-    {"sigla": "TTF", "def": "Title Transfer Facility: mercado de referencia del gas natural en Europa (Países Bajos)."},
-    {"sigla": "GNL", "def": "Gas natural licuado, transportado en barcos metaneros."},
-    {"sigla": "UE", "def": "Unión Europea."},
-    {"sigla": "CNMC", "def": "Comisión Nacional de los Mercados y la Competencia, regulador español que fija la retribución de redes como las de Enagás."},
-    {"sigla": "DXY", "def": "Índice del dólar frente a una cesta de seis divisas principales."},
-    {"sigla": "EEM", "def": "Fondo cotizado (ETF) de iShares que replica el índice MSCI de bolsas emergentes."},
-    {"sigla": "VIX", "def": "Índice de volatilidad implícita del S&P 500, el «índice del miedo»."},
-    {"sigla": "WTI", "def": "West Texas Intermediate, petróleo de referencia en EE. UU."},
-    {"sigla": "VL", "def": "Valor liquidativo: precio diario de una participación de un fondo."}
-  ],
-  "generado": "2026-12-21T23:20"
+  {
+   "fecha": "2026-12-23",
+   "evento": "Entran en vigor los nuevos tipos del BCE (depósito al 2,75 %)",
+   "por_que_importa": "Mejora la remuneración de depósitos y ==fondos monetarios==; encarece las hipotecas variables."
+  },
+  {
+   "fecha": "2026-12-24",
+   "evento": "Nochebuena: Wall Street cierra antes; varias bolsas europeas no abren",
+   "por_que_importa": "Con poco volumen, ==los movimientos pueden exagerarse==."
+  },
+  {
+   "fecha": "2026-12-25",
+   "evento": "Navidad: bolsas cerradas en EE. UU. y Europa",
+   "por_que_importa": "Sin VL (valor liquidativo) en muchos fondos ese día."
+  },
+  {
+   "fecha": "2027-01-27",
+   "evento": "Reunión de la Fed (26–27 de enero)",
+   "por_que_importa": "==El mercado descuenta otra subida (≈ 83 %)==; decidirán los datos de inflación y empleo."
+  },
+  {
+   "fecha": "2027-02-04",
+   "evento": "Reunión del Banco de Inglaterra (BoE)",
+   "por_que_importa": "Posible subida: cuatro de nueve miembros ya votaron por subir."
+  }
+ ],
+ "glosario": [
+  {
+   "sigla": "IA",
+   "def": "Inteligencia artificial."
+  },
+  {
+   "sigla": "Fed",
+   "def": "Reserva Federal, el banco central de EE. UU."
+  },
+  {
+   "sigla": "BCE",
+   "def": "Banco Central Europeo."
+  },
+  {
+   "sigla": "BoJ",
+   "def": "Bank of Japan, el banco central de Japón."
+  },
+  {
+   "sigla": "BoE",
+   "def": "Bank of England, el banco central del Reino Unido."
+  },
+  {
+   "sigla": "PCE",
+   "def": "Personal Consumption Expenditures: índice de precios del gasto en consumo personal, la medida de inflación preferida por la Fed."
+  },
+  {
+   "sigla": "pb",
+   "def": "Punto básico: 0,01 puntos porcentuales (100 pb = 1 %)."
+  },
+  {
+   "sigla": "TIR",
+   "def": "Tasa interna de rentabilidad: lo que rinde un bono al precio actual si se mantiene hasta el vencimiento."
+  },
+  {
+   "sigla": "AAA",
+   "def": "Máxima calificación crediticia; la curva AAA del BCE agrupa la deuda de los países mejor valorados de la zona euro (≈ Alemania)."
+  },
+  {
+   "sigla": "FRED",
+   "def": "Federal Reserve Economic Data, base de datos de la Fed de San Luis; publica con un día de retraso."
+  },
+  {
+   "sigla": "TTF",
+   "def": "Title Transfer Facility: mercado de referencia del gas natural en Europa (Países Bajos)."
+  },
+  {
+   "sigla": "GNL",
+   "def": "Gas natural licuado, transportado en barcos metaneros."
+  },
+  {
+   "sigla": "UE",
+   "def": "Unión Europea."
+  },
+  {
+   "sigla": "CNMC",
+   "def": "Comisión Nacional de los Mercados y la Competencia, regulador español que fija la retribución de redes como las de Enagás."
+  },
+  {
+   "sigla": "DXY",
+   "def": "Índice del dólar frente a una cesta de seis divisas principales."
+  },
+  {
+   "sigla": "EEM",
+   "def": "Fondo cotizado (ETF) de iShares que replica el índice MSCI de bolsas emergentes."
+  },
+  {
+   "sigla": "VIX",
+   "def": "Índice de volatilidad implícita del S&P 500, el «índice del miedo»."
+  },
+  {
+   "sigla": "WTI",
+   "def": "West Texas Intermediate, petróleo de referencia en EE. UU."
+  },
+  {
+   "sigla": "VL",
+   "def": "Valor liquidativo: precio diario de una participación de un fondo."
+  },
+  {
+   "sigla": "ETF",
+   "def": "Exchange-traded fund: fondo cotizado en bolsa."
+  },
+  {
+   "sigla": "VN-Index",
+   "def": "Índice principal de la bolsa de Ho Chi Minh (Vietnam)."
+  }
+ ],
+ "generado": "2026-12-22T09:15"
 }
