@@ -1,410 +1,498 @@
 {
- "periodo": "diario",
- "clave": "2026-12-22",
- "fase": "mercado",
- "titulo": "La ley de chips contra China corta la racha del Nasdaq; Europa sube con bancos y defensa",
- "resumen": "Se acaba la racha de cuatro días al alza en Wall Street. ==El Congreso de EE. UU. aprobó una ley que endurece las exportaciones de chips avanzados a China==, y además ==S&P Global rebajó la calificación crediticia de Nvidia de AA a AA−== por fallos de supervisión de la dirección e investigaciones sobre exportaciones. Resultado: ==Nasdaq 100 −1,3 %==, S&P 500 −0,4 % y Dow Jones plano (−0,04 %). El mecanismo es directo: si se vende menos a China, ==bajan las ventas esperadas de los fabricantes de chips== y de sus proveedores de maquinaria; Marvell, AMD, Nvidia y Broadcom cayeron entre un 4 % y un 9 % en algún momento de la sesión. Las pequeñas (Russell 2000) cedieron un 0,7 %.\n\n==Asia sufrió más, porque es donde se fabrican los chips==: Kospi (Corea) −2,5 % con SK Hynix −5,2 % y Samsung −3,6 %, y ==12 sesiones seguidas de ventas de extranjeros==; Taiex (Taiwán) −2,2 %; Nikkei (Japón) −0,6 %. Los emergentes (ETF EEM) bajaron un 1,5 % por el peso de Taiwán y Corea. Hong Kong (+0,4 %) fue la excepción.\n\n==Europa, con poca tecnología en sus índices, subió por cuarto día==: Stoxx 600 +0,5 %, DAX +0,6 %, CAC +0,6 %, ==Ibex 35 +0,8 % (19.300 puntos)== y SMI +0,8 %. ==Tiraron los bancos y la defensa==; los chips europeos (STMicroelectronics, ASML, Aixtron, BE Semiconductor) cayeron un 3–4 % por la misma ley. Por el lado de las materias primas, ==el petróleo WTI subió un 3,1 % (84,5 $)== y el Brent un 0,9 % (91,4 $) tras los ataques de los hutíes contra instalaciones saudíes y de Irán contra petroleros cerca de Ormuz.\n\nEn renta fija, ==el 10 años de EE. UU. se mantiene en el 5,01 %== antes del dato de inflación PCE de mañana. El oro bajó un 0,6 % (con tipos tan altos, no dar intereses le pesa) y el bitcoin subió un 6,7 % (≈ 48.000 $) tras publicar Anthropic unas notas de investigación sobre criptografía resistente a ordenadores cuánticos.",
- "claves": [
-  "==La ley de control de exportación de chips a China== frenó la racha alcista: Nasdaq 100 −1,3 %.",
-  "==S&P rebaja a Nvidia a AA−== con perspectiva negativa: gobierno corporativo e investigaciones por exportaciones.",
-  "Asia, la más castigada: ==Kospi −2,5 % y Taiex −2,2 %==; los extranjeros siguen vendiendo Corea.",
-  "Europa sube por cuarto día con ==bancos y defensa==; Ibex 35 +0,8 % hasta los 19.300 puntos.",
-  "==Petróleo WTI +3,1 %== por ataques en el Golfo Pérsico; gas europeo TTF +2 %.",
-  "El 10 años de EE. UU. sigue en el 5 % a la espera del ==PCE de mañana=="
- ],
- "suben": [
-  {
-   "activo": "Bitcoin",
-   "cambio": "+6,7 % (≈ 47.980 $)",
-   "por_que": "==Anthropic publicó notas sobre criptografía poscuántica== (resistente a ordenadores cuánticos) para Bitcoin y Zcash. Rebaja el temor a que la computación cuántica rompa sus claves; además, ==cierre de posiciones bajistas== en un mercado muy castigado este trimestre.",
-   "fuentes": [
-    {
-     "t": "The Block",
-     "u": "https://www.theblock.co/news/ecosystems/2026-12-22-zcash-surges-25-bitcoin-edges-higher-after-anthropic-publishes-post-quantum-research-notes-456611"
-    }
-   ]
-  },
-  {
-   "activo": "Petróleo WTI / Brent",
-   "cambio": "+3,1 % / +0,9 %",
-   "por_que": "==Ataques hutíes a instalaciones de Saudi Aramco y de Irán a petroleros cerca de Ormuz==: más riesgo de cortes de suministro en un mercado con poco volumen navideño. El WTI sube más porque cambió de contrato de referencia (el de enero venció el lunes).",
-   "fuentes": [
-    {
-     "t": "investingLive",
-     "u": "https://investinglive.com/commodities/oil-prices-jump-as-houthis-attack-saudi-energy-and-iran-renews-shipping-attacks/"
-    },
-    {
-     "t": "EnergyNow",
-     "u": "https://energynow.com/2026/12/oil-prices-climb-as-renewed-middle-east-shipping-attacks-raise-supply-concerns/"
-    }
-   ]
-  },
-  {
-   "activo": "Gas natural europeo (TTF)",
-   "cambio": "+2,0 % (69,8 €/MWh)",
-   "por_que": "Contagio del petróleo: ==el Golfo Pérsico también exporta gas natural licuado (GNL)== y Europa depende de él en invierno.",
-   "fuentes": [
-    {
-     "t": "investingLive",
-     "u": "https://investinglive.com/commodities/oil-prices-jump-as-houthis-attack-saudi-energy-and-iran-renews-shipping-attacks/"
-    }
-   ]
-  },
-  {
-   "activo": "Ibex 35",
-   "cambio": "+0,84 % (19.300 puntos)",
-   "por_que": "==Mejor que el resto de Europa por su peso en bancos== y su casi nula exposición a chips. Cuarta subida seguida en una semana de poco volumen; IAG, Cellnex y Técnicas Reunidas, entre los pocos que bajaron.",
-   "fuentes": [
-    {
-     "t": "Bolsamania",
-     "u": "https://www.bolsamania.com/noticias/mercados-ultima-hora/el-ibex-35-cierra-con-subidas-del-084-hasta-1930010-puntos--24495685.html"
-    }
-   ]
-  },
-  {
-   "activo": "SMI (Suiza) / DAX",
-   "cambio": "+0,78 % / +0,59 %",
-   "por_que": "Sin chips de peso en el índice, Suiza tiró de sus valores defensivos. En Alemania ==subieron bancos y defensa (Renk +2,3 %)==, compensando a Aixtron.",
-   "fuentes": [
-    {
-     "t": "Reuters vía WMBD",
-     "u": "https://wmbdradio.com/2026/12/22/european-shares-rise-as-banks-defence-stocks-gain-tech-lags/"
-    }
-   ]
-  },
-  {
-   "activo": "Cobre",
-   "cambio": "+1,2 %",
-   "por_que": "Sin noticia concreta; acompaña la mejora de Hong Kong y el mejor tono de la industria europea. No reacciona a la ley de chips porque esta no limita la demanda de cobre.",
-   "fuentes": []
-  },
-  {
-   "activo": "VIX (volatilidad S&P 500)",
-   "cambio": "+2,1 % (17,4)",
-   "por_que": "Sube el precio de cubrirse ante caídas al romperse la racha alcista, pero ==sigue en niveles moderados (por debajo de 20)==.",
-   "fuentes": []
-  }
- ],
- "bajan": [
-  {
-   "activo": "Nasdaq 100",
-   "cambio": "−1,33 %",
-   "por_que": "==La ley de exportación a China y la rebaja de Nvidia== golpean a los chips, que pesan mucho en el índice. Analistas lo ven más como golpe de confianza que como un freno real a la inversión en inteligencia artificial (IA).",
-   "fuentes": [
-    {
-     "t": "The Standard / Reuters",
-     "u": "https://thestandard.com.hk/finance/article/352129/SP-500-Nasdaq-end-lower-on-chip-export-curbs-Nvidia-downgrade"
-    },
-    {
-     "t": "CNBC",
-     "u": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html"
-    },
-    {
-     "t": "Motley Fool",
-     "u": "https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-midday-dec-22-nvidia-drops-4-marvell-plunges-9-as-new-china-chip-restrictions-rattle-wall-street/"
-    }
-   ]
-  },
-  {
-   "activo": "Kospi (Corea)",
-   "cambio": "−2,47 %",
-   "por_que": "==SK Hynix −5,2 % y Samsung −3,6 %==: la ley obligaría a los aliados de EE. UU. a limitar ventas a China. Los extranjeros vendieron 1,1 billones de wones, ==12.ª sesión seguida de ventas==, también por el 10 años de EE. UU. por encima del 5 %.",
-   "fuentes": [
-    {
-     "t": "Korea JoongAng Daily",
-     "u": "https://www.koreajoongangdaily.com/business/kospi-slides-over-2-as-concerns-over-ai-boom-sustainability-rise/13036010"
-    },
-    {
-     "t": "TradingKey",
-     "u": "https://www.tradingkey.com/analysis/stocks/more/262357461-japan-south-korea-stocks-kospi-nikkei-softbank-sk-hynix-samsung-kioxia-tradingkey"
-    }
-   ]
-  },
-  {
-   "activo": "Taiex (Taiwán)",
-   "cambio": "−2,16 %",
-   "por_que": "Mismo motivo: ==TSMC y la cadena de suministro de chips== dependen de clientes como Nvidia, cuyas ventas a China quedan más limitadas.",
-   "fuentes": [
-    {
-     "t": "AP vía Washington Times",
-     "u": "https://www.washingtontimes.com/news/2026/dec/22/drops-nvidia-chip-stocks-threaten-wall-streets-four-day-winning/"
-    }
-   ]
-  },
-  {
-   "activo": "MSCI Emergentes (ETF EEM)",
-   "cambio": "−1,48 %",
-   "por_que": "==Taiwán y Corea son casi un tercio del índice==; Brasil (−0,9 %) e India (−0,7 %) tampoco ayudaron.",
-   "fuentes": []
-  },
-  {
-   "activo": "Russell 2000 / S&P 500",
-   "cambio": "−0,70 % / −0,42 %",
-   "por_que": "El S&P cae menos que el Nasdaq porque ==la energía (Exxon) subió con el petróleo==. Las pequeñas sufren con ==el 10 años en el 5 %==: se financian con deuda y los tipos altos les pesan más.",
-   "fuentes": [
-    {
-     "t": "AP vía Washington Times",
-     "u": "https://www.washingtontimes.com/news/2026/dec/22/drops-nvidia-chip-stocks-threaten-wall-streets-four-day-winning/"
-    }
-   ]
-  },
-  {
-   "activo": "Oro / plata",
-   "cambio": "−0,60 % / −0,60 %",
-   "por_que": "==Con el 10 años de EE. UU. por encima del 5 %, el oro (que no paga intereses) pierde atractivo==. La subida del petróleo no bastó para atraer compras de refugio.",
-   "fuentes": [
-    {
-     "t": "FX Leaders",
-     "u": "https://www.fxleaders.com/news/2026/12/22/gold-price-forecast-xauusd-treasury-yields-pce-inflation/"
-    }
-   ]
-  },
-  {
-   "activo": "Trigo",
-   "cambio": "−1,57 %",
-   "por_que": "Sin noticia concreta: ==recogida de beneficios== en una semana de poco volumen.",
-   "fuentes": []
-  },
-  {
-   "activo": "Nikkei 225 (Japón)",
-   "cambio": "−0,64 %",
-   "por_que": "Contagio de los chips (Kioxia, SoftBank); cae menos que Corea y Taiwán porque su índice está más diversificado.",
-   "fuentes": [
-    {
-     "t": "TradingKey",
-     "u": "https://www.tradingkey.com/analysis/stocks/more/262357461-japan-south-korea-stocks-kospi-nikkei-softbank-sk-hynix-samsung-kioxia-tradingkey"
-    }
-   ]
-  }
- ],
- "drivers": [
-  {
-   "tema": "Ley de control de exportación de chips a China",
-   "texto": "El Congreso de EE. UU. aprobó una ley para ==impedir que los chips más avanzados lleguen a China==, y obligaría a los aliados a limitar la venta de maquinaria para fabricarlos. Esto ==reduce las ventas futuras de Nvidia, AMD, Marvell, ASML o SK Hynix==. Por eso cayeron los chips en EE. UU., Asia y Europa a la vez. Pasa ahora a la firma del presidente.",
-   "fuentes": [
-    {
-     "t": "CNBC",
-     "u": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html"
-    },
-    {
-     "t": "The Standard / Reuters",
-     "u": "https://thestandard.com.hk/finance/article/352129/SP-500-Nasdaq-end-lower-on-chip-export-curbs-Nvidia-downgrade"
-    },
-    {
-     "t": "Korea JoongAng Daily",
-     "u": "https://www.koreajoongangdaily.com/business/kospi-slides-over-2-as-concerns-over-ai-boom-sustainability-rise/13036010"
-    }
-   ]
-  },
-  {
-   "tema": "Rebaja de calificación de Nvidia",
-   "texto": "S&P Global la bajó un escalón, ==de AA a AA−, con perspectiva negativa==: cita ==debilidades en el control interno== e investigaciones federales y estatales sobre exportaciones y conducta de la dirección. No complica su financiación hoy, pero nuevas rebajas encarecerían su deuda y ==añaden incertidumbre a la mayor empresa del índice==.",
-   "fuentes": [
-    {
-     "t": "CNBC",
-     "u": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html"
-    },
-    {
-     "t": "The Standard",
-     "u": "https://thestandard.com.hk/finance/article/352129/SP-500-Nasdaq-end-lower-on-chip-export-curbs-Nvidia-downgrade"
-    }
-   ]
-  },
-  {
-   "tema": "Tensión en el Golfo Pérsico",
-   "texto": "Ataques de los hutíes contra instalaciones saudíes y de Irán contra petroleros cerca de Ormuz. ==Más riesgo de cortes de crudo y GNL== → sube el petróleo y el gas, y con ellos ==la inflación esperada==, lo que impide que bajen los tipos. Lo frena la expectativa de exceso de oferta en 2027.",
-   "fuentes": [
-    {
-     "t": "investingLive",
-     "u": "https://investinglive.com/commodities/oil-prices-jump-as-houthis-attack-saudi-energy-and-iran-renews-shipping-attacks/"
-    },
-    {
-     "t": "EnergyNow",
-     "u": "https://energynow.com/2026/12/oil-prices-climb-as-renewed-middle-east-shipping-attacks-raise-supply-concerns/"
-    }
-   ]
-  },
-  {
-   "tema": "Rotación hacia Europa: bancos y defensa",
-   "texto": "Los índices europeos tienen ==poca tecnología y mucho banco==; con tipos altos, los bancos ganan más por la diferencia entre lo que cobran y pagan. La defensa sigue al alza. Por eso Europa subió mientras el Nasdaq caía.",
-   "fuentes": [
-    {
-     "t": "Reuters vía WMBD",
-     "u": "https://wmbdradio.com/2026/12/22/european-shares-rise-as-banks-defence-stocks-gain-tech-lags/"
-    },
-    {
-     "t": "investingLive",
-     "u": "https://investinglive.com/stocks/european-stocks-close-higher-as-ai-and-chip-stocks-move-lower-in-the-us"
-    }
-   ]
-  }
- ],
- "tipos": {
-  "texto": "En EE. UU., ==los tipos apenas se movieron==: el 5 años, plano (4,85 %); ==el 10 años, +0,1 pb (5,01 %)== y el 30 años +1 pb (5,41 %). El 2 años aún no tiene el dato de hoy en FRED (el lunes cerró en el 4,86 %, +5 pb); según la prensa estaría hoy en torno al 4,84 %. Dos fuerzas se anularon: ==la caída de la tecnología empujó a comprar algo de bono como refugio== (baja la TIR), pero ==el petróleo al alza eleva la inflación esperada== (la sube). Por encima de todo, ==el mercado espera el PCE de mañana== (se espera un 3,7 % interanual) y sigue apostando por nuevas subidas de la Reserva Federal (Fed) en 2027; por eso nadie se arriesga a mover posiciones.\n\nEn la zona euro, el último dato del Banco Central Europeo (BCE) es todavía el del viernes (AAA 10 años 3,24 %). Según la prensa, ==las TIR europeas subieron ligeramente== hoy: con las bolsas al alza no hubo demanda de refugio y ==el gas más caro== empuja la inflación esperada, justo cuando el mercado da opciones a otra subida del BCE en marzo. No hubo movimientos destacados en los diferenciales de Francia, Italia y España.",
-  "puntos": [
-   {
-    "bono": "EE. UU. 2 años",
-    "cambio": "≈ −2 pb (≈ 4,84 %, según la prensa; FRED: 4,86 % el lunes)",
-    "por_que": "Lo fija la Fed: ==sigue descontando subidas en 2027==. Ligera bajada por la caída de la tecnología; espera el PCE.",
-    "fuentes": [
-     {
-      "t": "MLQ",
-      "u": "https://mlq.ai/news/10-year-us-treasury-yield-retakes-5-ahead-of-pce-inflation-report/"
-     }
-    ]
-   },
-   {
-    "bono": "EE. UU. 10 años",
-    "cambio": "+0,1 pb (5,01 %)",
-    "por_que": "==Refugio por la caída de los chips contra petróleo al alza==: se compensan. Sigue en máximos por la inflación y la ==prima por plazo== (lo que se exige por prestar a largo con mucha deuda pública).",
-    "fuentes": [
-     {
-      "t": "MLQ",
-      "u": "https://mlq.ai/news/10-year-us-treasury-yield-retakes-5-ahead-of-pce-inflation-report/"
-     },
-     {
-      "t": "MarketScreener",
-      "u": "https://www.marketscreener.com/news/u-s-treasury-yields-little-changed-eurozone-bond-yields-edge-higher-ce7850d3de8bf326"
-     }
-    ]
-   },
-   {
-    "bono": "EE. UU. 30 años",
-    "cambio": "+1,1 pb (5,41 %)",
-    "por_que": "El tramo largo nota más ==la inflación esperada del petróleo== y el déficit.",
-    "fuentes": []
-   },
-   {
-    "bono": "Zona euro AAA 10 años (≈ Bund)",
-    "cambio": "ligera subida según la prensa (BCE: 3,24 % el viernes)",
-    "por_que": "Sin refugio (bolsas europeas al alza) y ==gas más caro== → más inflación esperada; el mercado mantiene opciones de otra subida del BCE.",
-    "fuentes": [
-     {
-      "t": "MarketScreener",
-      "u": "https://www.marketscreener.com/news/u-s-treasury-yields-little-changed-eurozone-bond-yields-edge-higher-ce7850d3de8bf326"
-     }
-    ]
-   },
-   {
-    "bono": "Diferencial high yield EE. UU.",
-    "cambio": "−8 pb (3,57 %, dato del lunes)",
-    "por_que": "El último dato es del lunes, con las bolsas al alza: ==menos miedo a impagos==. El de hoy, con la caída tecnológica, llegará mañana.",
-    "fuentes": []
-   }
+  "periodo": "diario",
+  "clave": "2026-12-22",
+  "fase": "completo",
+  "titulo": "La ley de chips contra China corta la racha del Nasdaq; Europa sube con bancos y defensa",
+  "resumen": "Se acaba la racha de cuatro días al alza en Wall Street. ==El Congreso de EE. UU. aprobó una ley que endurece las exportaciones de chips avanzados a China==, y además ==S&P Global rebajó la calificación crediticia de Nvidia de AA a AA−== por fallos de supervisión de la dirección e investigaciones sobre exportaciones. Resultado: ==Nasdaq 100 −1,3 %==, S&P 500 −0,4 % y Dow Jones plano (−0,04 %). El mecanismo es directo: si se vende menos a China, ==bajan las ventas esperadas de los fabricantes de chips== y de sus proveedores de maquinaria; Marvell, AMD, Nvidia y Broadcom cayeron entre un 4 % y un 9 % en algún momento de la sesión. Las pequeñas (Russell 2000) cedieron un 0,7 %.\n\n==Asia sufrió más, porque es donde se fabrican los chips==: Kospi (Corea) −2,5 % con SK Hynix −5,2 % y Samsung −3,6 %, y ==12 sesiones seguidas de ventas de extranjeros==; Taiex (Taiwán) −2,2 %; Nikkei (Japón) −0,6 %. Los emergentes (ETF EEM) bajaron un 1,5 % por el peso de Taiwán y Corea. Hong Kong (+0,4 %) fue la excepción.\n\n==Europa, con poca tecnología en sus índices, subió por cuarto día==: Stoxx 600 +0,5 %, DAX +0,6 %, CAC +0,6 %, ==Ibex 35 +0,8 % (19.300 puntos)== y SMI +0,8 %. ==Tiraron los bancos y la defensa==; los chips europeos (STMicroelectronics, ASML, Aixtron, BE Semiconductor) cayeron un 3–4 % por la misma ley. Por el lado de las materias primas, ==el petróleo WTI subió un 3,1 % (84,5 $)== y el Brent un 0,9 % (91,4 $) tras los ataques de los hutíes contra instalaciones saudíes y de Irán contra petroleros cerca de Ormuz.\n\nEn renta fija, ==el 10 años de EE. UU. se mantiene en el 5,01 %== antes del dato de inflación PCE de mañana. El oro bajó un 0,6 % (con tipos tan altos, no dar intereses le pesa) y el bitcoin subió un 6,7 % (≈ 48.000 $) tras publicar Anthropic unas notas de investigación sobre criptografía resistente a ordenadores cuánticos.",
+  "claves": [
+    "==La ley de control de exportación de chips a China== frenó la racha alcista: Nasdaq 100 −1,3 %.",
+    "==S&P rebaja a Nvidia a AA−== con perspectiva negativa: gobierno corporativo e investigaciones por exportaciones.",
+    "Asia, la más castigada: ==Kospi −2,5 % y Taiex −2,2 %==; los extranjeros siguen vendiendo Corea.",
+    "Europa sube por cuarto día con ==bancos y defensa==; Ibex 35 +0,8 % hasta los 19.300 puntos.",
+    "==Petróleo WTI +3,1 %== por ataques en el Golfo Pérsico; gas europeo TTF +2 %.",
+    "El 10 años de EE. UU. sigue en el 5 % a la espera del ==PCE de mañana=="
   ],
-  "fuentes": [
-   {
-    "t": "MLQ",
-    "u": "https://mlq.ai/news/10-year-us-treasury-yield-retakes-5-ahead-of-pce-inflation-report/"
-   },
-   {
-    "t": "MarketScreener",
-    "u": "https://www.marketscreener.com/news/u-s-treasury-yields-little-changed-eurozone-bond-yields-edge-higher-ce7850d3de8bf326"
-   }
-  ]
- },
- "fondos": {
-  "texto": "",
-  "suben": [],
-  "bajan": []
- },
- "agenda": [
-  {
-   "fecha": "2026-12-23",
-   "evento": "Inflación PCE de noviembre en EE. UU. (se espera 3,7 % interanual)",
-   "por_que_importa": "Es la inflación que más mira la Fed: ==un dato alto reforzaría las subidas de 2027== y empujaría el 10 años por encima del 5 %."
+  "suben": [
+    {
+      "activo": "Bitcoin",
+      "cambio": "+6,7 % (≈ 47.980 $)",
+      "por_que": "==Anthropic publicó notas sobre criptografía poscuántica== (resistente a ordenadores cuánticos) para Bitcoin y Zcash. Rebaja el temor a que la computación cuántica rompa sus claves; además, ==cierre de posiciones bajistas== en un mercado muy castigado este trimestre.",
+      "fuentes": [
+        {
+          "t": "The Block",
+          "u": "https://www.theblock.co/news/ecosystems/2026-12-22-zcash-surges-25-bitcoin-edges-higher-after-anthropic-publishes-post-quantum-research-notes-456611"
+        }
+      ]
+    },
+    {
+      "activo": "Petróleo WTI / Brent",
+      "cambio": "+3,1 % / +0,9 %",
+      "por_que": "==Ataques hutíes a instalaciones de Saudi Aramco y de Irán a petroleros cerca de Ormuz==: más riesgo de cortes de suministro en un mercado con poco volumen navideño. El WTI sube más porque cambió de contrato de referencia (el de enero venció el lunes).",
+      "fuentes": [
+        {
+          "t": "investingLive",
+          "u": "https://investinglive.com/commodities/oil-prices-jump-as-houthis-attack-saudi-energy-and-iran-renews-shipping-attacks/"
+        },
+        {
+          "t": "EnergyNow",
+          "u": "https://energynow.com/2026/12/oil-prices-climb-as-renewed-middle-east-shipping-attacks-raise-supply-concerns/"
+        }
+      ]
+    },
+    {
+      "activo": "Gas natural europeo (TTF)",
+      "cambio": "+2,0 % (69,8 €/MWh)",
+      "por_que": "Contagio del petróleo: ==el Golfo Pérsico también exporta gas natural licuado (GNL)== y Europa depende de él en invierno.",
+      "fuentes": [
+        {
+          "t": "investingLive",
+          "u": "https://investinglive.com/commodities/oil-prices-jump-as-houthis-attack-saudi-energy-and-iran-renews-shipping-attacks/"
+        }
+      ]
+    },
+    {
+      "activo": "Ibex 35",
+      "cambio": "+0,84 % (19.300 puntos)",
+      "por_que": "==Mejor que el resto de Europa por su peso en bancos== y su casi nula exposición a chips. Cuarta subida seguida en una semana de poco volumen; IAG, Cellnex y Técnicas Reunidas, entre los pocos que bajaron.",
+      "fuentes": [
+        {
+          "t": "Bolsamania",
+          "u": "https://www.bolsamania.com/noticias/mercados-ultima-hora/el-ibex-35-cierra-con-subidas-del-084-hasta-1930010-puntos--24495685.html"
+        }
+      ]
+    },
+    {
+      "activo": "SMI (Suiza) / DAX",
+      "cambio": "+0,78 % / +0,59 %",
+      "por_que": "Sin chips de peso en el índice, Suiza tiró de sus valores defensivos. En Alemania ==subieron bancos y defensa (Renk +2,3 %)==, compensando a Aixtron.",
+      "fuentes": [
+        {
+          "t": "Reuters vía WMBD",
+          "u": "https://wmbdradio.com/2026/12/22/european-shares-rise-as-banks-defence-stocks-gain-tech-lags/"
+        }
+      ]
+    },
+    {
+      "activo": "Cobre",
+      "cambio": "+1,2 %",
+      "por_que": "Sin noticia concreta; acompaña la mejora de Hong Kong y el mejor tono de la industria europea. No reacciona a la ley de chips porque esta no limita la demanda de cobre.",
+      "fuentes": []
+    },
+    {
+      "activo": "VIX (volatilidad S&P 500)",
+      "cambio": "+2,1 % (17,4)",
+      "por_que": "Sube el precio de cubrirse ante caídas al romperse la racha alcista, pero ==sigue en niveles moderados (por debajo de 20)==.",
+      "fuentes": []
+    }
+  ],
+  "bajan": [
+    {
+      "activo": "Nasdaq 100",
+      "cambio": "−1,33 %",
+      "por_que": "==La ley de exportación a China y la rebaja de Nvidia== golpean a los chips, que pesan mucho en el índice. Analistas lo ven más como golpe de confianza que como un freno real a la inversión en inteligencia artificial (IA).",
+      "fuentes": [
+        {
+          "t": "The Standard / Reuters",
+          "u": "https://thestandard.com.hk/finance/article/352129/SP-500-Nasdaq-end-lower-on-chip-export-curbs-Nvidia-downgrade"
+        },
+        {
+          "t": "CNBC",
+          "u": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html"
+        },
+        {
+          "t": "Motley Fool",
+          "u": "https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-midday-dec-22-nvidia-drops-4-marvell-plunges-9-as-new-china-chip-restrictions-rattle-wall-street/"
+        }
+      ]
+    },
+    {
+      "activo": "Kospi (Corea)",
+      "cambio": "−2,47 %",
+      "por_que": "==SK Hynix −5,2 % y Samsung −3,6 %==: la ley obligaría a los aliados de EE. UU. a limitar ventas a China. Los extranjeros vendieron 1,1 billones de wones, ==12.ª sesión seguida de ventas==, también por el 10 años de EE. UU. por encima del 5 %.",
+      "fuentes": [
+        {
+          "t": "Korea JoongAng Daily",
+          "u": "https://www.koreajoongangdaily.com/business/kospi-slides-over-2-as-concerns-over-ai-boom-sustainability-rise/13036010"
+        },
+        {
+          "t": "TradingKey",
+          "u": "https://www.tradingkey.com/analysis/stocks/more/262357461-japan-south-korea-stocks-kospi-nikkei-softbank-sk-hynix-samsung-kioxia-tradingkey"
+        }
+      ]
+    },
+    {
+      "activo": "Taiex (Taiwán)",
+      "cambio": "−2,16 %",
+      "por_que": "Mismo motivo: ==TSMC y la cadena de suministro de chips== dependen de clientes como Nvidia, cuyas ventas a China quedan más limitadas.",
+      "fuentes": [
+        {
+          "t": "AP vía Washington Times",
+          "u": "https://www.washingtontimes.com/news/2026/dec/22/drops-nvidia-chip-stocks-threaten-wall-streets-four-day-winning/"
+        }
+      ]
+    },
+    {
+      "activo": "MSCI Emergentes (ETF EEM)",
+      "cambio": "−1,48 %",
+      "por_que": "==Taiwán y Corea son casi un tercio del índice==; Brasil (−0,9 %) e India (−0,7 %) tampoco ayudaron.",
+      "fuentes": []
+    },
+    {
+      "activo": "Russell 2000 / S&P 500",
+      "cambio": "−0,70 % / −0,42 %",
+      "por_que": "El S&P cae menos que el Nasdaq porque ==la energía (Exxon) subió con el petróleo==. Las pequeñas sufren con ==el 10 años en el 5 %==: se financian con deuda y los tipos altos les pesan más.",
+      "fuentes": [
+        {
+          "t": "AP vía Washington Times",
+          "u": "https://www.washingtontimes.com/news/2026/dec/22/drops-nvidia-chip-stocks-threaten-wall-streets-four-day-winning/"
+        }
+      ]
+    },
+    {
+      "activo": "Oro / plata",
+      "cambio": "−0,60 % / −0,60 %",
+      "por_que": "==Con el 10 años de EE. UU. por encima del 5 %, el oro (que no paga intereses) pierde atractivo==. La subida del petróleo no bastó para atraer compras de refugio.",
+      "fuentes": [
+        {
+          "t": "FX Leaders",
+          "u": "https://www.fxleaders.com/news/2026/12/22/gold-price-forecast-xauusd-treasury-yields-pce-inflation/"
+        }
+      ]
+    },
+    {
+      "activo": "Trigo",
+      "cambio": "−1,57 %",
+      "por_que": "Sin noticia concreta: ==recogida de beneficios== en una semana de poco volumen.",
+      "fuentes": []
+    },
+    {
+      "activo": "Nikkei 225 (Japón)",
+      "cambio": "−0,64 %",
+      "por_que": "Contagio de los chips (Kioxia, SoftBank); cae menos que Corea y Taiwán porque su índice está más diversificado.",
+      "fuentes": [
+        {
+          "t": "TradingKey",
+          "u": "https://www.tradingkey.com/analysis/stocks/more/262357461-japan-south-korea-stocks-kospi-nikkei-softbank-sk-hynix-samsung-kioxia-tradingkey"
+        }
+      ]
+    }
+  ],
+  "drivers": [
+    {
+      "tema": "Ley de control de exportación de chips a China",
+      "texto": "El Congreso de EE. UU. aprobó una ley para ==impedir que los chips más avanzados lleguen a China==, y obligaría a los aliados a limitar la venta de maquinaria para fabricarlos. Esto ==reduce las ventas futuras de Nvidia, AMD, Marvell, ASML o SK Hynix==. Por eso cayeron los chips en EE. UU., Asia y Europa a la vez. Pasa ahora a la firma del presidente.",
+      "fuentes": [
+        {
+          "t": "CNBC",
+          "u": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html"
+        },
+        {
+          "t": "The Standard / Reuters",
+          "u": "https://thestandard.com.hk/finance/article/352129/SP-500-Nasdaq-end-lower-on-chip-export-curbs-Nvidia-downgrade"
+        },
+        {
+          "t": "Korea JoongAng Daily",
+          "u": "https://www.koreajoongangdaily.com/business/kospi-slides-over-2-as-concerns-over-ai-boom-sustainability-rise/13036010"
+        }
+      ]
+    },
+    {
+      "tema": "Rebaja de calificación de Nvidia",
+      "texto": "S&P Global la bajó un escalón, ==de AA a AA−, con perspectiva negativa==: cita ==debilidades en el control interno== e investigaciones federales y estatales sobre exportaciones y conducta de la dirección. No complica su financiación hoy, pero nuevas rebajas encarecerían su deuda y ==añaden incertidumbre a la mayor empresa del índice==.",
+      "fuentes": [
+        {
+          "t": "CNBC",
+          "u": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html"
+        },
+        {
+          "t": "The Standard",
+          "u": "https://thestandard.com.hk/finance/article/352129/SP-500-Nasdaq-end-lower-on-chip-export-curbs-Nvidia-downgrade"
+        }
+      ]
+    },
+    {
+      "tema": "Tensión en el Golfo Pérsico",
+      "texto": "Ataques de los hutíes contra instalaciones saudíes y de Irán contra petroleros cerca de Ormuz. ==Más riesgo de cortes de crudo y GNL== → sube el petróleo y el gas, y con ellos ==la inflación esperada==, lo que impide que bajen los tipos. Lo frena la expectativa de exceso de oferta en 2027.",
+      "fuentes": [
+        {
+          "t": "investingLive",
+          "u": "https://investinglive.com/commodities/oil-prices-jump-as-houthis-attack-saudi-energy-and-iran-renews-shipping-attacks/"
+        },
+        {
+          "t": "EnergyNow",
+          "u": "https://energynow.com/2026/12/oil-prices-climb-as-renewed-middle-east-shipping-attacks-raise-supply-concerns/"
+        }
+      ]
+    },
+    {
+      "tema": "Rotación hacia Europa: bancos y defensa",
+      "texto": "Los índices europeos tienen ==poca tecnología y mucho banco==; con tipos altos, los bancos ganan más por la diferencia entre lo que cobran y pagan. La defensa sigue al alza. Por eso Europa subió mientras el Nasdaq caía.",
+      "fuentes": [
+        {
+          "t": "Reuters vía WMBD",
+          "u": "https://wmbdradio.com/2026/12/22/european-shares-rise-as-banks-defence-stocks-gain-tech-lags/"
+        },
+        {
+          "t": "investingLive",
+          "u": "https://investinglive.com/stocks/european-stocks-close-higher-as-ai-and-chip-stocks-move-lower-in-the-us"
+        }
+      ]
+    }
+  ],
+  "tipos": {
+    "texto": "En EE. UU., ==los tipos apenas se movieron==: el 5 años, plano (4,85 %); ==el 10 años, +0,1 pb (5,01 %)== y el 30 años +1 pb (5,41 %). El 2 años aún no tiene el dato de hoy en FRED (el lunes cerró en el 4,86 %, +5 pb); según la prensa estaría hoy en torno al 4,84 %. Dos fuerzas se anularon: ==la caída de la tecnología empujó a comprar algo de bono como refugio== (baja la TIR), pero ==el petróleo al alza eleva la inflación esperada== (la sube). Por encima de todo, ==el mercado espera el PCE de mañana== (se espera un 3,7 % interanual) y sigue apostando por nuevas subidas de la Reserva Federal (Fed) en 2027; por eso nadie se arriesga a mover posiciones.\n\nEn la zona euro, el último dato del Banco Central Europeo (BCE) es todavía el del viernes (AAA 10 años 3,24 %). Según la prensa, ==las TIR europeas subieron ligeramente== hoy: con las bolsas al alza no hubo demanda de refugio y ==el gas más caro== empuja la inflación esperada, justo cuando el mercado da opciones a otra subida del BCE en marzo. No hubo movimientos destacados en los diferenciales de Francia, Italia y España.",
+    "puntos": [
+      {
+        "bono": "EE. UU. 2 años",
+        "cambio": "≈ −2 pb (≈ 4,84 %, según la prensa; FRED: 4,86 % el lunes)",
+        "por_que": "Lo fija la Fed: ==sigue descontando subidas en 2027==. Ligera bajada por la caída de la tecnología; espera el PCE.",
+        "fuentes": [
+          {
+            "t": "MLQ",
+            "u": "https://mlq.ai/news/10-year-us-treasury-yield-retakes-5-ahead-of-pce-inflation-report/"
+          }
+        ]
+      },
+      {
+        "bono": "EE. UU. 10 años",
+        "cambio": "+0,1 pb (5,01 %)",
+        "por_que": "==Refugio por la caída de los chips contra petróleo al alza==: se compensan. Sigue en máximos por la inflación y la ==prima por plazo== (lo que se exige por prestar a largo con mucha deuda pública).",
+        "fuentes": [
+          {
+            "t": "MLQ",
+            "u": "https://mlq.ai/news/10-year-us-treasury-yield-retakes-5-ahead-of-pce-inflation-report/"
+          },
+          {
+            "t": "MarketScreener",
+            "u": "https://www.marketscreener.com/news/u-s-treasury-yields-little-changed-eurozone-bond-yields-edge-higher-ce7850d3de8bf326"
+          }
+        ]
+      },
+      {
+        "bono": "EE. UU. 30 años",
+        "cambio": "+1,1 pb (5,41 %)",
+        "por_que": "El tramo largo nota más ==la inflación esperada del petróleo== y el déficit.",
+        "fuentes": []
+      },
+      {
+        "bono": "Zona euro AAA 10 años (≈ Bund)",
+        "cambio": "ligera subida según la prensa (BCE: 3,24 % el viernes)",
+        "por_que": "Sin refugio (bolsas europeas al alza) y ==gas más caro== → más inflación esperada; el mercado mantiene opciones de otra subida del BCE.",
+        "fuentes": [
+          {
+            "t": "MarketScreener",
+            "u": "https://www.marketscreener.com/news/u-s-treasury-yields-little-changed-eurozone-bond-yields-edge-higher-ce7850d3de8bf326"
+          }
+        ]
+      },
+      {
+        "bono": "Diferencial high yield EE. UU.",
+        "cambio": "−8 pb (3,57 %, dato del lunes)",
+        "por_que": "El último dato es del lunes, con las bolsas al alza: ==menos miedo a impagos==. El de hoy, con la caída tecnológica, llegará mañana.",
+        "fuentes": []
+      }
+    ],
+    "fuentes": [
+      {
+        "t": "MLQ",
+        "u": "https://mlq.ai/news/10-year-us-treasury-yield-retakes-5-ahead-of-pce-inflation-report/"
+      },
+      {
+        "t": "MarketScreener",
+        "u": "https://www.marketscreener.com/news/u-s-treasury-yields-little-changed-eurozone-bond-yields-edge-higher-ce7850d3de8bf326"
+      }
+    ]
   },
-  {
-   "fecha": "2026-12-23",
-   "evento": "Entran en vigor los nuevos tipos del BCE (depósito al 2,75 %)",
-   "por_que_importa": "Mejora la remuneración de ==fondos monetarios== y depósitos; encarece las hipotecas variables."
+  "fondos": {
+    "texto": "Día partido en dos para los fondos, con una ==mediana casi plana en renta variable (−0,13 %)== y la renta fija sin cambios (0,0 %). Arriba, ==energía, infraestructuras de oleoductos y dividendo europeo==, empujados por el ==petróleo WTI (+3,1 %)== tras los ataques en el Golfo y por los bancos y petroleras que lideraron Europa. Abajo, ==todo lo expuesto a chips asiáticos e inteligencia artificial (IA)==: la nueva ley de EE. UU. contra la exportación de chips a China golpeó a Corea (Kospi −2,5 %) y Taiwán (Taiex −2,2 %), donde están SK Hynix, Samsung y TSMC (Taiwan Semiconductor Manufacturing Company). Los fondos que más bajan pierden entre un 3 % y un 3,8 %, ==más que los índices==, porque concentran justo los valores castigados.\n\nEl ==efecto divisa fue pequeño==: el euro apenas cedió un 0,16 % frente al dólar (1,069), así que las clases en dólares no cambian la lectura. Sí se nota en la corona noruega, que se apreció con el crudo: el Nordea Norwegian Equity gana un 1,25 % en euros frente a un 0,83 % en coronas. ==Ojo a tres datos raros==: el DWS Artificial Intelligence y dos fondos emergentes (Raiffeisen y DWS Global Emerging) salen al alza un día de caídas en tecnología y en Asia, ==muy probablemente porque su valor liquidativo (VL) va un día retrasado== y recoge las subidas del lunes.",
+    "suben": [
+      {
+        "isin": "LU1046545502",
+        "por_que": "==El más beneficiado por el petróleo (+3,1 % el WTI)==. Es 99 % energía y 85 % Norteamérica: ExxonMobil (10 %), Chevron (9 %) y una gran parte en oleoductos y gas (Williams, Targa, Enbridge, Kinder Morgan, Cheniere). Si el crudo sube por miedo a cortes de suministro en Ormuz, ==suben los beneficios esperados de las productoras==."
+      },
+      {
+        "isin": "LU0171301533",
+        "por_que": "Petroleras grandes de ambos lados del Atlántico: ExxonMobil, Chevron, Shell y TotalEnergies casi al 10 % cada una. ==Mismo driver: los ataques en el Golfo encarecieron el crudo==. Sube algo menos que el de Goldman porque el Brent, más ligado a Europa, solo ganó un 0,9 %."
+      },
+      {
+        "isin": "DE0008474149",
+        "por_que": "==Dato raro==: gana un 1,7 % en un día en que el Nasdaq 100 cayó un 1,3 % y su cartera es casi un 70 % tecnología. Lo más probable es que ==su VL vaya con un día de desfase== y recoja el buen lunes de la tecnología y de Asia; la caída del martes debería verse en el VL siguiente."
+      },
+      {
+        "isin": "AT0000745872",
+        "por_que": "==Dato raro, como el DWS Global Emerging (+1,6 %)==: los emergentes cayeron el martes (ETF EEM −1,5 %, Kospi −2,5 %, Taiex −2,2 %). La subida cuadra con el ==lunes, cuando Asia subió con fuerza== (Taiwán +2,8 %, Corea +2,6 %), así que probablemente es un VL con un día de retraso."
+      },
+      {
+        "isin": "LU0374901568",
+        "por_que": "Energía global con más Europa y servicios petroleros: Shell, ExxonMobil, Galp, Chevron, SLB, Eni, Baker Hughes y Halliburton. ==El crudo al alza anima también a las de servicios==, que cobran más cuando las petroleras invierten más. Sube menos que los fondos de EE. UU. porque el Brent subió menos que el WTI."
+      },
+      {
+        "isin": "LU1278917452",
+        "por_que": "Fondo de valor que reparte un tercio en energía (EOG, Marathon Petroleum, Devon, Halliburton, Phillips 66), un tercio en salud (Regeneron, Viatris, Astellas) y un tercio en consumo básico (Constellation Brands, Kimberly-Clark, Molson Coors). ==Sin tecnología, se libró de la ley de chips== y se apuntó el alza del petróleo."
+      },
+      {
+        "isin": "LU0329760770",
+        "por_que": "==Infraestructuras con mucho oleoducto==: Williams, Targa, TC Energy y Enbridge suman más del 20 %, y cobran por el volumen de gas y crudo que transportan, que se valora más con precios altos. El resto son eléctricas y torres de telecomunicaciones (National Grid, American Tower), refugio en un día de ventas en tecnología."
+      },
+      {
+        "isin": "LU0414045582",
+        "por_que": "==Retrata la subida de Europa por bancos y petroleras==: TotalEnergies y Shell en cabeza, y bancos como Nordea, Lloyds, KBC e Intesa Sanpaolo. Cartera 100 % europea y sin chips, justo el lado bueno del día (Stoxx 600 +0,5 %)."
+      }
+    ],
+    "bajan": [
+      {
+        "isin": "LU2484078832",
+        "por_que": "==El más castigado: es la cesta exacta de la ley de chips==. TSMC (9,6 %), Nvidia (7,8 %), SK Hynix (5,7 %), AMD, Broadcom, Micron, Lam Research y Marvell. Suma la caída de los chips de EE. UU. (Nvidia, además, con ==la rebaja de calificación de S&P Global==) y la de los asiáticos."
+      },
+      {
+        "isin": "LU0270816068",
+        "por_que": "Bolsa de Taiwán, con TSMC (10 %), ASE, MediaTek, Hon Hai y Delta Electronics: ==la cadena de suministro de chips y servidores para IA==. Cae más que el Taiex (−2,2 %) por el peso de la tecnología (74 %). Clase en dólares, pero ==el efecto divisa es mínimo== (euro −0,16 % frente al dólar)."
+      },
+      {
+        "isin": "LU0273689215",
+        "por_que": "Gran China (China, Hong Kong y Taiwán). Aunque Hong Kong subió (+0,4 %), ==la parte de Taiwán y de tecnología china pesa más==: la ley de EE. UU. complica a los fabricantes chinos de chips y a sus proveedores. Sin cartera detallada en nuestros datos; la caída del 3,5 % apunta a mucho peso en semiconductores."
+      },
+      {
+        "isin": "LU0336299580",
+        "por_que": "==80 % tecnología asiática==: Samsung (10,6 %), TSMC (10 %), SK Hynix (6,6 %) y dos fabricantes chinos de maquinaria de chips (AMEC y NAURA), ==los más expuestos a las restricciones de exportación==. Corea y Taiwán, los dos mercados que más cayeron, son el grueso de la cartera."
+      },
+      {
+        "isin": "LU1861216510",
+        "por_que": "Tecnología de nueva generación, casi 90 % tecnológica y con cobertura de divisa (no le afecta el dólar). Lumentum, Nvidia, Micron, SanDisk y Asia Vital Components: ==memoria, óptica y refrigeración para centros de datos de IA==, el segmento que más vendieron los inversores tras la ley de chips."
+      },
+      {
+        "isin": "LU1381420600",
+        "por_que": "==Pese a su nombre (consumo asiático), su cartera es casi igual a la del Mirae Sector Leader==: Samsung, TSMC, SK Hynix, AMEC, Aspeed y MediaTek, con un 79 % en tecnología. Por eso cae casi lo mismo (−3,3 %); el consumo apenas pesa."
+      },
+      {
+        "isin": "LU0301637293",
+        "por_que": "Bolsa de Corea, con SK Hynix (10,6 %), SK Square (dueña de buena parte de SK Hynix), Samsung y Samsung Electro-Mechanics. El Kospi cayó un 2,5 % con ==SK Hynix −5,2 % y Samsung −3,6 %== y ==12 sesiones seguidas de ventas de extranjeros==; el fondo cae más (−3,0 %) por concentrar los chips."
+      },
+      {
+        "isin": "LU0688698975",
+        "por_que": "Emergentes con ==posiciones apalancadas mediante derivados==: CFD (contratos por diferencias) sobre Samsung y TSMC, futuros del índice de Taiwán y SK Hynix entre sus mayores posiciones. ==Al amplificar la exposición a los chips asiáticos==, cae un 2,9 %, el doble que el ETF EEM (−1,5 %)."
+      }
+    ],
+    "por_clase": [
+      {
+        "clase": "Renta variable",
+        "texto": "Mediana −0,13 % (689 fondos): ==energía y valor europeo arriba, tecnología asiática abajo==; la dispersión entre extremos fue de casi 6 puntos."
+      },
+      {
+        "clase": "Renta fija",
+        "texto": "Mediana 0,0 % (394 fondos): con ==el 10 años de EE. UU. plano en el 5,01 %== antes del PCE, los fondos de bonos apenas se movieron."
+      },
+      {
+        "clase": "Mixtos",
+        "texto": "Mediana −0,08 %: la caída de la parte de acciones tecnológicas la compensa en parte la energía."
+      }
+    ]
   },
-  {
-   "fecha": "2026-12-23",
-   "evento": "Firma de la ley de exportación de chips por el presidente de EE. UU. (pendiente)",
-   "por_que_importa": "Si se firma rápido y sin cambios, ==puede seguir la presión sobre los fondos de tecnología y de Asia==."
-  },
-  {
-   "fecha": "2026-12-24",
-   "evento": "Nochebuena: Wall Street cierra antes; varias bolsas europeas no abren",
-   "por_que_importa": "Con poco volumen, ==los movimientos pueden exagerarse==."
-  },
-  {
-   "fecha": "2026-12-25",
-   "evento": "Navidad: bolsas cerradas en EE. UU. y Europa",
-   "por_que_importa": "Sin VL (valor liquidativo) en muchos fondos ese día."
-  },
-  {
-   "fecha": "2027-01-27",
-   "evento": "Reunión de la Fed (26–27 de enero)",
-   "por_que_importa": "==El mercado descuenta otra subida==; decidirán los datos de inflación y empleo."
-  }
- ],
- "glosario": [
-  {
-   "sigla": "IA",
-   "def": "Inteligencia artificial."
-  },
-  {
-   "sigla": "S&P Global",
-   "def": "Agencia de calificación crediticia (también publica el índice S&P 500): puntúa la solvencia de empresas y países; AA− está un escalón por debajo de AA."
-  },
-  {
-   "sigla": "Fed",
-   "def": "Reserva Federal, el banco central de EE. UU."
-  },
-  {
-   "sigla": "BCE",
-   "def": "Banco Central Europeo."
-  },
-  {
-   "sigla": "PCE",
-   "def": "Personal Consumption Expenditures: índice de precios del gasto de los consumidores en EE. UU., la medida de inflación preferida por la Fed."
-  },
-  {
-   "sigla": "TIR",
-   "def": "Tasa interna de rentabilidad: lo que rinde un bono si se compra hoy y se mantiene hasta su vencimiento."
-  },
-  {
-   "sigla": "pb",
-   "def": "Punto básico: 0,01 puntos porcentuales."
-  },
-  {
-   "sigla": "AAA",
-   "def": "Máxima calificación crediticia; la curva AAA del BCE agrupa los bonos de los países más solventes de la zona euro (≈ Alemania)."
-  },
-  {
-   "sigla": "FRED",
-   "def": "Federal Reserve Economic Data: base de datos de la Fed de San Luis, de donde salen las TIR de EE. UU. (va con un día de retraso)."
-  },
-  {
-   "sigla": "WTI",
-   "def": "West Texas Intermediate: petróleo de referencia en EE. UU."
-  },
-  {
-   "sigla": "TTF",
-   "def": "Title Transfer Facility: mercado de referencia del gas natural en Europa (Países Bajos)."
-  },
-  {
-   "sigla": "GNL",
-   "def": "Gas natural licuado, transportado por barco."
-  },
-  {
-   "sigla": "VIX",
-   "def": "Volatility Index: volatilidad esperada del S&P 500 a 30 días (el «índice del miedo»)."
-  },
-  {
-   "sigla": "EEM",
-   "def": "iShares MSCI Emerging Markets: fondo cotizado que replica las bolsas emergentes."
-  },
-  {
-   "sigla": "ETF",
-   "def": "Exchange-Traded Fund: fondo cotizado en bolsa."
-  },
-  {
-   "sigla": "VL",
-   "def": "Valor liquidativo: precio diario de una participación de un fondo."
-  }
- ],
- "generado": "2026-12-22T23:20"
+  "agenda": [
+    {
+      "fecha": "2026-12-23",
+      "evento": "Inflación PCE de noviembre en EE. UU. (se espera 3,7 % interanual)",
+      "por_que_importa": "Es la inflación que más mira la Fed: ==un dato alto reforzaría las subidas de 2027== y empujaría el 10 años por encima del 5 %."
+    },
+    {
+      "fecha": "2026-12-23",
+      "evento": "Entran en vigor los nuevos tipos del BCE (depósito al 2,75 %)",
+      "por_que_importa": "Mejora la remuneración de ==fondos monetarios== y depósitos; encarece las hipotecas variables."
+    },
+    {
+      "fecha": "2026-12-23",
+      "evento": "Firma de la ley de exportación de chips por el presidente de EE. UU. (pendiente)",
+      "por_que_importa": "Si se firma rápido y sin cambios, ==puede seguir la presión sobre los fondos de tecnología y de Asia==."
+    },
+    {
+      "fecha": "2026-12-24",
+      "evento": "Nochebuena: Wall Street cierra antes; varias bolsas europeas no abren",
+      "por_que_importa": "Con poco volumen, ==los movimientos pueden exagerarse==."
+    },
+    {
+      "fecha": "2026-12-25",
+      "evento": "Navidad: bolsas cerradas en EE. UU. y Europa",
+      "por_que_importa": "Sin VL (valor liquidativo) en muchos fondos ese día."
+    },
+    {
+      "fecha": "2027-01-27",
+      "evento": "Reunión de la Fed (26–27 de enero)",
+      "por_que_importa": "==El mercado descuenta otra subida==; decidirán los datos de inflación y empleo."
+    }
+  ],
+  "glosario": [
+    {
+      "sigla": "IA",
+      "def": "Inteligencia artificial."
+    },
+    {
+      "sigla": "S&P Global",
+      "def": "Agencia de calificación crediticia (también publica el índice S&P 500): puntúa la solvencia de empresas y países; AA− está un escalón por debajo de AA."
+    },
+    {
+      "sigla": "Fed",
+      "def": "Reserva Federal, el banco central de EE. UU."
+    },
+    {
+      "sigla": "BCE",
+      "def": "Banco Central Europeo."
+    },
+    {
+      "sigla": "PCE",
+      "def": "Personal Consumption Expenditures: índice de precios del gasto de los consumidores en EE. UU., la medida de inflación preferida por la Fed."
+    },
+    {
+      "sigla": "TIR",
+      "def": "Tasa interna de rentabilidad: lo que rinde un bono si se compra hoy y se mantiene hasta su vencimiento."
+    },
+    {
+      "sigla": "pb",
+      "def": "Punto básico: 0,01 puntos porcentuales."
+    },
+    {
+      "sigla": "AAA",
+      "def": "Máxima calificación crediticia; la curva AAA del BCE agrupa los bonos de los países más solventes de la zona euro (≈ Alemania)."
+    },
+    {
+      "sigla": "FRED",
+      "def": "Federal Reserve Economic Data: base de datos de la Fed de San Luis, de donde salen las TIR de EE. UU. (va con un día de retraso)."
+    },
+    {
+      "sigla": "WTI",
+      "def": "West Texas Intermediate: petróleo de referencia en EE. UU."
+    },
+    {
+      "sigla": "TTF",
+      "def": "Title Transfer Facility: mercado de referencia del gas natural en Europa (Países Bajos)."
+    },
+    {
+      "sigla": "GNL",
+      "def": "Gas natural licuado, transportado por barco."
+    },
+    {
+      "sigla": "VIX",
+      "def": "Volatility Index: volatilidad esperada del S&P 500 a 30 días (el «índice del miedo»)."
+    },
+    {
+      "sigla": "EEM",
+      "def": "iShares MSCI Emerging Markets: fondo cotizado que replica las bolsas emergentes."
+    },
+    {
+      "sigla": "ETF",
+      "def": "Exchange-Traded Fund: fondo cotizado en bolsa."
+    },
+    {
+      "sigla": "VL",
+      "def": "Valor liquidativo: precio diario de una participación de un fondo."
+    },
+    {
+      "sigla": "TSMC",
+      "def": "Taiwan Semiconductor Manufacturing Company: el mayor fabricante de chips por encargo del mundo."
+    },
+    {
+      "sigla": "CFD",
+      "def": "Contrato por diferencias: derivado que replica la subida o bajada de una acción sin comprarla, a menudo con apalancamiento."
+    }
+  ],
+  "generado": "2026-12-23T09:30"
 }
