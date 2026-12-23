@@ -1,0 +1,219 @@
+{
+  "periodo": "diario",
+  "clave": "2026-12-23",
+  "fase": "mercado",
+  "titulo": "Rebote de los chips y petróleo a la baja pese a una inflación PCE que acerca otra subida de la Fed",
+  "resumen": "Las bolsas vuelven a subir en la última sesión completa antes de Navidad. ==Trump dudó en público sobre firmar la ley que restringe la venta de chips a China== (tiene hasta el 1 de enero para firmarla o vetarla), y eso bastó para que los chips rebotaran tras su caída del martes: ==Nasdaq 100 +1,2 %==, S&P 500 +0,8 % y ==Dow Jones +0,65 %, de nuevo por encima de 50.000 puntos==. Nvidia encabezó el rebote y Anthropic subió en torno a un 10 % después de dos días de caídas, con el apoyo de analistas tras presentar su nuevo modelo. El mecanismo: si la ley puede no salir o suavizarse, ==se reduce el recorte de ventas esperado== de los fabricantes de chips. Las pequeñas (Russell 2000) subieron menos, +0,45 %, porque los tipos altos les pesan más.\n\nLo llamativo es que la bolsa subió ==a pesar de una inflación peor de lo esperado==. El índice de precios del consumo personal (PCE), el que más mira la Reserva Federal (Fed), subió al ==3,8 % interanual en noviembre (3,7 % esperado)== y el subyacente, al 3,4 %, máximo en tres años; además el crecimiento del PIB del tercer trimestre se revisó al 4,3 % anualizado. El mercado da ya ==un 85 % de probabilidad a otra subida de tipos de la Fed en enero==. La bolsa lo encajó porque ya estaba descontado en buena parte y porque el dato mensual del subyacente (+0,2 %) salió en línea.\n\nEuropa sumó su ==quinta sesión seguida al alza==: Stoxx 600 +1,0 %, ==DAX +1,4 %==, CAC 40 +1,1 %, FTSE MIB +1,1 %, SMI +1,1 %, FTSE 100 +1,0 % e Ibex 35 +0,85 % (19.464 puntos). ==Tiraron otra vez los bancos y la defensa== (Commerzbank, UniCredit, Rheinmetall); las petroleras quedaron atrás por la caída del crudo. En Asia, en cambio, la sesión llegó antes del rebote estadounidense y ==sufrió la ley de chips: Taiex (Taiwán) −3,6 % y Nikkei (Japón) −1,4 %==, mientras Hong Kong subió un 1,5 %.\n\nEl gran movimiento del día fue la energía: ==Brent −5,9 % (88,3 $) y WTI −3,7 % (81,2 $)==, después de que ==Trump descartara una acción militar inmediata contra Irán== y de que las reservas de crudo en EE. UU. subieran cuando se esperaba que bajaran. El gas cayó también: TTF europeo −4,2 % y Henry Hub estadounidense −10,9 %. Menos petróleo significa menos inflación esperada, lo que ayudó a la bolsa y frenó la subida de los tipos. ==El VIX bajó casi un 10 %, hasta 15,7==. El oro subió un 0,9 % y la plata un 3 %; el bitcoin volvió a caer (−2,2 %, ≈ 46.900 $).",
+  "claves": [
+    "==Las dudas de Trump sobre la ley de chips contra China== hicieron rebotar al Nasdaq 100 un 1,2 %.",
+    "==Inflación PCE del 3,8 % (3,7 % esperado)==: el mercado da un 85 % a otra subida de la Fed en enero.",
+    "==El petróleo se desploma (Brent −5,9 %)== al descartar Trump un ataque inmediato a Irán.",
+    "Europa encadena ==cinco subidas seguidas==, con bancos y defensa al frente; DAX +1,4 %.",
+    "==Taiwán (−3,6 %) y Japón (−1,4 %) pagaron la ley de chips== antes del rebote de Wall Street.",
+    "Los tipos a 10 años de EE. UU. siguen por encima del 5 % (5,03 %): ==suben poco porque el petróleo baja==."
+  ],
+  "suben": [
+    {
+      "activo": "Nasdaq 100",
+      "cambio": "+1,22 %",
+      "por_que": "Rebote de los chips tras la caída del martes: ==Trump expresó reservas sobre la ley de exportaciones a China== y tiene hasta el 1 de enero para decidir. Si la ley se suaviza, ==mejoran las ventas esperadas== de Nvidia y compañía. Anthropic subió en torno a un 10 % tras dos días de caídas.",
+      "fuentes": [
+        {"t": "Invezz", "u": "https://invezz.com/news/2026/12/23/nasdaq-rises-1-1-as-nvidia-leads-wall-street-rebound-amid-rate-hike-bets/"},
+        {"t": "Reuters (vía Investing.com)", "u": "https://www.investing.com/news/stock-market-news/explainerafter-nvidia-scandal-trump-must-sign-veto-or-ignore-ai-chip-export-restrictions-5102711"},
+        {"t": "Invezz (Anthropic)", "u": "https://invezz.com/news/2026/12/23/why-anthropic-shares-are-rallying-over-9-on-wednesday/"}
+      ]
+    },
+    {
+      "activo": "DAX (Alemania)",
+      "cambio": "+1,41 %",
+      "por_que": "Quinta sesión al alza en Europa, ==liderada por bancos y defensa== (Commerzbank +2 %, Rheinmetall +3,6 %). Los bancos ganan con tipos altos (más margen entre lo que cobran y lo que pagan); la defensa, con el gasto militar. ==El petróleo más barato alivia a la industria== alemana. Mañana la bolsa alemana cierra por Nochebuena.",
+      "fuentes": [
+        {"t": "Longbridge", "u": "https://longbridge.com/en/news/309617829"},
+        {"t": "investingLive", "u": "https://investinglive.com/stocks/european-stocks-rally-ahead-of-christmas-crude-oil-gives-back-yesterday-s-gains"}
+      ]
+    },
+    {
+      "activo": "S&P 500 / Dow Jones",
+      "cambio": "+0,82 % / +0,65 %",
+      "por_que": "Siguen el rebote tecnológico. ==El Dow cierra en 50.106 puntos==. La inflación alta no tumbó a la bolsa porque ==la subida de la Fed de enero ya estaba casi descontada== y la caída del petróleo rebaja la inflación futura.",
+      "fuentes": [
+        {"t": "Yahoo Finance", "u": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html"}
+      ]
+    },
+    {
+      "activo": "Hang Seng (Hong Kong)",
+      "cambio": "+1,51 %",
+      "por_que": "Hong Kong pesa poco en chips avanzados y ==gana si China responde con medidas propias== (tierras raras) o si sus empresas sustituyen a las estadounidenses. Shanghái, en cambio, bajó un 0,7 %. Sin noticia concreta que explique toda la subida.",
+      "fuentes": [
+        {"t": "CTV News (AP)", "u": "https://www.ctvnews.ca/business/article/world-shares-are-mixed-after-chip-stocks-sank-on-wall-street-while-brent-crude-falls-3/"}
+      ]
+    },
+    {
+      "activo": "Plata / cobre",
+      "cambio": "+3,0 % / +2,1 %",
+      "por_que": "Metales industriales al alza con ==más apetito por el riesgo== (bolsas al alza, VIX a la baja). El cobre rebota desde mínimos del año. ==No encontramos una noticia concreta==: la plata llegó a bajar por la mañana y se giró por la tarde.",
+      "fuentes": [
+        {"t": "XTB", "u": "https://www.xtb.com/cy/market-analysis/news-and-research/daily-summary-europe-rises-oil-falls-china-reacts"}
+      ]
+    },
+    {
+      "activo": "Oro",
+      "cambio": "+0,86 %",
+      "por_que": "Recupera parte de lo perdido el martes pese a los tipos altos y al dólar algo más fuerte. ==El riesgo geopolítico sigue ahí== (dos guerras con grandes productores de petróleo abiertas) y la inflación del 3,8 % mantiene el interés por activos refugio frente a la inflación.",
+      "fuentes": [
+        {"t": "Corgano (resumen matinal)", "u": "https://corgano.com/morning-market-recap-2026-12-23/"}
+      ]
+    }
+  ],
+  "bajan": [
+    {
+      "activo": "Petróleo Brent / WTI",
+      "cambio": "−5,94 % / −3,69 %",
+      "por_que": "==Trump descartó una acción militar inmediata contra Irán==, lo que recorta la prima de riesgo que había metido el martes (+3 % por los ataques hutíes a Arabia Saudí). Además, ==las reservas de crudo de EE. UU. subieron 2,5 millones de barriles== según el American Petroleum Institute (API), cuando se esperaba que bajaran. Poco volumen por las fiestas, lo que agranda los movimientos.",
+      "fuentes": [
+        {"t": "RTÉ", "u": "https://www.rte.ie/news/business/2026/1223/1603874-world-oil-prices/"},
+        {"t": "EnergyNow", "u": "https://energynow.com/2026/12/oil-prices-fall-more-than-2-as-trump-eases-iran-attack-concerns-and-u-s-crude-inventories-rise"}
+      ]
+    },
+    {
+      "activo": "Taiex (Taiwán)",
+      "cambio": "−3,61 %",
+      "por_que": "==La ley de chips aprobada por el Congreso de EE. UU.== golpeó a TSMC (−3,7 %) y MediaTek (−5,9 %). TSMC supone ==más del 40 % del valor de la bolsa taiwanesa==, así que arrastra al índice. Asia cerró antes de que Wall Street rebotara.",
+      "fuentes": [
+        {"t": "FinanceFeeds", "u": "https://financefeeds.com/tsmc-stock-falls-3-7-to-nt2065-as-the-taiex-drops-1396-points-on-the-chip-export-bill"}
+      ]
+    },
+    {
+      "activo": "Nikkei 225 (Japón)",
+      "cambio": "−1,36 %",
+      "por_que": "==Advantest y Tokyo Electron, fabricantes de equipos para chips, explican cerca del 59 % de la caída==. El índice amplio Topix solo bajó un 0,6 %: fue un golpe concentrado en el sector, no en toda la bolsa japonesa.",
+      "fuentes": [
+        {"t": "FinanceFeeds", "u": "https://financefeeds.com/sk-hynix-stock-holds-near-1-18-million-won-after-a-5-2-drop-while-taiwan-falls-3-6"}
+      ]
+    },
+    {
+      "activo": "Gas natural EE. UU. (Henry Hub) / TTF europeo",
+      "cambio": "−10,87 % / −4,16 %",
+      "por_que": "En EE. UU., ==previsiones de un final de diciembre más templado== (menos calefacción) y unas reservas que se acercan a máximos de una década. La magnitud de la caída es mayor que la que recogía la prensa por la mañana; parte puede deberse al ==vencimiento cercano del contrato de enero==. El TTF europeo baja con el petróleo y con menos temor geopolítico.",
+      "fuentes": [
+        {"t": "NGI", "u": "https://naturalgasintel.com/news/natural-gas-futures-ease-with-seasons-largest-storage-pull-on-tap/"},
+        {"t": "Briefs", "u": "https://www.briefs.co/news/u-s-natural-gas-futures-nudge-lower-as-forecasts-turn-milder/"}
+      ]
+    },
+    {
+      "activo": "VIX (volatilidad S&P 500)",
+      "cambio": "−9,63 % (15,7)",
+      "por_que": "La volatilidad esperada cae cuando la bolsa sube y ==se aleja el riesgo de un ataque a Irán==. También influye el calendario: con las fiestas, se cierran coberturas.",
+      "fuentes": []
+    },
+    {
+      "activo": "Bitcoin",
+      "cambio": "−2,23 % (≈ 46.900 $)",
+      "por_que": "Devuelve parte del rebote del martes. ==Con el 10 años de EE. UU. por encima del 5 % y la Fed camino de subir tipos==, los activos que no rinden intereses y dependen de la liquidez pierden atractivo.",
+      "fuentes": [
+        {"t": "Investing.com", "u": "https://www.investing.com/analysis/hot-us-inflation-data-could-keep-bitcoin-under-pressure-200694172"}
+      ]
+    }
+  ],
+  "drivers": [
+    {
+      "tema": "Ley de exportación de chips a China",
+      "texto": "El Congreso la aprobó por unanimidad y Trump la recibió el 21 de diciembre; ==tiene hasta el 1 de enero para firmarla o vetarla==, y ha dicho que podría perjudicar a las acciones de chips. ==La votación supera con creces los dos tercios necesarios para anular un veto==, así que el margen de Trump es limitado. Reuters recuerda que el impacto directo en Nvidia y AMD sería pequeño, porque las restricciones anteriores ya las habían sacado casi del mercado chino de centros de datos. Pekín ha amenazado con responder con las tierras raras. Asia la pagó hoy; Wall Street rebotó con las dudas de Trump.",
+      "fuentes": [
+        {"t": "Reuters (vía Yahoo Finance)", "u": "https://finance.yahoo.com/news/explainer-nvidia-scandal-trump-must-174658135.html"},
+        {"t": "Fortune", "u": "https://fortune.com/2026/12/22/nvidias-300-billion-day-meets-a-331-0-vote-and-a-156-billion-dip-tech-chips-geopolitics-china/"}
+      ]
+    },
+    {
+      "tema": "Inflación PCE y Reserva Federal (Fed)",
+      "texto": "PCE de noviembre: ==3,8 % general y 3,4 % subyacente, máximo en tres años==; PIB del tercer trimestre revisado al 4,3 % anualizado. Una economía que crece tanto con una inflación tan alta ==da argumentos a la Fed para subir otra vez en enero== (26–27 de enero), hasta el 4,25–4,5 %. La herramienta FedWatch de CME da un 85 %, y un 59 % a otra subida en marzo.",
+      "fuentes": [
+        {"t": "Coin Alert News", "u": "https://coinalertnews.com/news/2026/12/23/pce-lifts-january-hike-odds"},
+        {"t": "FX Empire", "u": "https://www.fxempire.com/forecasts/article/nasdaq-100-and-sp-500-pce-inflation-report-puts-january-fed-hike-bets-to-the-test-1654652"}
+      ]
+    },
+    {
+      "tema": "Irán, Arabia Saudí y el petróleo",
+      "texto": "Tras los ataques hutíes a instalaciones saudíes (Jazán, Uthmaniyah, Aramco en Riad), el crudo había subido el martes a máximos de casi tres semanas. Hoy ==Trump dijo que no hay planes inmediatos de atacar Irán== y la prima de riesgo se desinfló. Los analistas advierten de que ==la prima solo se recorta, no desaparece==: siguen abiertas dos guerras con grandes productores.",
+      "fuentes": [
+        {"t": "Arab News", "u": "https://www.arabnews.com/energy/oil-prices-fall-after-trump-says-no-immediate-plan-on-iran-3017491"},
+        {"t": "MarineLink", "u": "https://www.marinelink.com/news/oil-prices-slide-trump-signals-immediate-545298"}
+      ]
+    },
+    {
+      "tema": "Europa: bancos, defensa y cierre por Navidad",
+      "texto": "Quinta subida seguida del Stoxx 600 (+1 %, 657 puntos). ==Bancos (Commerzbank, UniCredit) y defensa (Rheinmetall) al frente==; energía rezagada (Equinor, Harbour Energy) por el crudo. Mañana cierran Alemania, Suiza e Italia; Londres, París y Ámsterdam abren medio día.",
+      "fuentes": [
+        {"t": "Longbridge", "u": "https://longbridge.com/en/news/309618023"},
+        {"t": "MLQ", "u": "https://mlq.ai/news/imperial-brands-jumps-67-as-stoxx-600-gains-1-before-christmas/"}
+      ]
+    }
+  ],
+  "tipos": {
+    "texto": "En EE. UU., el bono a 10 años subió ==1,7 pb, hasta el 5,03 %==, y el 30 años, 1,6 pb (5,43 %). El 2 años, el más ligado a la Fed, ==se mantuvo cerca del 4,85 %== (prensa; la Reserva Federal de San Luis aún no tiene el dato de hoy). El mecanismo tira en dos sentidos: ==la inflación PCE peor de lo esperado empuja los tipos arriba== (más probable otra subida en enero, 85 %), pero ==la caída del petróleo rebaja la inflación esperada== y frena el movimiento. Por eso la subida fue pequeña pese al dato. El 2 años apenas se movió porque la subida de enero ya estaba casi descontada.\n\nEn la zona euro, el Bund alemán a 10 años subió ==unos 2 pb, hasta el 3,25 %==, máximo de dos semanas y media, y el bono italiano, otros 2 pb (4,30 %), así que ==el diferencial de Italia no se movió==. La causa es doble: ==el Banco Central Europeo (BCE) subió tipos la semana pasada== y el mercado da un 60 % a otra subida en marzo, y el buen tono de la bolsa resta demanda de bonos como refugio. El dato del BCE del día aún no está publicado; las cifras de la zona euro son de prensa.",
+    "puntos": [
+      {
+        "bono": "EE. UU. 2 años",
+        "cambio": "≈ 0 pb (≈ 4,85 %, prensa)",
+        "por_que": "La subida de enero ya estaba casi descontada (83 % → 85 %), así que ==el dato PCE apenas cambió la expectativa== a corto plazo.",
+        "fuentes": [{"t": "Coin Alert News", "u": "https://coinalertnews.com/news/2026/12/23/pce-lifts-january-hike-odds"}]
+      },
+      {
+        "bono": "EE. UU. 10 años",
+        "cambio": "+1,7 pb (5,03 %)",
+        "por_que": "==Inflación subyacente en máximos de tres años== y PIB fuerte empujan arriba; el petróleo a la baja frena la subida.",
+        "fuentes": [{"t": "Unbiased Headlines", "u": "https://unbiasedheadlines.com/article/10-year-treasury-yield-rises-above-502-after-november-pce-inflation-comes"}]
+      },
+      {
+        "bono": "EE. UU. 30 años",
+        "cambio": "+1,6 pb (5,43 %)",
+        "por_que": "Se mueve en paralelo al 10 años; ==la prima por plazo sigue alta== con inflación persistente y déficit.",
+        "fuentes": []
+      },
+      {
+        "bono": "Zona euro AAA 10 años (≈ Bund)",
+        "cambio": "≈ +2 pb (≈ 3,25 %, prensa)",
+        "por_que": "==Apuestas por otra subida del BCE en marzo (≈ 60 %)== y menos demanda de refugio con la bolsa al alza.",
+        "fuentes": [{"t": "The Standard (Reuters)", "u": "https://www.thestandard.com.hk/finance/article/352192/Euro-zone-yields-rise-as-European-equities-weather-AI-doubts-oil-price-falls"}]
+      },
+      {
+        "bono": "Diferencial Italia–Alemania",
+        "cambio": "≈ 0 pb (Italia 4,30 %)",
+        "por_que": "Italia y Alemania subieron lo mismo: ==día de apetito por el riesgo sin tensión en la periferia==.",
+        "fuentes": [{"t": "The Standard (Reuters)", "u": "https://www.thestandard.com.hk/finance/article/352192/Euro-zone-yields-rise-as-European-equities-weather-AI-doubts-oil-price-falls"}]
+      },
+      {
+        "bono": "Diferencial high yield EE. UU.",
+        "cambio": "+1 pb (3,58 %, dato del 22-12)",
+        "por_que": "Prácticamente estable: ==el crédito de peor calidad no refleja tensión==; el dato de hoy aún no está publicado.",
+        "fuentes": []
+      }
+    ],
+    "fuentes": [
+      {"t": "CTV News (Reuters)", "u": "https://www.ctvnews.ca/business/article/euro-zone-yields-diverge-as-european-equities-weather-ai-doubts-oil-price-falls/"},
+      {"t": "Briefs", "u": "https://www.briefs.co/news/treasury-yields-rise-after-hotter-than-expected-pce-reading/"}
+    ]
+  },
+  "fondos": {"texto": "", "suben": [], "bajan": []},
+  "agenda": [
+    {"fecha": "2026-12-24", "evento": "Nochebuena: Wall Street, Londres, París y Ámsterdam a medio día; Alemania, Suiza e Italia cerradas", "por_que_importa": "Poco volumen: los movimientos pueden exagerarse y algunos fondos no publican valor liquidativo."},
+    {"fecha": "2026-12-25", "evento": "Navidad: casi todas las bolsas cerradas", "por_que_importa": "Sin sesión en las principales plazas; el 26 siguen cerradas buena parte de las europeas."},
+    {"fecha": "2027-01-01", "evento": "Plazo de Trump para firmar o vetar la ley de chips contra China", "por_que_importa": "Decide el rumbo de los chips en EE. UU., Taiwán, Corea y Japón, con mucho peso en los fondos tecnológicos."},
+    {"fecha": "2027-01-08", "evento": "Informe de empleo de EE. UU. de diciembre (previsto)", "por_que_importa": "Último gran dato antes de la Fed: un empleo fuerte confirmaría la subida de enero."},
+    {"fecha": "2027-01-27", "evento": "Decisión de la Fed (reunión 26–27 de enero)", "por_que_importa": "El mercado da un 85 % a una subida de 0,25 puntos, hasta el 4,25–4,5 %."}
+  ],
+  "glosario": [
+    {"sigla": "PCE", "def": "Personal Consumption Expenditures: índice de precios del gasto en consumo personal de EE. UU., la medida de inflación preferida por la Fed. El «subyacente» excluye energía y alimentos."},
+    {"sigla": "Fed", "def": "Federal Reserve (Reserva Federal): el banco central de EE. UU."},
+    {"sigla": "BCE", "def": "Banco Central Europeo, que fija los tipos de la zona euro."},
+    {"sigla": "PIB", "def": "Producto interior bruto: valor de todo lo que produce una economía."},
+    {"sigla": "TIR", "def": "Tasa interna de rentabilidad: lo que rinde un bono si se compra hoy y se mantiene hasta su vencimiento."},
+    {"sigla": "pb", "def": "Punto básico: una centésima de punto porcentual (0,01 %)."},
+    {"sigla": "API", "def": "American Petroleum Institute: patronal petrolera de EE. UU. que publica cada martes una estimación de las reservas de crudo."},
+    {"sigla": "VIX", "def": "Índice de volatilidad del S&P 500: mide cuánta oscilación espera el mercado en los próximos 30 días."},
+    {"sigla": "TTF", "def": "Title Transfer Facility: mercado de referencia del gas natural en Europa (Países Bajos)."},
+    {"sigla": "WTI", "def": "West Texas Intermediate: petróleo de referencia en EE. UU.; el Brent es la referencia europea."},
+    {"sigla": "CME", "def": "Chicago Mercantile Exchange: mercado de futuros; su herramienta FedWatch calcula las probabilidades de cambios de tipos."}
+  ],
+  "generado": "2026-12-23T23:25"
+}
