@@ -1,0 +1,392 @@
+{
+ "periodo": "diario",
+ "clave": "2026-12-24",
+ "fase": "mercado",
+ "titulo": "Nochebuena alcista: la prórroga de la tregua EE. UU.–China lleva al Dow a 50.539",
+ "resumen": "Sesión corta y con poco volumen por Nochebuena, pero con tono claramente comprador. La noticia del día fue que ==EE. UU. y China prorrogan seis meses su tregua comercial, hasta el 10 de julio de 2027== (vencía el 10 de enero). Se mantienen los aranceles actuales y China sigue suministrando tierras raras. El mecanismo: ==desaparece el riesgo de una escalada arancelaria en enero==, justo cuando la ley de chips contra China tenía nervioso al mercado. Wall Street cerró a las 13:00 (hora de Nueva York) con ==Dow Jones +0,86 % (50.539 puntos), S&P 500 +0,71 % (7.431)== y Nasdaq 100 +0,50 %. El S&P 500 encadena siete sesiones al alza y sube cerca de un 1,8 % en la semana: es el arranque del llamado «rally de Santa Claus».\n\nEuropa abrió solo media jornada y ==Alemania, Italia y Suiza no cotizaron==. Donde hubo sesión, subidas suaves: Stoxx 600 +0,23 %, Euro Stoxx 50 +0,25 %, CAC 40 +0,32 %, FTSE 100 +0,28 % (sexta sesión seguida al alza) e ==Ibex 35 +0,35 %, hasta 19.532 puntos==. La tregua y el petróleo más barato sostuvieron el tono. En Asia, ==los chips rebotaron tras el castigo del miércoles: Taiex (Taiwán) +2,1 % y Kospi (Corea) +1,0 %==, con TSMC (Taiwan Semiconductor Manufacturing Company) a la cabeza; el Nikkei (Japón) +0,8 % y Hong Kong +0,5 %. India fue la excepción (Sensex −0,7 %).\n\nEl petróleo siguió bajando: ==Brent −2,7 % (88,2 $) y WTI −0,4 % (80,9 $)==. Pesan dos cosas: ==Trump descartó atacar Irán a corto plazo== (menos prima de riesgo geopolítico) y las reservas de crudo de EE. UU. subieron cuando se esperaba que bajaran. El gas natural estadounidense cayó con fuerza por ==previsiones de un inicio de enero más templado==. Menos energía significa menos inflación esperada, y eso ayuda a bolsa y bonos.\n\nEl dólar se debilitó (índice DXY −0,3 %; euro +0,16 %, a 1,0695 $), y eso, junto con el apetito por el riesgo, impulsó a los metales: ==plata +3,1 %==, cobre +1,9 % y oro +0,8 % (3.647 $). El bitcoin subió un 3,3 % (≈ 48.500 $), con compras forzadas de quienes apostaban a la baja antes del ==vencimiento de opciones de unos 10.000 millones de dólares el día de Navidad==. El VIX (índice de volatilidad) bajó un 5,5 %, hasta 14,8: el mercado entra en las fiestas tranquilo. Los tipos apenas se movieron (10 años de EE. UU. en el 5,03 %).",
+ "claves": [
+  "==Tregua comercial EE. UU.–China prorrogada hasta el 10 de julio de 2027==: se aleja el riesgo de subida de aranceles en enero.",
+  "Wall Street en máximos de la semana en sesión corta: ==Dow +0,86 % (50.539)==, S&P 500 +0,71 %, siete sesiones seguidas al alza.",
+  "Europa a media jornada (Alemania, Italia y Suiza cerradas): ==Ibex 35 +0,35 % (19.532)== y Stoxx 600 +0,23 %.",
+  "Rebote de los chips asiáticos: ==Taiex +2,1 %== y Kospi +1,0 % tras las caídas del miércoles.",
+  "Energía a la baja: ==Brent −2,7 % (88,2 $)== tras descartar Trump un ataque a Irán; el gas estadounidense cae por un enero más templado.",
+  "Tipos quietos: ==10 años de EE. UU. sin cambios en el 5,03 %==; el mercado sigue dando ~85 % a una subida de la Fed en enero."
+ ],
+ "suben": [
+  {
+   "activo": "Dow Jones",
+   "cambio": "+0,86 %",
+   "por_que": "El índice de las grandes industriales y financieras es el que más gana con ==la prórroga de la tregua con China==: menos riesgo de aranceles para fabricantes y exportadores (Caterpillar, Boeing). Cierra en ==50.539 puntos==, en sesión acortada.",
+   "fuentes": [
+    {
+     "t": "Reuters (vía Kitco)",
+     "u": "http://www.kitco.com/news/off-the-wire/2026-12-24/wall-street-ends-higher-christmas-eve-trade-optimism-megacap-gains"
+    },
+    {
+     "t": "Euronews",
+     "u": "https://www.euronews.com/2026/12/24/us-and-china-extend-trade-truce-until-july-2027-despite-tensions-over-chip-restrictions"
+    }
+   ]
+  },
+  {
+   "activo": "S&P 500",
+   "cambio": "+0,71 %",
+   "por_que": "Subida amplia con las grandes tecnológicas tirando (megacaps). ==Séptima sesión seguida al alza== y +1,8 % en la semana; el mercado ignora por ahora que la Fed probablemente suba tipos en enero.",
+   "fuentes": [
+    {
+     "t": "Reuters (vía Kitco)",
+     "u": "http://www.kitco.com/news/off-the-wire/2026-12-24/wall-street-ends-higher-christmas-eve-trade-optimism-megacap-gains"
+    },
+    {
+     "t": "Reuters (vía Spokesman-Review)",
+     "u": "https://www.spokesman.com/stories/2026/dec/24/wall-street-ends-higher-on-christmas-eve-on-trade-/"
+    }
+   ]
+  },
+  {
+   "activo": "Taiex (Taiwán)",
+   "cambio": "+2,06 %",
+   "por_que": "Rebote tras el −3,6 % del miércoles por la ley de chips. ==La tregua comercial y el repunte de los chips en Wall Street== animaron a TSMC (+2,7 %). La ley sigue pendiente de firma de Trump antes del 1 de enero.",
+   "fuentes": [
+    {
+     "t": "Repute Today",
+     "u": "https://www.reputetoday.com/business/taiwan-shares-rebound-2-06-as-us-china-trade-truce-lifts-semiconductor-stocks/14158/"
+    },
+    {
+     "t": "MLQ.ai (Asia)",
+     "u": "https://mlq.ai/news/nikkei-falls-19-and-kospi-24-as-nvidias-slide-hits-asian-chip-stocks/"
+    }
+   ]
+  },
+  {
+   "activo": "Plata",
+   "cambio": "+3,12 %",
+   "por_que": "La plata, mitad metal industrial y mitad refugio, gana por partida doble: ==dólar más débil== (abarata el metal para quien compra en otras monedas) y mejor perspectiva de demanda industrial con la tregua. Sigue muy por debajo de sus máximos del año.",
+   "fuentes": [
+    {
+     "t": "FinScans",
+     "u": "https://finscans.com/news/2026/12/24/bitcoin-hits-50000-and-gold-rallies-074-on-christmas-eve"
+    }
+   ]
+  },
+  {
+   "activo": "Bitcoin",
+   "cambio": "+3,27 %",
+   "por_que": "Rozó los 50.000 $ en algún momento. ==Cierres forzosos de posiciones bajistas antes del vencimiento de opciones== del día 25 y un mayor apetito por el riesgo. Aún está muy lejos de su máximo histórico.",
+   "fuentes": [
+    {
+     "t": "KuCoin News",
+     "u": "https://www.kucoin.com/news/flash/santa-rally-boosts-wall-street-bitcoin-surges-6-on-options-expiry"
+    },
+    {
+     "t": "Finwire",
+     "u": "https://finwire.io/news/crypto-news/christmas-eve-rally-sends-bitcoin-toward-50k-as-liquidations-hit-100m-in-an-hour"
+    }
+   ]
+  },
+  {
+   "activo": "Cobre",
+   "cambio": "+1,89 %",
+   "por_que": "China es el mayor comprador de cobre del mundo: ==la tregua reduce el riesgo para su industria== y, con ello, para la demanda del metal. El dólar más débil también ayuda.",
+   "fuentes": [
+    {
+     "t": "Euronews",
+     "u": "https://www.euronews.com/2026/12/24/us-and-china-extend-trade-truce-until-july-2027-despite-tensions-over-chip-restrictions"
+    }
+   ]
+  },
+  {
+   "activo": "Ibex 35",
+   "cambio": "+0,35 %",
+   "por_que": "Media sesión con poco volumen. Se sumó al tono global por la tregua y el ==petróleo más barato==, bueno para aerolíneas y consumo; cierra en 19.532 puntos.",
+   "fuentes": [
+    {
+     "t": "MLQ.ai",
+     "u": "https://mlq.ai/news/ftse-100-and-stoxx-600-edge-higher-in-christmas-eve-half-day-as-xetra-shuts/"
+    },
+    {
+     "t": "Business Post",
+     "u": "https://www.businesspost.ie/markets/markets-wrap-european-markets-extend-winning-run-on-christmas-eve/"
+    }
+   ]
+  }
+ ],
+ "bajan": [
+  {
+   "activo": "Gas natural EE. UU. (Henry Hub)",
+   "cambio": "−11,80 %",
+   "por_que": "==Previsiones más templadas para la primera mitad de enero== y producción récord recortan la demanda de calefacción esperada, con reservas por encima de la media de cinco años. Ojo: la prensa sitúa la caída del contrato de enero en torno al −3,6 % (3,42 $); el −11,8 % de nuestra serie puede deberse a un cambio de contrato o a un cierre parcial en sesión corta.",
+   "fuentes": [
+    {
+     "t": "World Today News",
+     "u": "https://world-today-news.com/natural-gas-futures-settle-lower-early-january-forecasts-shed"
+    },
+    {
+     "t": "NGI",
+     "u": "https://naturalgasintel.com/news/natural-gas-futures-henry-hub-cash-prices-diverge-as-december-cold-snap-to-fade/"
+    }
+   ]
+  },
+  {
+   "activo": "Brent",
+   "cambio": "−2,68 %",
+   "por_que": "Segunda caída seguida: ==Trump dijo no tener planes de atacar Irán a corto plazo==, lo que reduce la prima por riesgo de suministro, y las reservas de crudo de EE. UU. subieron 0,8 millones de barriles cuando se esperaba un descenso. El WTI cayó menos (−0,4 %).",
+   "fuentes": [
+    {
+     "t": "Transport Topics",
+     "u": "https://www.ttnews.com/articles/oil-prices-trump-strike-iran"
+    },
+    {
+     "t": "Shafaq News",
+     "u": "https://shafaq.com/en/Economy/Oil-slides-after-Trump-rules-out-Iran-action"
+    },
+    {
+     "t": "HDFC Sky",
+     "u": "https://hdfcsky.com/news/brent-crude-oil-price-today-december-24-2026-brent-crude-falls-0-5percent-to-90-2-as-concerns-over-iran-conflict-ease"
+    }
+   ]
+  },
+  {
+   "activo": "VIX (volatilidad)",
+   "cambio": "−5,48 %",
+   "por_que": "Con la bolsa subiendo y la tregua despejando enero, ==baja la demanda de coberturas==; la víspera de un festivo largo suele recortar además la volatilidad implícita. Queda en 14,8.",
+   "fuentes": [
+    {
+     "t": "Reuters (vía Kitco)",
+     "u": "http://www.kitco.com/news/off-the-wire/2026-12-24/wall-street-ends-higher-christmas-eve-trade-optimism-megacap-gains"
+    }
+   ]
+  },
+  {
+   "activo": "Índice dólar (DXY)",
+   "cambio": "−0,29 %",
+   "por_que": "Con más apetito por el riesgo ==se reduce la demanda de dólares como refugio==. El euro sube a 1,0695 $ y el yuan también se aprecia (el euro cede un 0,2 % frente a él).",
+   "fuentes": [
+    {
+     "t": "FinScans",
+     "u": "https://finscans.com/news/2026/12/24/bitcoin-hits-50000-and-gold-rallies-074-on-christmas-eve"
+    }
+   ]
+  },
+  {
+   "activo": "Sensex (India)",
+   "cambio": "−0,72 %",
+   "por_que": "Sin noticia concreta: India no se beneficia de la tregua EE. UU.–China ni del rebote de los chips; ==salida de dinero hacia el norte de Asia== y recogida de beneficios (tercera caída en cuatro sesiones).",
+   "fuentes": []
+  },
+  {
+   "activo": "Trigo",
+   "cambio": "−0,54 %",
+   "por_que": "Sin noticia concreta: ajustes de posiciones antes del festivo y un dólar que no ayuda a los exportadores estadounidenses a ganar cuota.",
+   "fuentes": []
+  }
+ ],
+ "drivers": [
+  {
+   "tema": "Tregua comercial EE. UU.–China",
+   "texto": "El Gobierno de Trump y el Ministerio de Comercio chino confirmaron que ==la tregua se alarga seis meses, hasta el 10 de julio de 2027==. Se mantienen los aranceles vigentes y China seguirá enviando tierras raras. Es un alivio porque vencía el 10 de enero, en plena tensión por la ley de chips: Pekín ha avisado de que podría ==vetar la exportación de tierras raras si Trump firma esa ley==. Por eso la prórroga no elimina el riesgo, solo lo aplaza.",
+   "fuentes": [
+    {
+     "t": "Euronews",
+     "u": "https://www.euronews.com/2026/12/24/us-and-china-extend-trade-truce-until-july-2027-despite-tensions-over-chip-restrictions"
+    },
+    {
+     "t": "Fox Business",
+     "u": "https://www.foxbusiness.com/politics/trump-extends-china-trade-truce-chip-export-curbs"
+    }
+   ]
+  },
+  {
+   "tema": "Petróleo e Irán",
+   "texto": "El Brent acumula dos días de caídas porque ==Trump descartó una acción militar inmediata contra Irán== tras reunirse con el primer ministro israelí. Persisten riesgos (ataques a buques y a instalaciones saudíes), pero los analistas creen que haría falta más escalada para volver a 100 $. ==Menos petróleo = menos inflación esperada==, algo que ayuda a frenar los tipos.",
+   "fuentes": [
+    {
+     "t": "Transport Topics",
+     "u": "https://www.ttnews.com/articles/oil-prices-trump-strike-iran"
+    },
+    {
+     "t": "Shafaq News",
+     "u": "https://shafaq.com/en/Economy/Oil-slides-after-Trump-rules-out-Iran-action"
+    }
+   ]
+  },
+  {
+   "tema": "Reserva Federal (Fed) y la subida de enero",
+   "texto": "El mercado sigue dando ==alrededor de un 85 % a una subida de 0,25 puntos en enero==, tras una inflación PCE (índice de precios del consumo personal) del 3,8 % en noviembre. Hoy no hubo datos nuevos relevantes. La bolsa sube pese a ello porque la subida está ya descontada y la tregua y el petróleo compensan.",
+   "fuentes": [
+    {
+     "t": "CNBC (bonos)",
+     "u": "https://www.cnbc.com/2026/12/24/us-treasury-yields-holiday-week.html"
+    },
+    {
+     "t": "CNBC",
+     "u": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html"
+    }
+   ]
+  },
+  {
+   "tema": "Nochebuena: sesión corta y poco volumen",
+   "texto": "Wall Street cerró a las 13:00 y los bonos a las 14:00 (hora de Nueva York); ==Alemania, Italia y Suiza estuvieron cerradas== y Londres, París y Madrid solo abrieron por la mañana. Con tan poco volumen, los movimientos pueden exagerarse y algunas series (DAX, FTSE MIB, SMI) mantienen el dato del día 23.",
+   "fuentes": [
+    {
+     "t": "MLQ.ai",
+     "u": "https://mlq.ai/news/ftse-100-and-stoxx-600-edge-higher-in-christmas-eve-half-day-as-xetra-shuts/"
+    },
+    {
+     "t": "Newsquawk",
+     "u": "https://www.newsquawk.com/headlines/market-analysis-european-bourses-edge-higher-in-holiday-thinned-trade-after-the-us-china-truce-extension"
+    }
+   ]
+  }
+ ],
+ "tipos": {
+  "texto": "En EE. UU., ==el bono a 10 años no se movió (5,03 %)== y el 30 años subió apenas 0,6 pb (5,43 %); el 2 años bajó ligeramente, ==hasta el 4,86 %== (prensa: la Reserva Federal de San Luis aún no publica el dato). Las fuerzas se compensaron: por un lado, ==la caída del petróleo rebaja la inflación esperada== y favorece a los bonos; por otro, ==la bolsa al alza resta demanda de bonos como refugio==, y la subida de la Fed en enero (≈ 85 %) sigue descontada. Con mercado a media jornada y sin datos, nadie quiso tomar posiciones nuevas antes de Navidad. El índice MOVE (volatilidad de los bonos de EE. UU.) bajó un 2,7 %.\n\nEn la zona euro, ==el mercado alemán estuvo cerrado==, así que el Bund prácticamente no cotizó y no hay dato del Banco Central Europeo (BCE) para hoy; el último disponible (día 23) es el del ==AAA a 10 años en el 3,30 % (+1,5 pb)== y el 2 años en el 3,03 % (+2,6 pb), presionados por la subida de tipos del BCE de la semana pasada y un 60 % de probabilidad de otra en marzo. Los diferenciales de Francia, Italia y España no tuvieron movimientos relevantes en una jornada sin liquidez.",
+  "puntos": [
+   {
+    "bono": "EE. UU. 2 años",
+    "cambio": "≈ −0,5 pb (4,86 %, prensa)",
+    "por_que": "Pegado a la Fed: la subida de enero ya está casi descontada, así que ==sin datos nuevos apenas se mueve==.",
+    "fuentes": [
+     {
+      "t": "CNBC (bonos)",
+      "u": "https://www.cnbc.com/2026/12/24/us-treasury-yields-holiday-week.html"
+     }
+    ]
+   },
+   {
+    "bono": "EE. UU. 10 años",
+    "cambio": "0 pb (5,03 %)",
+    "por_que": "==Petróleo a la baja (menos inflación) frente a bolsa al alza (menos refugio)==: se anulan. Sigue cerca del máximo de la semana (5,04 %).",
+    "fuentes": [
+     {
+      "t": "CNBC (bonos)",
+      "u": "https://www.cnbc.com/2026/12/24/us-treasury-yields-holiday-week.html"
+     },
+     {
+      "t": "CNBC",
+      "u": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html"
+     }
+    ]
+   },
+   {
+    "bono": "EE. UU. 30 años",
+    "cambio": "+0,6 pb (5,43 %)",
+    "por_que": "La ==prima por plazo== sigue alta por déficit e inflación persistente; hoy, movimiento mínimo."
+   },
+   {
+    "bono": "Zona euro AAA 10 años (≈ Bund)",
+    "cambio": "Sin sesión (último: 3,30 %, +1,5 pb el 23)",
+    "por_que": "Mercado alemán cerrado en Nochebuena. La tendencia de fondo sigue al alza por ==el BCE subiendo tipos== y el mercado esperando otra subida en marzo.",
+    "fuentes": [
+     {
+      "t": "The Standard (Reuters)",
+      "u": "https://www.thestandard.com.hk/finance/article/352192/Euro-zone-yields-rise-as-European-equities-weather-AI-doubts-oil-price-falls"
+     }
+    ]
+   },
+   {
+    "bono": "Diferenciales Francia / Italia / España",
+    "cambio": "Sin cambios relevantes",
+    "por_que": "Jornada sin liquidez y sin noticias políticas: ==nadie mueve el riesgo país la víspera de Navidad==."
+   }
+  ],
+  "fuentes": [
+   {
+    "t": "CNBC (bonos)",
+    "u": "https://www.cnbc.com/2026/12/24/us-treasury-yields-holiday-week.html"
+   },
+   {
+    "t": "CNBC",
+    "u": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html"
+   },
+   {
+    "t": "The Standard (Reuters)",
+    "u": "https://www.thestandard.com.hk/finance/article/352192/Euro-zone-yields-rise-as-European-equities-weather-AI-doubts-oil-price-falls"
+   }
+  ]
+ },
+ "fondos": {
+  "texto": "",
+  "suben": [],
+  "bajan": []
+ },
+ "agenda": [
+  {
+   "fecha": "2026-12-25",
+   "evento": "Navidad: bolsas cerradas en casi todo el mundo",
+   "por_que_importa": "Sin sesión; vence además un gran paquete de opciones de bitcoin (≈ 10.000 millones $), que puede mover las criptomonedas."
+  },
+  {
+   "fecha": "2026-12-28",
+   "evento": "Reapertura de Wall Street y de las bolsas europeas (Londres sigue cerrada el 28)",
+   "por_que_importa": "Primera sesión tras Navidad; poco volumen hasta fin de año, lo que puede exagerar los movimientos."
+  },
+  {
+   "fecha": "2026-12-31",
+   "evento": "Último día del año: sesiones cortas en varias plazas europeas",
+   "por_que_importa": "Cierre de carteras y valor liquidativo de fin de año de los fondos."
+  },
+  {
+   "fecha": "2027-01-01",
+   "evento": "Plazo de Trump para firmar o vetar la ley de chips contra China",
+   "por_que_importa": "Si la firma, Pekín amenaza con vetar las tierras raras: decisivo para chips de EE. UU., Taiwán, Corea y Japón."
+  },
+  {
+   "fecha": "2027-01-08",
+   "evento": "Informe de empleo de EE. UU. de diciembre (previsto)",
+   "por_que_importa": "Último gran dato antes de la Fed: un empleo fuerte confirmaría la subida de enero."
+  },
+  {
+   "fecha": "2027-01-27",
+   "evento": "Decisión de la Fed (reunión 26–27 de enero)",
+   "por_que_importa": "El mercado da ~85 % a una subida de 0,25 puntos."
+  }
+ ],
+ "glosario": [
+  {
+   "sigla": "Fed",
+   "def": "Federal Reserve (Reserva Federal): el banco central de EE. UU."
+  },
+  {
+   "sigla": "BCE",
+   "def": "Banco Central Europeo, que fija los tipos de la zona euro."
+  },
+  {
+   "sigla": "PCE",
+   "def": "Personal Consumption Expenditures: índice de precios del gasto en consumo personal de EE. UU., la medida de inflación preferida por la Fed."
+  },
+  {
+   "sigla": "TSMC",
+   "def": "Taiwan Semiconductor Manufacturing Company: el mayor fabricante de chips por encargo del mundo, con gran peso en el Taiex."
+  },
+  {
+   "sigla": "WTI",
+   "def": "West Texas Intermediate: petróleo de referencia en EE. UU.; el Brent es la referencia europea."
+  },
+  {
+   "sigla": "DXY",
+   "def": "US Dollar Index: valor del dólar frente a una cesta de seis divisas (euro, yen, libra…)."
+  },
+  {
+   "sigla": "VIX",
+   "def": "Volatility Index: volatilidad esperada del S&P 500 a 30 días, el llamado «índice del miedo»."
+  },
+  {
+   "sigla": "MOVE",
+   "def": "Merrill Lynch Option Volatility Estimate: volatilidad esperada de los bonos del Tesoro de EE. UU."
+  },
+  {
+   "sigla": "pb",
+   "def": "Punto básico: 0,01 puntos porcentuales de rentabilidad (100 pb = 1 punto)."
+  },
+  {
+   "sigla": "TIR",
+   "def": "Tasa interna de rentabilidad: lo que rinde un bono si se compra hoy y se mantiene hasta su vencimiento."
+  },
+  {
+   "sigla": "Rally de Santa Claus",
+   "def": "Tendencia histórica de la bolsa de EE. UU. a subir en las últimas cinco sesiones del año y las dos primeras de enero."
+  }
+ ],
+ "generado": "2026-12-24T23:25"
+}
