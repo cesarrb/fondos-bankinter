@@ -1,0 +1,163 @@
+{
+ "periodo": "diario",
+ "clave": "2026-12-25",
+ "fase": "mercado",
+ "titulo": "Navidad: casi todo cerrado; Tokio y Shanghái ceden y el bitcoin roza los 50.000 $",
+ "resumen": "==Día de Navidad: Wall Street, todas las bolsas europeas, Hong Kong, Corea, Taiwán, India y Brasil estuvieron cerradas==, igual que los mercados de bonos de EE. UU. y Europa y los futuros de materias primas. No hay, por tanto, cierres nuevos del S&P 500, del Ibex 35 ni de los tipos de interés: siguen valiendo los de Nochebuena (S&P 500 7.431, Ibex 35 19.532, bono de EE. UU. a 10 años 5,03 %). ==Para los fondos, hoy no se calcula valor liquidativo (VL) en la mayoría==: el próximo será el del lunes 28.\n\nSí cotizaron Japón y China continental, donde el 25 de diciembre es laborable. ==El Nikkei (Japón) bajó un 0,62 %, hasta 60.242 puntos==, y devolvió casi todo el rebote del jueves; ==el índice de Shanghái cedió un 0,76 % (3.556)==, su cierre más bajo en algo más de un mes. ==No encontramos una noticia concreta que lo explique==: con la mayor parte de los inversores internacionales de vacaciones, el volumen fue muy bajo y pesó la ==toma de beneficios en tecnológicas y chips==, el mismo grupo que ya sufrió el martes y el miércoles por las dudas sobre la inteligencia artificial y la ley de chips de EE. UU. contra China.\n\nEl único gran activo que cotiza sin pausa, el ==bitcoin, subió un 0,9 % hasta 49.652 $== (≈ +8,6 % en la semana), cerca de los 50.000 $. Hoy vencía un ==gran paquete de opciones sobre criptomonedas==; estos vencimientos suelen «anclar» el precio en los días previos y liberarlo después, así que pueden llegar movimientos más bruscos con tan poca liquidez.",
+ "claves": [
+  "==Navidad: casi todas las bolsas y mercados de bonos cerrados==; valen los cierres del 24.",
+  "Japón y China sí abrieron: ==Nikkei −0,62 % y Shanghái −0,76 %==, sin noticia concreta y con muy poco volumen.",
+  "Pesó la ==toma de beneficios en tecnológicas y chips== tras el rebote de Nochebuena.",
+  "==Bitcoin +0,9 % (49.652 $)==, cerca de los 50.000 $, el día del vencimiento de opciones.",
+  "La mayoría de los fondos no publica VL hoy: el siguiente dato será el del ==lunes 28=="
+ ],
+ "suben": [
+  {
+   "activo": "Bitcoin",
+   "cambio": "+0,94 % (49.652 $)",
+   "por_que": "Sigue el impulso de Nochebuena (+3,3 %) y del ==apetito por riesgo tras la tregua EE. UU.–China==. Con el vencimiento de opciones de hoy y poca liquidez, movimientos pequeños bastan para empujar el precio; ==en la semana sube ≈ 8,6 %==.",
+   "fuentes": [
+    {
+     "t": "KuCoin (Nochebuena)",
+     "u": "https://www.kucoin.com/news/flash/santa-rally-boosts-wall-street-bitcoin-surges-6-on-options-expiry"
+    }
+   ]
+  }
+ ],
+ "bajan": [
+  {
+   "activo": "Shanghái Composite (China)",
+   "cambio": "−0,76 % (3.556)",
+   "por_que": "==Sin noticia concreta==. Continúa la debilidad de diciembre (venía de −0,59 % el 22 y −0,7 % el 23): ==la tregua comercial ya estaba descontada== y la ley de chips de EE. UU. sigue pendiente de la firma de Trump (plazo, 1 de enero). Sesión de muy poco volumen.",
+   "fuentes": [
+    {
+     "t": "Trading Economics (China)",
+     "u": "https://tradingeconomics.com/china/stock-market"
+    }
+   ]
+  },
+  {
+   "activo": "Nikkei 225 (Japón)",
+   "cambio": "−0,62 % (60.242)",
+   "por_que": "Devuelve casi todo el rebote del jueves (+0,7 %). ==Toma de beneficios en chips y valores ligados a la inteligencia artificial==, que ya cayeron con fuerza el 23 (−1,34 %), en una sesión sin Wall Street de referencia y sin inversores extranjeros.",
+   "fuentes": [
+    {
+     "t": "Minkabu (Nikkei, 23-12)",
+     "u": "https://minkabu.jp/news/4691214"
+    }
+   ]
+  }
+ ],
+ "drivers": [
+  {
+   "tema": "Festivo de Navidad",
+   "texto": "==Casi todo el mundo cerrado==: sin cierres de bolsa en EE. UU., Europa, Hong Kong, Corea, Taiwán ni India, y sin mercado de bonos ni futuros de petróleo, gas o metales. Con tan poca liquidez, los pocos mercados abiertos se mueven más por ajustes de posiciones que por noticias.",
+   "fuentes": []
+  },
+  {
+   "tema": "Chips y ley de EE. UU. contra China",
+   "texto": "Asia sigue pendiente de si ==Trump firma la ley de chips antes del 1 de enero==; Pekín amenaza con cortar las tierras raras. La prórroga de la tregua (hasta julio de 2027) calmó el jueves, pero ==el riesgo de los chips no ha desaparecido==, y eso pesa en Tokio y Shanghái.",
+   "fuentes": [
+    {
+     "t": "Euronews",
+     "u": "https://www.euronews.com/2026/12/24/us-and-china-extend-trade-truce-until-july-2027-despite-tensions-over-chip-restrictions"
+    }
+   ]
+  },
+  {
+   "tema": "Vencimiento de opciones de bitcoin",
+   "texto": "El último viernes del año vence ==uno de los mayores paquetes de opciones del año== en Deribit (liquidación a las 08:00 UTC). Tras el vencimiento, el precio queda más libre y, con mercados finos, ==puede moverse con más brusquedad== en los próximos días.",
+   "fuentes": []
+  }
+ ],
+ "tipos": {
+  "texto": "==Hoy no hubo mercado de bonos ni en EE. UU. ni en Europa==, así que los tipos no se movieron: siguen los cierres de Nochebuena, con el ==bono de EE. UU. a 10 años en el 5,03 %== y el 2 años en torno al 4,86 %. El último dato del Banco Central Europeo (BCE) sigue siendo el del día 23: ==AAA de la zona euro a 10 años en el 3,30 %== y 2 años en el 3,03 %.\n\nEl contexto de fondo no cambia: en EE. UU., ==la Reserva Federal (Fed) tiene casi descontada (≈ 85 %) una subida de 0,25 puntos en enero==, lo que mantiene alto el tramo corto, y la prima por plazo (déficit e inflación persistente) sostiene el largo cerca del 5 %. En la zona euro, ==el BCE acaba de subir tipos y el mercado ve ≈ 60 % de otra subida en marzo==. Los diferenciales de Francia, Italia y España no tuvieron sesión. Los bonos vuelven a cotizar el lunes 28.",
+  "puntos": [
+   {
+    "bono": "EE. UU. 2 años",
+    "cambio": "Sin sesión (≈ 4,86 % el 24)",
+    "por_que": "Mercado cerrado. Sigue anclado a la ==subida de la Fed de enero== casi descontada."
+   },
+   {
+    "bono": "EE. UU. 10 años",
+    "cambio": "Sin sesión (5,03 % el 24)",
+    "por_que": "Mercado cerrado. Petróleo a la baja (menos inflación esperada) frente a bolsa al alza (menos refugio) lo dejaron plano el jueves."
+   },
+   {
+    "bono": "Zona euro AAA 10 años (≈ Bund)",
+    "cambio": "Sin sesión (3,30 % el 23)",
+    "por_que": "Mercados europeos cerrados el 24 y el 25. Tendencia al alza por ==un BCE que sube tipos==."
+   },
+   {
+    "bono": "Diferenciales Francia, Italia, España",
+    "cambio": "Sin sesión",
+    "por_que": "Sin cotización; último movimiento, irrelevante en Nochebuena."
+   }
+  ],
+  "fuentes": [
+   {
+    "t": "CNBC (bonos, 24-12)",
+    "u": "https://www.cnbc.com/2026/12/24/us-treasury-yields-holiday-week.html"
+   }
+  ]
+ },
+ "fondos": {
+  "texto": "",
+  "suben": [],
+  "bajan": []
+ },
+ "agenda": [
+  {
+   "fecha": "2026-12-28",
+   "evento": "Reapertura de Wall Street y de casi toda Europa (Londres sigue cerrada el 28)",
+   "por_que_importa": "Primera sesión tras Navidad y primer VL de los fondos desde el 24; poco volumen hasta fin de año, lo que puede exagerar los movimientos."
+  },
+  {
+   "fecha": "2026-12-31",
+   "evento": "Último día del año: sesiones cortas en varias plazas europeas",
+   "por_que_importa": "Cierre de carteras y valor liquidativo de fin de año de los fondos."
+  },
+  {
+   "fecha": "2027-01-01",
+   "evento": "Plazo de Trump para firmar o vetar la ley de chips contra China",
+   "por_que_importa": "Si la firma, Pekín amenaza con vetar las tierras raras: decisivo para chips de EE. UU., Taiwán, Corea y Japón."
+  },
+  {
+   "fecha": "2027-01-08",
+   "evento": "Informe de empleo de EE. UU. de diciembre (previsto)",
+   "por_que_importa": "Último gran dato antes de la Fed: un empleo fuerte confirmaría la subida de enero."
+  },
+  {
+   "fecha": "2027-01-27",
+   "evento": "Decisión de la Fed (reunión 26–27 de enero)",
+   "por_que_importa": "El mercado da ≈ 85 % a una subida de 0,25 puntos."
+  }
+ ],
+ "glosario": [
+  {
+   "sigla": "VL",
+   "def": "Valor liquidativo: precio de cada participación de un fondo, que se calcula una vez por día hábil."
+  },
+  {
+   "sigla": "Fed",
+   "def": "Reserva Federal: banco central de EE. UU."
+  },
+  {
+   "sigla": "BCE",
+   "def": "Banco Central Europeo: fija los tipos de interés de la zona euro."
+  },
+  {
+   "sigla": "AAA",
+   "def": "Máxima calificación crediticia; la curva AAA del BCE equivale, en la práctica, a la deuda alemana (Bund)."
+  },
+  {
+   "sigla": "UTC",
+   "def": "Tiempo universal coordinado: hora de referencia mundial (en invierno, una hora menos que en España peninsular)."
+  },
+  {
+   "sigla": "Vencimiento de opciones",
+   "def": "Día en que expiran contratos que dan derecho a comprar o vender un activo a un precio fijado; puede concentrar movimientos de precio."
+  }
+ ],
+ "generado": "2026-12-25T23:20"
+}
