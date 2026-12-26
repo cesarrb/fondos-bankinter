@@ -1,7 +1,7 @@
 {
  "periodo": "diario",
  "clave": "2026-12-25",
- "fase": "mercado",
+ "fase": "completo",
  "titulo": "Navidad: casi todo cerrado; Tokio y Shanghái ceden y el bitcoin roza los 50.000 $",
  "resumen": "==Día de Navidad: Wall Street, todas las bolsas europeas, Hong Kong, Corea, Taiwán, India y Brasil estuvieron cerradas==, igual que los mercados de bonos de EE. UU. y Europa y los futuros de materias primas. No hay, por tanto, cierres nuevos del S&P 500, del Ibex 35 ni de los tipos de interés: siguen valiendo los de Nochebuena (S&P 500 7.431, Ibex 35 19.532, bono de EE. UU. a 10 años 5,03 %). ==Para los fondos, hoy no se calcula valor liquidativo (VL) en la mayoría==: el próximo será el del lunes 28.\n\nSí cotizaron Japón y China continental, donde el 25 de diciembre es laborable. ==El Nikkei (Japón) bajó un 0,62 %, hasta 60.242 puntos==, y devolvió casi todo el rebote del jueves; ==el índice de Shanghái cedió un 0,76 % (3.556)==, su cierre más bajo en algo más de un mes. ==No encontramos una noticia concreta que lo explique==: con la mayor parte de los inversores internacionales de vacaciones, el volumen fue muy bajo y pesó la ==toma de beneficios en tecnológicas y chips==, el mismo grupo que ya sufrió el martes y el miércoles por las dudas sobre la inteligencia artificial y la ley de chips de EE. UU. contra China.\n\nEl único gran activo que cotiza sin pausa, el ==bitcoin, subió un 0,9 % hasta 49.652 $== (≈ +8,6 % en la semana), cerca de los 50.000 $. Hoy vencía un ==gran paquete de opciones sobre criptomonedas==; estos vencimientos suelen «anclar» el precio en los días previos y liberarlo después, así que pueden llegar movimientos más bruscos con tan poca liquidez.",
  "claves": [
@@ -102,7 +102,7 @@
   ]
  },
  "fondos": {
-  "texto": "",
+  "texto": "==Ningún fondo publicó valor liquidativo (VL) del 25 de diciembre==: de los más de 3.400 que sigue el panel (Bankinter, IronIA y ABANCA), cero tienen precio del día, porque las gestoras de Luxemburgo, Irlanda, España y Francia no calculan en Navidad. Por eso hoy ==no hay ranking de fondos que suben o bajan==.\n\nLo que sí cotizó (Nikkei −0,62 %, Shanghái −0,76 % y el bitcoin) ==se reflejará en el VL del lunes 28== de los fondos de Japón y China que valoran ese día, junto con la sesión del 28 en Europa y EE. UU. Los fondos de Asia que no calcularon el 24 (cerrados por Nochebuena) recogerán además ese día de ==rebote de los chips de Taiwán y Corea==. Para la visión de los fondos en la semana, ver el comentario semanal del 25.",
   "suben": [],
   "bajan": []
  },
@@ -159,5 +159,5 @@
    "def": "Día en que expiran contratos que dan derecho a comprar o vender un activo a un precio fijado; puede concentrar movimientos de precio."
   }
  ],
- "generado": "2026-12-25T23:20"
+ "generado": "2026-12-26T10:00"
 }

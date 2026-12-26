@@ -1,0 +1,490 @@
+{
+ "periodo": "semanal",
+ "clave": "2026-12-25",
+ "inicio": "2026-12-21",
+ "fin": "2026-12-25",
+ "fase": "completo",
+ "titulo": "Semana de Navidad: Europa sube un 2,3 % y la tregua con China salva a los chips",
+ "resumen": "Semana corta (cuatro sesiones en EE. UU., tres y media en Europa) y ==claramente alcista fuera de Asia==. Wall Street sumó su ==«rally de Santa Claus»==: S&P 500 +1,8 % (7.431), Dow Jones +1,95 % (50.539, de nuevo sobre 50.000) y Nasdaq 100 solo +0,6 %. La tecnología se quedó atrás por una montaña rusa: el lunes siguió el rebote de la inteligencia artificial (IA) de la semana anterior, ==el martes el Congreso aprobó una ley que restringe la venta de chips avanzados a China== y S&P Global rebajó la nota de Nvidia (Nasdaq 100 −1,3 %), el miércoles ==Trump dudó en público sobre firmarla== y los chips rebotaron, y el jueves ==EE. UU. y China prorrogaron su tregua comercial hasta el 10 de julio de 2027==. El VIX (volatilidad del S&P 500) bajó un 15 %, hasta 14,8: el mercado entra en fin de año tranquilo.\n\n==Europa fue la gran ganadora==, con cinco sesiones seguidas al alza: Stoxx 600 +2,3 %, ==DAX +3,3 %==, FTSE MIB +2,9 %, CAC 40 +2,8 % e ==Ibex 35 +2,8 % (19.532)==. El mecanismo es de composición: ==sus índices tienen poca tecnología y mucho banco, defensa e industria==, justo lo que se compró mientras la ley de chips castigaba a los fabricantes. Asia fue al revés: ==Taiex (Taiwán) −1,0 %==, Nikkei −0,4 % y Shanghái −1,7 %, porque allí se fabrican los chips; Hong Kong (+3,1 %) y Corea (+1,9 %, gracias al rebote del jueves) se salvaron. India (Sensex −1,8 %) siguió a contracorriente.\n\nEn macro, el dato de la semana fue la ==inflación PCE de noviembre: 3,8 % interanual (3,7 % esperado) y subyacente en el 3,4 %==, máximo en tres años. Elevó al ==85 % la probabilidad de que la Reserva Federal (Fed) suba tipos en enero==, y por eso los bonos de EE. UU. no aprovecharon la caída del crudo: ==el 10 años sube 5 pb, hasta el 5,03 %==. La energía fue la otra montaña rusa: el Brent llegó a 93,9 $ el martes por ==los ataques de los hutíes a Arabia Saudí y de Irán a petroleros==, y lo devolvió todo cuando ==Trump descartó atacar Irán== y subieron las reservas de EE. UU.; acaba la semana casi plano (+0,9 % en el contrato continuo, 90,8 $). ==El gas europeo (TTF) se hunde un 11 % (63,8 €/MWh)==, mínimo desde agosto, por el gas licuado de EE. UU. y un tiempo suave. El viernes, Navidad, casi todo cerró; ==el bitcoin ganó un 8,6 % en la semana (49.652 $)==.",
+ "claves": [
+  "==Europa +2,3 % (Stoxx 600) e Ibex 35 +2,8 %==: bancos, defensa e industria, con poca tecnología en sus índices.",
+  "Los chips, en montaña rusa: ==ley de EE. UU. contra China el martes==, dudas de Trump el miércoles y ==prórroga de la tregua hasta julio de 2027== el jueves.",
+  "==Inflación PCE 3,8 %==: el mercado da un 85 % a otra subida de la Fed en enero; el 10 años de EE. UU. cierra en el 5,03 % (+5 pb).",
+  "Petróleo de ida y vuelta (Brent 93,9 $ el martes, 90,8 $ el jueves) y ==gas europeo −11 %==.",
+  "Asia de chips a la baja (==Taiex −1,0 %, Shanghái −1,7 %==) e India, de nuevo la peor (−1,8 %).",
+  "Fondos: ==renta variable +1,25 % de mediana==; arriba ciberseguridad, defensa, Alemania y energía; abajo Taiwán, chips asiáticos e India."
+ ],
+ "suben": [
+  {
+   "activo": "Bitcoin",
+   "cambio": "+8,64 % (49.652 $)",
+   "por_que": "Rebote del apetito por riesgo y ==compras forzadas de quienes apostaban a la baja== antes del gran vencimiento de opciones del día de Navidad; el martes subió un 6,7 % tras unas notas de investigación de Anthropic sobre criptografía resistente a ordenadores cuánticos.",
+   "fuentes": [
+    {
+     "t": "KuCoin (bitcoin y opciones)",
+     "u": "https://www.kucoin.com/news/flash/santa-rally-boosts-wall-street-bitcoin-surges-6-on-options-expiry"
+    }
+   ]
+  },
+  {
+   "activo": "DAX (Alemania)",
+   "cambio": "+3,30 % (26.306)",
+   "por_que": "El mejor gran índice europeo: ==defensa (Rheinmetall), bancos (Commerzbank) e industria==, sin apenas chips. Solo cotizó hasta el 23 (cerrado en Nochebuena).",
+   "fuentes": [
+    {
+     "t": "WMBD/Reuters (bancos y defensa)",
+     "u": "https://wmbdradio.com/2026/12/22/european-shares-rise-as-banks-defence-stocks-gain-tech-lags/"
+    },
+    {
+     "t": "XTB (defensa y chips, 21-12)",
+     "u": "https://xtb.com/int/market-analysis/news-and-research/market-wrap-defence-and-chip-stocks-drive-european-gains-21-12-2026"
+    }
+   ]
+  },
+  {
+   "activo": "Hang Seng (Hong Kong)",
+   "cambio": "+3,14 % (22.697)",
+   "por_que": "==Menos expuesto a la ley de chips== que Taiwán o Corea y gran beneficiado de la ==prórroga de la tregua== comercial: desaparece el riesgo de nuevos aranceles en enero.",
+   "fuentes": [
+    {
+     "t": "Euronews (tregua EE. UU.–China)",
+     "u": "https://www.euronews.com/2026/12/24/us-and-china-extend-trade-truce-until-july-2027-despite-tensions-over-chip-restrictions"
+    }
+   ]
+  },
+  {
+   "activo": "FTSE MIB (Italia) / CAC 40 / Ibex 35",
+   "cambio": "+2,85 % / +2,79 % / +2,78 %",
+   "por_que": "==Bancos (UniCredit, Santander, BBVA) y defensa (Leonardo, Indra)==: tipos altos y un BCE que sube mejoran el margen de la banca, y el gasto en defensa sigue de fondo. El Ibex cierra en 19.532 puntos.",
+   "fuentes": [
+    {
+     "t": "WMBD/Reuters (bancos y defensa)",
+     "u": "https://wmbdradio.com/2026/12/22/european-shares-rise-as-banks-defence-stocks-gain-tech-lags/"
+    },
+    {
+     "t": "mlq.ai (Nochebuena en Europa)",
+     "u": "https://mlq.ai/news/ftse-100-and-stoxx-600-edge-higher-in-christmas-eve-half-day-as-xetra-shuts/"
+    }
+   ]
+  },
+  {
+   "activo": "Dow Jones / S&P 500",
+   "cambio": "+1,95 % / +1,78 %",
+   "por_que": "==Siete sesiones seguidas al alza== del S&P 500 hasta Nochebuena: rally de fin de año, tregua con China y un petróleo que baja (menos inflación esperada). El Dow, con menos tecnología, lo hizo mejor que el Nasdaq.",
+   "fuentes": [
+    {
+     "t": "Euronews (tregua EE. UU.–China)",
+     "u": "https://www.euronews.com/2026/12/24/us-and-china-extend-trade-truce-until-july-2027-despite-tensions-over-chip-restrictions"
+    },
+    {
+     "t": "CNBC (bonos, 24-12)",
+     "u": "https://www.cnbc.com/2026/12/24/us-treasury-yields-holiday-week.html"
+    }
+   ]
+  },
+  {
+   "activo": "Cobre",
+   "cambio": "+1,34 %",
+   "por_que": "==Apetito por riesgo y tregua comercial==: el cobre es la materia prima más ligada a la industria china.",
+   "fuentes": [
+    {
+     "t": "Euronews (tregua EE. UU.–China)",
+     "u": "https://www.euronews.com/2026/12/24/us-and-china-extend-trade-truce-until-july-2027-despite-tensions-over-chip-restrictions"
+    }
+   ]
+  }
+ ],
+ "bajan": [
+  {
+   "activo": "Gas natural europeo (TTF)",
+   "cambio": "−10,95 % (63,8 €/MWh)",
+   "por_que": "==Llegada récord de gas natural licuado (GNL) de EE. UU.== y previsiones de tiempo más suave: más oferta y menos demanda de calefacción. Mínimo desde agosto.",
+   "fuentes": [
+    {
+     "t": "Pricepedia (gas europeo)",
+     "u": "https://www.pricepedia.it/en/magazine/article/2026/12/21/european-gas-prices-hit-their-lowest-levels-since-august/"
+    }
+   ]
+  },
+  {
+   "activo": "Sensex (India)",
+   "cambio": "−1,76 %",
+   "por_que": "Bolsa a contracorriente toda la semana: ==venta de extranjeros, banca pública y farmacéuticas==, y valoraciones caras frente al resto de emergentes.",
+   "fuentes": [
+    {
+     "t": "Business Recorder (India)",
+     "u": "https://www.brecorder.com/news/40454621/indian-share-benchmarks-end-at-one-month-low-public-sector-banks-pharma-stocks-drag"
+    }
+   ]
+  },
+  {
+   "activo": "Shanghái Composite (China)",
+   "cambio": "−1,71 % (3.558)",
+   "por_que": "==La tregua ya estaba descontada== y la ley de chips pesa sobre la tecnología local; además cotizó el día de Navidad (−0,76 %) con muy poco volumen. Mínimo de algo más de un mes.",
+   "fuentes": [
+    {
+     "t": "Euronews (tregua EE. UU.–China)",
+     "u": "https://www.euronews.com/2026/12/24/us-and-china-extend-trade-truce-until-july-2027-despite-tensions-over-chip-restrictions"
+    }
+   ]
+  },
+  {
+   "activo": "Taiex (Taiwán)",
+   "cambio": "−1,03 %",
+   "por_que": "==−2,2 % el martes y −3,6 % el miércoles por la ley de chips==: TSMC, MediaTek y sus proveedores venden mucho a China. El rebote del jueves (+2,1 %) no bastó.",
+   "fuentes": [
+    {
+     "t": "CNBC (Nvidia y ley de chips)",
+     "u": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html"
+    },
+    {
+     "t": "Korea JoongAng Daily (Kospi)",
+     "u": "https://www.koreajoongangdaily.com/business/kospi-slides-over-2-as-concerns-over-ai-boom-sustainability-rise/13036010"
+    }
+   ]
+  },
+  {
+   "activo": "Oro",
+   "cambio": "−0,85 % (3.647 $)",
+   "por_que": "==Tipos reales altos (10 años de EE. UU. sobre el 5 %)== y la subida de la Fed casi descontada: el oro no paga intereses. Recuperó algo el jueves con el dólar más débil.",
+   "fuentes": [
+    {
+     "t": "The Hill (TIR al alza)",
+     "u": "https://thehill.com/business/6295007-bond-yields-rise-inflation-data"
+    }
+   ]
+  },
+  {
+   "activo": "Nikkei 225 (Japón)",
+   "cambio": "−0,39 % (60.245)",
+   "por_que": "==Chips y valores de IA a la baja== por la ley de EE. UU.; el lunes había subido un 1,6 % con defensa y SoftBank.",
+   "fuentes": [
+    {
+     "t": "Korea JoongAng Daily (Kospi)",
+     "u": "https://www.koreajoongangdaily.com/business/kospi-slides-over-2-as-concerns-over-ai-boom-sustainability-rise/13036010"
+    }
+   ]
+  },
+  {
+   "activo": "VIX (volatilidad del S&P 500)",
+   "cambio": "−14,8 % (14,8)",
+   "por_que": "Bolsas al alza, tregua comercial y ==semana festiva con poco volumen==: menos demanda de coberturas.",
+   "fuentes": [
+    {
+     "t": "CNBC (bonos, 24-12)",
+     "u": "https://www.cnbc.com/2026/12/24/us-treasury-yields-holiday-week.html"
+    }
+   ]
+  }
+ ],
+ "drivers": [
+  {
+   "tema": "Ley de chips contra China",
+   "texto": "==El Congreso aprobó (331–0) endurecer la exportación de chips avanzados a China== y Trump tiene hasta el ==1 de enero para firmarla o vetarla==. El mecanismo: menos ventas a China = ==menos beneficios esperados para Nvidia, AMD, TSMC, Samsung o SK Hynix== y sus proveedores de maquinaria (ASML). Por eso cayeron Taiwán, Corea y los chips europeos el martes, y rebotaron cuando Trump dudó en público el miércoles. Pekín amenaza con cortar las tierras raras si se firma.",
+   "fuentes": [
+    {
+     "t": "Fortune (ley de chips)",
+     "u": "https://fortune.com/2026/12/22/nvidias-300-billion-day-meets-a-331-0-vote-and-a-156-billion-dip-tech-chips-geopolitics-china/"
+    },
+    {
+     "t": "Yahoo Finance (explicador ley de chips)",
+     "u": "https://finance.yahoo.com/news/explainer-nvidia-scandal-trump-must-174658135.html"
+    },
+    {
+     "t": "CNBC (Nvidia y ley de chips)",
+     "u": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html"
+    }
+   ]
+  },
+  {
+   "tema": "Tregua comercial EE. UU.–China",
+   "texto": "==Prórroga de seis meses, hasta el 10 de julio de 2027==: se mantienen los aranceles actuales y China sigue vendiendo tierras raras. ==Desaparece el riesgo de escalada arancelaria en enero==, lo que dio el empujón final a Wall Street, Hong Kong y el cobre en Nochebuena.",
+   "fuentes": [
+    {
+     "t": "Euronews (tregua EE. UU.–China)",
+     "u": "https://www.euronews.com/2026/12/24/us-and-china-extend-trade-truce-until-july-2027-despite-tensions-over-chip-restrictions"
+    },
+    {
+     "t": "Fox Business (tregua)",
+     "u": "https://www.foxbusiness.com/politics/trump-extends-china-trade-truce-chip-export-curbs"
+    }
+   ]
+  },
+  {
+   "tema": "Inflación PCE y Reserva Federal (Fed)",
+   "texto": "El índice de precios del consumo personal (PCE), el preferido por la Fed, subió al ==3,8 % (subyacente 3,4 %, máximo en tres años)== y el PIB del tercer trimestre se revisó al 4,3 % anualizado. ==El mercado da un 85 % a una subida de 0,25 puntos en enero==. La bolsa lo encajó porque estaba casi descontado; los bonos, no tanto.",
+   "fuentes": [
+    {
+     "t": "FX Empire (PCE y Fed)",
+     "u": "https://www.fxempire.com/forecasts/article/nasdaq-100-and-sp-500-pce-inflation-report-puts-january-fed-hike-bets-to-the-test-1654652"
+    },
+    {
+     "t": "CoinAlertNews (PCE y subida de enero)",
+     "u": "https://coinalertnews.com/news/2026/12/23/pce-lifts-january-hike-odds"
+    }
+   ]
+  },
+  {
+   "tema": "Golfo Pérsico y energía",
+   "texto": "==Ataques de los hutíes a instalaciones saudíes y de Irán a petroleros== cerca de Ormuz llevaron el Brent a 93,9 $ el martes; ==Trump descartó una acción militar inmediata contra Irán== y las reservas de crudo de EE. UU. subieron, y el precio volvió a 88–91 $. En gas, la oferta de GNL tumbó el TTF un 11 %. ==Menos energía = menos inflación esperada==, un alivio para Europa.",
+   "fuentes": [
+    {
+     "t": "investingLive (ataques en el Golfo)",
+     "u": "https://investinglive.com/commodities/oil-prices-jump-as-houthis-attack-saudi-energy-and-iran-renews-shipping-attacks/"
+    },
+    {
+     "t": "Arab News (Trump e Irán)",
+     "u": "https://www.arabnews.com/energy/oil-prices-fall-after-trump-says-no-immediate-plan-on-iran-3017491"
+    },
+    {
+     "t": "Pricepedia (gas europeo)",
+     "u": "https://www.pricepedia.it/en/magazine/article/2026/12/21/european-gas-prices-hit-their-lowest-levels-since-august/"
+    }
+   ]
+  },
+  {
+   "tema": "Rotación hacia Europa: bancos y defensa",
+   "texto": "Mientras la tecnología sufría, ==el dinero se fue a bancos, defensa e industria europeos==. La banca gana con tipos altos (el BCE subió la semana anterior y el mercado ve otra subida en marzo); la defensa, con presupuestos al alza. Resultado: ==Europa supera a EE. UU. por segunda semana==.",
+   "fuentes": [
+    {
+     "t": "WMBD/Reuters (bancos y defensa)",
+     "u": "https://wmbdradio.com/2026/12/22/european-shares-rise-as-banks-defence-stocks-gain-tech-lags/"
+    },
+    {
+     "t": "XTB (defensa y chips, 21-12)",
+     "u": "https://xtb.com/int/market-analysis/news-and-research/market-wrap-defence-and-chip-stocks-drive-european-gains-21-12-2026"
+    }
+   ]
+  }
+ ],
+ "tipos": {
+  "texto": "En EE. UU., ==los tipos subieron en toda la curva unos 5 pb==: el 2 años, de 4,81 % a ≈ 4,86 %; el 10 años, de 4,98 % a ==5,03 %==; y el 30 años, de 5,37 % a 5,43 %. Pesaron dos fuerzas al alza: ==una inflación PCE peor de lo esperado== (más probable la subida de la Fed en enero, 85 %) y ==unas bolsas en máximos que no piden bonos como refugio==. La caída del petróleo (menos inflación esperada) frenó el movimiento, y el diferencial de los bonos de alto rendimiento (high yield) se estrechó 10 pb (3,55 %), señal de apetito por riesgo. La volatilidad de los bonos (índice MOVE) bajó un 5 %.\n\nEn la zona euro, ==la curva AAA del Banco Central Europeo (BCE) subió unos 6 pb en el 2 y en el 10 años== (3,03 % y 3,30 % al día 23), con el Bund en máximos de dos semanas y media. El mecanismo: ==el BCE subió tipos la semana anterior y el mercado da ≈ 60 % a otra subida en marzo==, más el contagio de EE. UU. y la ausencia de demanda de refugio con las bolsas al alza. El hundimiento del gas restó presión. ==Los diferenciales de la periferia apenas se movieron==: España ≈ 55 pb, Italia ≈ 100 pb y Francia ≈ 134 pb (más que Italia, por su riesgo fiscal y político). Alemania no cotizó el 24 y el 25.",
+  "puntos": [
+   {
+    "bono": "EE. UU. 2 años",
+    "cambio": "+5 pb (≈ 4,86 %)",
+    "por_que": "==La subida de la Fed de enero, casi descontada (85 %)== tras el PCE; el tramo corto sigue al banco central.",
+    "fuentes": [
+     {
+      "t": "CoinAlertNews (PCE y subida de enero)",
+      "u": "https://coinalertnews.com/news/2026/12/23/pce-lifts-january-hike-odds"
+     },
+     {
+      "t": "CNBC (bonos, 24-12)",
+      "u": "https://www.cnbc.com/2026/12/24/us-treasury-yields-holiday-week.html"
+     }
+    ]
+   },
+   {
+    "bono": "EE. UU. 10 años",
+    "cambio": "+5 pb (5,03 %)",
+    "por_que": "==Inflación persistente y sin demanda de refugio==; el petróleo a la baja impidió que pasara del 5,05 %.",
+    "fuentes": [
+     {
+      "t": "The Hill (TIR al alza)",
+      "u": "https://thehill.com/business/6295007-bond-yields-rise-inflation-data"
+     },
+     {
+      "t": "CNBC (bonos, semana festiva)",
+      "u": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html"
+     }
+    ]
+   },
+   {
+    "bono": "Zona euro AAA 10 años (≈ Bund)",
+    "cambio": "+6 pb (3,30 %)",
+    "por_que": "==Un BCE que sube tipos== y contagio de EE. UU.; el gas barato frenó el movimiento."
+   },
+   {
+    "bono": "Diferenciales Francia, Italia, España",
+    "cambio": "Sin cambios relevantes",
+    "por_que": "Bolsas al alza y sin noticias fiscales: ==Francia sigue pagando más que Italia== (≈ 134 frente a ≈ 100 pb)."
+   }
+  ],
+  "fuentes": [
+   {
+    "t": "CNBC (bonos, semana festiva)",
+    "u": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html"
+   },
+   {
+    "t": "CNBC (bonos, 24-12)",
+    "u": "https://www.cnbc.com/2026/12/24/us-treasury-yields-holiday-week.html"
+   },
+   {
+    "t": "The Hill (TIR al alza)",
+    "u": "https://thehill.com/business/6295007-bond-yields-rise-inflation-data"
+   }
+  ]
+ },
+ "fondos": {
+  "texto": "Con 3.405 fondos (1.301 de Bankinter, 1.996 de IronIA y 108 de ABANCA), ==renta variable +1,25 % de mediana==, mixtos +0,41 %, alternativos +0,08 %, monetarios +0,04 %, ==renta fija +0,01 % (plana, con tipos +5 pb)== y materias primas e inmobiliario −0,24 %. Ojo a la ventana: ==la mayoría de los fondos solo tiene VL hasta el 23 o el 24== (Navidad sin valor liquidativo), así que los de Asia no recogen el rebote de Nochebuena.\n\nArriba, ==ciberseguridad, defensa, Alemania, Italia, España, nórdicos y energía==: el mapa de la rotación hacia Europa y del petróleo caro del martes. Abajo, ==Taiwán y los chips asiáticos (−4 % a −5 %)== por la ley de EE. UU., ==tecnología y «energía inteligente» cargadas de semiconductores== (−3 % a −4 %), China A e India. El euro apenas se movió frente al dólar (1,0704 → 1,0695), así que ==casi no hubo efecto divisa==. Dos datos raros: ==Merch-Oportunidades (−5,5 %) devuelve el salto anómalo de la semana pasada== (+13,5 %, en dudosos), e Incometric Global Valor mide desde el 15 porque llevaba el VL atrasado.",
+  "suben": [
+   {
+    "isin": "LU2286300988",
+    "por_que": "Allianz Cyber Security: ==ciberseguridad casi pura (99 % tecnología, 92 % EE. UU.)==: Rubrik, CrowdStrike, Palo Alto, Cloudflare. ==El sector subió con fuerza el lunes 21== y, al ser software, no le afecta la ley de chips."
+   },
+   {
+    "isin": "LU1822851884",
+    "por_que": "Finserve Global Defence: ==defensa europea y nórdica== (Kongsberg, Leonardo, Saab, Rheinmetall, Indra), lo que más se compró en Europa toda la semana."
+   },
+   {
+    "isin": "LU0048580004",
+    "por_que": "Fidelity Germany: ==Siemens, Airbus, Siemens Energy, Allianz, MTU==; industria, defensa y aseguradoras con un ==DAX +3,3 %==."
+   },
+   {
+    "isin": "LU0471596287",
+    "por_que": "Incometric Global Valor: ==su semana empieza el 15 (VL atrasado)==, así que suma el rebote de mediados de diciembre; no es comparable con el resto."
+   },
+   {
+    "isin": "LU0922334643",
+    "por_que": "Fidelity Nordic: ==Nordea (banca), Okeanis (petroleros), Vestas, Telenor==; banca y transporte de crudo con el petróleo y los fletes al alza por los ataques en el Golfo."
+   },
+   {
+    "isin": "IE00B5648R31",
+    "por_que": "Man Japan CoreAlpha (cubierto a euros): ==«value» japonés (Mitsui, Honda, Toyota, Mitsubishi)== sin chips; ganó mientras el Nikkei caía por la tecnología, y la cobertura elimina el efecto yen."
+   },
+   {
+    "isin": "LU0374901568",
+    "por_que": "Schroder Global Energy: ==Shell, Exxon, Galp, Chevron==; el ==WTI subió un 3,1 % el martes== por los ataques, y el fondo valoró antes de buena parte de la caída posterior."
+   },
+   {
+    "isin": "LU0922333322",
+    "por_que": "Fidelity Italy: ==bancos italianos (UniCredit, Intesa) y Leonardo== con un FTSE MIB +2,9 %."
+   }
+  ],
+  "bajan": [
+   {
+    "isin": "ES0162305033",
+    "por_que": "Merch-Oportunidades: ==dato raro==. Devuelve el +13,5 % anómalo de la semana anterior (estaba en dudosos); probable corrección del VL, no una pérdida real de mercado."
+   },
+   {
+    "isin": "LU2228268293",
+    "por_que": "Quadriga Investors IG: fondo alternativo de ==seguimiento de tendencias (futuros)==; ==sin noticia concreta==: el giro del petróleo y del gas y la subida de los bonos le pillaron a contrapié."
+   },
+   {
+    "isin": "LU0401357313",
+    "por_que": "JPM Taiwan: ==TSMC, MediaTek, ASE (74 % tecnología)==; su VL llega hasta el 23, ==tras −2,2 % y −3,6 % del Taiex por la ley de chips==, sin el rebote del 24."
+   },
+   {
+    "isin": "LU0270816068",
+    "por_que": "Schroder Taiwanese Equity (en USD): ==misma cartera de chips taiwaneses==; −5,1 % en dólares y −4,9 % en euros: ==el ligero avance del dólar hasta el 23 amortiguó la caída==."
+   },
+   {
+    "isin": "LU1381420600",
+    "por_que": "Mirae ESG Asia Great Consumer (cubierto a euros): pese al nombre, ==Samsung, TSMC y SK Hynix pesan un 27 %== y casi el 80 % es tecnología; justo lo que castigó la ley de chips."
+   },
+   {
+    "isin": "LU0336299580",
+    "por_que": "Mirae ESG Asia Sector Leader: ==Samsung, TSMC, SK Hynix y maquinaria china de chips (AMEC, NAURA)==; mismo golpe."
+   },
+   {
+    "isin": "IE0006TUI4G7",
+    "por_que": "Polar Capital Smart Energy: ==semiconductores de potencia y óptica (Coherent, Marvell, Lumentum, Analog Devices)==, 70 % tecnología; Marvell fue de las más castigadas el martes."
+   },
+   {
+    "isin": "LU1861216510",
+    "por_que": "BGF Next Generation Technology: ==Lumentum, Nvidia, Micron, SanDisk==; chips de memoria e IA, la parte de la tecnología que más sufrió la ley y la rebaja de Nvidia."
+   }
+  ],
+  "por_clase": [
+   {
+    "clase": "Renta variable",
+    "texto": "Mediana +1,25 % (1.653 fondos): ==Europa y sectores cíclicos arriba, chips asiáticos abajo==."
+   },
+   {
+    "clase": "Renta fija",
+    "texto": "Mediana +0,01 % (1.053): el cupón compensó la ==subida de tipos de 5–6 pb==."
+   },
+   {
+    "clase": "Mixtos",
+    "texto": "Mediana +0,41 % (433): la parte de bolsa tiró y la de bonos se quedó plana."
+   }
+  ]
+ },
+ "agenda": [
+  {
+   "fecha": "2026-12-28",
+   "evento": "Reapertura de Wall Street y casi toda Europa (Londres cerrada)",
+   "por_que_importa": "Primer VL de los fondos desde el 24; poco volumen, movimientos exagerados."
+  },
+  {
+   "fecha": "2026-12-31",
+   "evento": "Último día del año, sesiones cortas en Europa",
+   "por_que_importa": "VL de cierre de año y ajustes de carteras."
+  },
+  {
+   "fecha": "2027-01-01",
+   "evento": "Plazo de Trump para firmar o vetar la ley de chips contra China",
+   "por_que_importa": "Decisivo para fondos de Taiwán, Corea, Japón y tecnología; Pekín amenaza con las tierras raras."
+  },
+  {
+   "fecha": "2027-01-08",
+   "evento": "Informe de empleo de EE. UU. de diciembre (previsto)",
+   "por_que_importa": "Último gran dato antes de la Fed: un empleo fuerte confirmaría la subida de enero."
+  },
+  {
+   "fecha": "2027-01-27",
+   "evento": "Decisión de la Fed (reunión 26–27 de enero)",
+   "por_que_importa": "El mercado da ≈ 85 % a una subida de 0,25 puntos."
+  }
+ ],
+ "glosario": [
+  {
+   "sigla": "IA",
+   "def": "Inteligencia artificial."
+  },
+  {
+   "sigla": "Fed",
+   "def": "Reserva Federal: banco central de EE. UU."
+  },
+  {
+   "sigla": "BCE",
+   "def": "Banco Central Europeo."
+  },
+  {
+   "sigla": "PCE",
+   "def": "Índice de precios del consumo personal (Personal Consumption Expenditures): la medida de inflación que más mira la Fed."
+  },
+  {
+   "sigla": "PIB",
+   "def": "Producto interior bruto."
+  },
+  {
+   "sigla": "pb",
+   "def": "Puntos básicos: 1 pb = 0,01 puntos porcentuales."
+  },
+  {
+   "sigla": "TIR",
+   "def": "Tasa interna de rentabilidad: lo que rinde un bono si se compra hoy y se mantiene hasta el vencimiento."
+  },
+  {
+   "sigla": "AAA",
+   "def": "Máxima calificación crediticia; la curva AAA del BCE equivale en la práctica al Bund alemán."
+  },
+  {
+   "sigla": "VIX",
+   "def": "Índice de volatilidad implícita del S&P 500 («índice del miedo»)."
+  },
+  {
+   "sigla": "MOVE",
+   "def": "Índice de volatilidad de los bonos del Tesoro de EE. UU."
+  },
+  {
+   "sigla": "TTF",
+   "def": "Title Transfer Facility: mercado de referencia del gas natural en Europa (Países Bajos)."
+  },
+  {
+   "sigla": "GNL",
+   "def": "Gas natural licuado, transportado en barco."
+  },
+  {
+   "sigla": "VL",
+   "def": "Valor liquidativo: precio diario de la participación de un fondo."
+  },
+  {
+   "sigla": "High yield",
+   "def": "Bonos de alto rendimiento: deuda de empresas con peor calificación crediticia."
+  }
+ ],
+ "generado": "2026-12-26T10:05"
+}
