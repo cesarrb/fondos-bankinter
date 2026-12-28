@@ -1,0 +1,448 @@
+{
+ "periodo": "diario",
+ "clave": "2026-12-28",
+ "fase": "mercado",
+ "titulo": "Ataque de EE. UU. a Cuba y ley de chips: Wall Street cede y Europa sube por séptimo día",
+ "resumen": "Primera sesión tras Navidad, con poco volumen y Londres cerrada (festivo sustitutivo del Boxing Day). La noticia que marcó la apertura fue ==un ataque aéreo de EE. UU. contra instalaciones militares en el puerto de La Habana==; Trump habló de una «amenaza inminente» de drones y misiles cubanos y no descartó más ataques. El mecanismo en bolsa fue limitado porque ==Cuba apenas pesa en la economía mundial==, pero añadió aversión al riesgo: el S&P 500 llegó a caer un 0,5 % y cerró ==−0,16 % (7.419)==, el Nasdaq 100 −0,28 % y el Dow −0,11 % (50.482). Cayeron cruceros y aerolíneas, y subieron ligeramente las de defensa (Lockheed Martin, Northrop Grumman, RTX). Las pequeñas (Russell 2000) cedieron un 0,34 %.\n\nEl otro lastre fueron ==los chips: la ley de control de exportaciones de semiconductores a China== (aprobada por unanimidad en el Congreso; Trump tiene hasta el 1 de enero para firmarla o dejar que entre en vigor). En Asia fue el gran tema: ==Kospi (Corea) −1,9 %, con SK hynix −3,7 % y Samsung −2,7 %==, Hang Seng (Hong Kong) −1,2 % con la china SMIC (Semiconductor Manufacturing International Corporation) muy castigada, Taiex (Taiwán) −0,45 % y Nikkei (Japón) −0,5 %. En Samsung pesó además que hoy era el último día para cobrar su dividendo anual.\n\nEuropa fue a contracorriente: ==Stoxx 600 +0,44 % (661,5), séptima sesión seguida al alza y máximo de siete semanas==; DAX +0,57 %, Euro Stoxx 50 +0,53 %, FTSE MIB +0,40 %, SMI +0,50 %, CAC 40 +0,23 % e Ibex 35 plano (+0,03 %, 19.538). Las petroleras tiraron del índice mientras ==ASML (la mayor tecnológica europea) fue el que más bajó== por la ley de chips. Parte de la subida en Alemania, Italia y Suiza es de puesta al día: no cotizaron el 24.\n\nEn materias primas, ==el gas natural de EE. UU. se hundió un 20 % (2,75 $)== por previsiones de un enero más templado de lo normal, producción récord y almacenes por encima de la media. El Brent bajó un 3 % (88,1 $) y el WTI un 1 % (80,1 $): ==la oferta de EE. UU. de hablar directamente con Irán rebaja la prima de riesgo==, aunque los ataques a petroleros cerca de Omán frenan la caída. ==El oro cayó un 1,1 % (3.607 $)== y la plata un 0,9 %: el dólar se fortaleció (DXY +0,35 %; euro −0,17 %, a 1,0677 $) y ==el mercado da un 85 % a que la Reserva Federal (Fed) suba tipos en enero==, lo que encarece no tener rentabilidad. Los tipos apenas se movieron (10 años de EE. UU. en el 5,04 %). El VIX subió un 4,1 % (15,4) y el bitcoin cedió un 1,1 % (≈ 48.650 $).",
+ "claves": [
+  "==Ataque de EE. UU. a Cuba==: aversión al riesgo moderada; S&P 500 −0,16 % y Nasdaq 100 −0,28 %; defensa al alza, aerolíneas y cruceros a la baja.",
+  "==Ley de chips contra China==: Kospi −1,9 % (SK hynix −3,7 %), Hang Seng −1,2 % y ASML lidera las caídas en Europa.",
+  "Europa sigue subiendo: ==Stoxx 600 +0,44 %, séptima sesión al alza==; DAX +0,57 %, Ibex 35 plano; Londres cerrada.",
+  "==Gas de EE. UU. −20 %== por un enero más templado; Brent −3 % (88,1 $) por la vía de diálogo con Irán.",
+  "==Oro −1,1 % por dólar firme y apuestas de subida de la Fed en enero (≈ 85 %)==; se publican las actas de la Fed el miércoles 30."
+ ],
+ "suben": [
+  {
+   "activo": "DAX (Alemania)",
+   "cambio": "+0,57 %",
+   "por_que": "Recupera dos sesiones (no cotizó el 24) y se apoya en ==industriales y energía==; la ley de chips pesa menos en un índice con poca tecnología de semiconductores.",
+   "fuentes": [
+    {
+     "t": "Yahoo Finance (Europa)",
+     "u": "https://finance.yahoo.com/markets/world-indices/articles/european-stocks-close-higher-again-191828424.html"
+    },
+    {
+     "t": "News.az (Anadolu)",
+     "u": "https://news.az/news/european-markets-close-higher-amid-rising-tensions"
+    }
+   ]
+  },
+  {
+   "activo": "Euro Stoxx 50",
+   "cambio": "+0,53 %",
+   "por_que": "==Petroleras al alza== compensan la caída de ASML; Europa sigue la inercia de la tregua comercial EE. UU.–China de la semana pasada.",
+   "fuentes": [
+    {
+     "t": "Business Recorder",
+     "u": "https://www.brecorder.com/news/40455634/european-shares-muted-as-energy-gains-offset-tech-losses"
+    }
+   ]
+  },
+  {
+   "activo": "Stoxx Europe 600",
+   "cambio": "+0,44 %",
+   "por_que": "==Séptima sesión seguida al alza y máximo de siete semanas==; poco volumen, sin noticias europeas propias y el ataque a Cuba visto como un riesgo lejano.",
+   "fuentes": [
+    {
+     "t": "News.az (Anadolu)",
+     "u": "https://news.az/news/european-markets-close-higher-amid-rising-tensions"
+    },
+    {
+     "t": "Business Recorder",
+     "u": "https://www.brecorder.com/news/40455634/european-shares-muted-as-energy-gains-offset-tech-losses"
+    }
+   ]
+  },
+  {
+   "activo": "SMI (Suiza)",
+   "cambio": "+0,50 %",
+   "por_que": "Puesta al día tras el cierre del 24; ==las defensivas (farmacia, consumo) atraen== cuando sube la tensión geopolítica.",
+   "fuentes": [
+    {
+     "t": "Yahoo Finance (Europa)",
+     "u": "https://finance.yahoo.com/markets/world-indices/articles/european-stocks-close-higher-again-191828424.html"
+    }
+   ]
+  },
+  {
+   "activo": "Gas natural europeo (TTF)",
+   "cambio": "+3,3 %",
+   "por_que": "Sin noticia concreta: ==rebote técnico tras −4 % el día 24== y nervios por los ataques a petroleros cerca de Omán, que afectan también al gas natural licuado de Oriente Medio."
+  },
+  {
+   "activo": "Dólar (índice DXY)",
+   "cambio": "+0,35 %",
+   "por_que": "==Huida a refugio por el ataque a Cuba== y tipos de EE. UU. por encima del 5 % con la Fed subiendo: el dólar paga más que el euro o el yen.",
+   "fuentes": [
+    {
+     "t": "Yahoo Finance (dólar)",
+     "u": "https://finance.yahoo.com/markets/articles/wall-street-slips-dollar-rises-144540292.html"
+    }
+   ]
+  },
+  {
+   "activo": "VIX (volatilidad S&P 500)",
+   "cambio": "+4,1 % (15,4)",
+   "por_que": "Sube el coste de protegerse por la ==sorpresa geopolítica== y la ley de chips, aunque sigue en niveles bajos.",
+   "fuentes": [
+    {
+     "t": "Yahoo Finance",
+     "u": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html"
+    }
+   ]
+  }
+ ],
+ "bajan": [
+  {
+   "activo": "Gas natural EE. UU. (Henry Hub)",
+   "cambio": "−20,3 %",
+   "por_que": "==Previsiones de temperaturas por encima de lo normal hasta el 11 de enero== recortan la demanda de calefacción; con ==producción récord y almacenes un 6,6 % sobre la media de cinco años==, sobra gas. El vencimiento cercano del contrato de enero y el poco volumen exageran la caída.",
+   "fuentes": [
+    {
+     "t": "Bloomberg (gas)",
+     "u": "https://bloomberg.com/news/articles/2026-12-28/us-natural-gas-plunges-by-most-in-10-months-on-warm-forecasts"
+    },
+    {
+     "t": "FXEmpire (gas)",
+     "u": "https://www.fxempire.com/forecasts/article/henry-hub-drops-8-as-warm-january-forecast-hits-gas-outlook-1655729"
+    }
+   ]
+  },
+  {
+   "activo": "Petróleo Brent",
+   "cambio": "−3,0 % (88,1 $)",
+   "por_que": "==EE. UU. propone negociar directamente con Irán==: si hay diálogo, baja el riesgo de cortes en el estrecho de Ormuz y cae la prima geopolítica. Los ataques a petroleros cerca de Omán limitaron la caída. El cambio de contrato de referencia a fin de mes puede exagerar el dato.",
+   "fuentes": [
+    {
+     "t": "CNBC (petróleo)",
+     "u": "https://www.cnbc.com/2026/12/28/oil-price-today-wti-brent-hormuz.html"
+    },
+    {
+     "t": "Yahoo Finance (petróleo)",
+     "u": "https://finance.yahoo.com/energy/articles/oil-slips-below-90-iran-014053436.html"
+    }
+   ]
+  },
+  {
+   "activo": "Kospi (Corea)",
+   "cambio": "−1,9 %",
+   "por_que": "==La ley de EE. UU. que endurece la exportación de chips a China== castiga a los fabricantes de memoria: SK hynix −3,7 % y Samsung −2,7 % (último día con derecho a su dividendo anual).",
+   "fuentes": [
+    {
+     "t": "The Korea Times",
+     "u": "https://www.koreatimes.co.kr/economy/20261228/kospi-slides-as-us-chip-export-curbs-fuel-trade-fears"
+    },
+    {
+     "t": "Korea JoongAng Daily",
+     "u": "https://www.koreajoongangdaily.com/business/kospi-slips-over-2-on-chip-export-curb-woes/13043246"
+    }
+   ]
+  },
+  {
+   "activo": "Hang Seng (Hong Kong)",
+   "cambio": "−1,2 %",
+   "por_que": "==Las tecnológicas chinas, en el punto de mira de la ley de chips==: SMIC cayó en torno a un 5 %. Hong Kong recupera además dos días de cierre.",
+   "fuentes": [
+    {
+     "t": "Chip Dispatch",
+     "u": "https://chipdispatch.com/articles/2-kospi-drop-5-smic-fall-ai-chip-bill-hits-asia-markets"
+    }
+   ]
+  },
+  {
+   "activo": "Oro",
+   "cambio": "−1,1 % (3.607 $)",
+   "por_que": "==Dólar más fuerte y apuestas de subida de la Fed en enero (≈ 85 %)==: el oro no paga intereses, así que pierde atractivo cuando suben los tipos reales. Va camino de su mayor caída anual desde 2013.",
+   "fuentes": [
+    {
+     "t": "Business Recorder (oro)",
+     "u": "https://www.brecorder.com/news/40455588/gold-drops-1-as-fed-rate-hike-bets-firm-dollar-weigh"
+    },
+    {
+     "t": "FXStreet (oro)",
+     "u": "https://fxstreet.com/news/gold-tumbles-below-3-600-as-fed-bets-point-to-more-hikes-202612281830"
+    }
+   ]
+  },
+  {
+   "activo": "Nasdaq 100",
+   "cambio": "−0,28 %",
+   "por_que": "Chips y grandes tecnológicas presionadas por ==la ley de exportaciones a China==; Tesla y Oracle cayeron alrededor de un 2 %.",
+   "fuentes": [
+    {
+     "t": "CNBC (bolsa)",
+     "u": "https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html"
+    },
+    {
+     "t": "Yahoo Finance",
+     "u": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html"
+    }
+   ]
+  },
+  {
+   "activo": "Trigo",
+   "cambio": "−2,3 %",
+   "por_que": "Sin noticia concreta: ==dólar más fuerte== (encarece el grano de EE. UU. para compradores extranjeros) y poco volumen de fin de año."
+  },
+  {
+   "activo": "S&P 500",
+   "cambio": "−0,16 % (7.419)",
+   "por_que": "Corta una racha de siete subidas: ==el ataque a Cuba y los chips== abren en negativo (−0,5 %), pero el mercado ve un impacto económico limitado y recupera parte.",
+   "fuentes": [
+    {
+     "t": "CNBC (bolsa)",
+     "u": "https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html"
+    },
+    {
+     "t": "Yahoo Finance (Cuba)",
+     "u": "https://finance.yahoo.com/markets/article/us-strikes-cuba-as-trump-cites-imminent-threat-pushing-stocks-lower-160410072.html"
+    },
+    {
+     "t": "Al Jazeera",
+     "u": "https://www.aljazeera.com/economy/2026/12/28/us-markets-dip-amid-geopolitical-tensions-and-cuba-military-strike"
+    }
+   ]
+  }
+ ],
+ "drivers": [
+  {
+   "tema": "Ataque de EE. UU. a Cuba",
+   "texto": "Cazas F-35 golpearon un recinto militar y un astillero en el puerto de La Habana; Trump lo justifica por un programa de drones y misiles y deja abierta la puerta a más ataques. ==Riesgo geopolítico sin gran canal económico==: Cuba está aislada por décadas de sanciones, así que el efecto se limitó a sectores concretos (==defensa arriba; aerolíneas y cruceros abajo==) y a un dólar algo más fuerte.",
+   "fuentes": [
+    {
+     "t": "Yahoo Finance (Cuba)",
+     "u": "https://finance.yahoo.com/markets/article/us-strikes-cuba-as-trump-cites-imminent-threat-pushing-stocks-lower-160410072.html"
+    },
+    {
+     "t": "Al Jazeera",
+     "u": "https://www.aljazeera.com/economy/2026/12/28/us-markets-dip-amid-geopolitical-tensions-and-cuba-military-strike"
+    },
+    {
+     "t": "Yahoo Finance (dólar)",
+     "u": "https://finance.yahoo.com/markets/articles/wall-street-slips-dollar-rises-144540292.html"
+    }
+   ]
+  },
+  {
+   "tema": "Ley de control de exportaciones de chips",
+   "texto": "El Congreso aprobó por unanimidad endurecer la venta de chips y equipos a China; ==el plazo para que Trump la firme o la deje entrar en vigor vence el 1 de enero==. Pekín ha amenazado con restringir las tierras raras. Por eso ==castiga a Corea, Hong Kong y a ASML==, que dependen de las ventas a China.",
+   "fuentes": [
+    {
+     "t": "The Korea Times",
+     "u": "https://www.koreatimes.co.kr/economy/20261228/kospi-slides-as-us-chip-export-curbs-fuel-trade-fears"
+    },
+    {
+     "t": "Korea JoongAng Daily",
+     "u": "https://www.koreajoongangdaily.com/business/kospi-slips-over-2-on-chip-export-curb-woes/13043246"
+    },
+    {
+     "t": "Chip Dispatch",
+     "u": "https://chipdispatch.com/articles/2-kospi-drop-5-smic-fall-ai-chip-bill-hits-asia-markets"
+    }
+   ]
+  },
+  {
+   "tema": "Reserva Federal (Fed) subiendo tipos",
+   "texto": "El mercado da ==≈ 85 % a una subida de 0,25 puntos en enero==. Eso sostiene al dólar y los tipos altos (10 años sobre el 5 %) y ==pesa sobre el oro y la plata==. El miércoles 30 se publican las actas de la reunión de diciembre.",
+   "fuentes": [
+    {
+     "t": "Business Recorder (oro)",
+     "u": "https://www.brecorder.com/news/40455588/gold-drops-1-as-fed-rate-hike-bets-firm-dollar-weigh"
+    },
+    {
+     "t": "CNBC (bonos)",
+     "u": "https://cnbc.com/2026/12/28/treasury-yields-holiday-week.html"
+    }
+   ]
+  },
+  {
+   "tema": "Energía: Irán y clima",
+   "texto": "La propuesta de EE. UU. de ==diálogo directo con Irán== rebaja la prima de riesgo del crudo, y un ==enero templado en EE. UU.== hunde el gas. Energía más barata = menos inflación esperada, el contrapeso que impide que los tipos suban más.",
+   "fuentes": [
+    {
+     "t": "CNBC (petróleo)",
+     "u": "https://www.cnbc.com/2026/12/28/oil-price-today-wti-brent-hormuz.html"
+    },
+    {
+     "t": "Bloomberg (gas)",
+     "u": "https://bloomberg.com/news/articles/2026-12-28/us-natural-gas-plunges-by-most-in-10-months-on-warm-forecasts"
+    }
+   ]
+  }
+ ],
+ "tipos": {
+  "texto": "En EE. UU., ==los tipos apenas se movieron==: el 10 años subió 0,8 pb, hasta el 5,04 %, el 5 años igual (4,87 %) y el 30 años 0,6 pb (5,44 %); el 2 años, según prensa (la Reserva Federal de San Luis aún no publica el dato), ==quedó en torno al 4,86 %==. Dos fuerzas se anularon: ==el ataque a Cuba y la bolsa a la baja empujan a comprar bonos como refugio==, y ==el petróleo y el gas más baratos rebajan la inflación esperada==; en sentido contrario, la subida de la Fed en enero (≈ 85 %) está casi descontada y nadie quiere comprar plazo largo antes de las actas del miércoles. El 10 años va camino de su ==mayor subida anual desde 2022==. El índice MOVE (volatilidad de los bonos) subió un 7 %, hasta 88,7, señal de más incertidumbre en poco volumen.\n\nEn la zona euro, ==el Bund a 10 años quedó plano, en torno al 3,26 % (prensa)==, cerca de sus máximos de diciembre; el último dato del Banco Central Europeo (BCE) disponible, del día 24, sitúa el AAA a 10 años en el 3,30 %. Los tipos europeos siguen sostenidos por ==la subida del BCE del 17 de diciembre (facilidad de depósito al 2,75 %) y un 50–60 % de probabilidad de otra en marzo==. El diferencial de Francia con Alemania rondó ==los 145 pb, el más amplio desde finales de noviembre==; Italia en torno al 4,33 % a 10 años, sin cambios relevantes.",
+  "puntos": [
+   {
+    "bono": "EE. UU. 2 años",
+    "cambio": "≈ +0,2 pb (4,86 %, prensa)",
+    "por_que": "Pegado a la Fed: ==con la subida de enero casi descontada==, sin datos nuevos no hay motivo para moverse.",
+    "fuentes": [
+     {
+      "t": "CNBC (bonos)",
+      "u": "https://cnbc.com/2026/12/28/treasury-yields-holiday-week.html"
+     }
+    ]
+   },
+   {
+    "bono": "EE. UU. 10 años",
+    "cambio": "+0,8 pb (5,04 %)",
+    "por_que": "==Refugio por Cuba y energía más barata (bajan TIR) frente a la Fed subiendo (las sube)==: se compensan. Cerca del 5 %, nivel que no se veía desde 2007.",
+    "fuentes": [
+     {
+      "t": "CNBC (bonos)",
+      "u": "https://cnbc.com/2026/12/28/treasury-yields-holiday-week.html"
+     },
+     {
+      "t": "Trading Economics",
+      "u": "https://tradingeconomics.com/united-states/government-bond-yield"
+     }
+    ]
+   },
+   {
+    "bono": "EE. UU. 30 años",
+    "cambio": "+0,6 pb (5,44 %)",
+    "por_que": "La ==prima por plazo== sigue alta por el déficit y la inflación persistente; hoy, movimiento mínimo.",
+    "fuentes": [
+     {
+      "t": "CNBC (bonos)",
+      "u": "https://cnbc.com/2026/12/28/treasury-yields-holiday-week.html"
+     }
+    ]
+   },
+   {
+    "bono": "Zona euro AAA 10 años (≈ Bund)",
+    "cambio": "≈ 0 pb (Bund 3,26 %, prensa; BCE aún sin dato del día)",
+    "por_que": "==El BCE subió en diciembre y el mercado espera otra subida en marzo==; el ataque a Cuba no movió la deuda europea en una sesión sin volumen.",
+    "fuentes": [
+     {
+      "t": "BNN Bloomberg (Reuters)",
+      "u": "https://www.bnnbloomberg.ca/business/international/2026/12/28/euro-zone-yields-hold-steady-all-eyes-on-fallout-from-us-strikes-on-cuba/"
+     },
+     {
+      "t": "The Standard (Reuters)",
+      "u": "https://www.thestandard.com.hk/finance/article/352522/Euro-zone-yields-tick-up-all-eyes-on-fallout-from-US-strikes-on-Cuba"
+     }
+    ]
+   },
+   {
+    "bono": "Diferencial Francia–Alemania",
+    "cambio": "≈ 145 pb (máximo desde finales de noviembre)",
+    "por_que": "Persiste la ==desconfianza por el déficit y la inestabilidad política francesa==; con poco volumen, sin cambios bruscos.",
+    "fuentes": [
+     {
+      "t": "BNN Bloomberg (Reuters)",
+      "u": "https://www.bnnbloomberg.ca/business/international/2026/12/28/euro-zone-yields-hold-steady-all-eyes-on-fallout-from-us-strikes-on-cuba/"
+     }
+    ]
+   },
+   {
+    "bono": "Diferenciales Italia y España",
+    "cambio": "Sin cambios relevantes",
+    "por_que": "La periferia aguanta gracias a la ==bolsa europea al alza== (apetito por el riesgo en Europa)."
+   }
+  ],
+  "fuentes": [
+   {
+    "t": "CNBC (bonos)",
+    "u": "https://cnbc.com/2026/12/28/treasury-yields-holiday-week.html"
+   },
+   {
+    "t": "BNN Bloomberg (Reuters)",
+    "u": "https://www.bnnbloomberg.ca/business/international/2026/12/28/euro-zone-yields-hold-steady-all-eyes-on-fallout-from-us-strikes-on-cuba/"
+   },
+   {
+    "t": "The Standard (Reuters)",
+    "u": "https://www.thestandard.com.hk/finance/article/352522/Euro-zone-yields-tick-up-all-eyes-on-fallout-from-US-strikes-on-Cuba"
+   }
+  ]
+ },
+ "fondos": {
+  "texto": "",
+  "suben": [],
+  "bajan": []
+ },
+ "agenda": [
+  {
+   "fecha": "2026-12-29",
+   "evento": "Bolsa de Londres reabre; Samsung cotiza sin dividendo",
+   "por_que_importa": "Vuelve el FTSE 100 tras el festivo; en Corea la caída de Samsung por el dividendo es mecánica, no una mala noticia."
+  },
+  {
+   "fecha": "2026-12-30",
+   "evento": "Actas de la reunión de diciembre de la Fed (20:00 hora de España)",
+   "por_que_importa": "Si confirman un tono duro, reforzarían la subida de enero: presión sobre bonos, oro y tecnológicas."
+  },
+  {
+   "fecha": "2026-12-31",
+   "evento": "Último día del año: sesiones cortas en Europa (Ibex, CAC) y cierre en Alemania e Italia",
+   "por_que_importa": "Cierre de carteras y valor liquidativo de fin de año de los fondos; poco volumen puede exagerar los movimientos."
+  },
+  {
+   "fecha": "2027-01-01",
+   "evento": "Plazo para que Trump firme o deje entrar en vigor la ley de chips contra China",
+   "por_que_importa": "Decisivo para semiconductores de EE. UU., Corea, Taiwán, Japón y ASML; Pekín amenaza con restringir las tierras raras."
+  },
+  {
+   "fecha": "2027-01-08",
+   "evento": "Informe de empleo de EE. UU. de diciembre (previsto)",
+   "por_que_importa": "Último gran dato antes de la Fed: un empleo fuerte confirmaría la subida de enero."
+  },
+  {
+   "fecha": "2027-01-27",
+   "evento": "Decisión de la Fed (reunión 26–27 de enero)",
+   "por_que_importa": "El mercado da ≈ 85 % a una subida de 0,25 puntos."
+  }
+ ],
+ "glosario": [
+  {
+   "sigla": "Fed",
+   "def": "Reserva Federal, el banco central de EE. UU."
+  },
+  {
+   "sigla": "BCE",
+   "def": "Banco Central Europeo."
+  },
+  {
+   "sigla": "TIR",
+   "def": "Tasa interna de rentabilidad: lo que rinde un bono si se compra hoy y se mantiene hasta su vencimiento."
+  },
+  {
+   "sigla": "pb",
+   "def": "Punto básico: una centésima de punto porcentual (0,01 %)."
+  },
+  {
+   "sigla": "Bund",
+   "def": "Bono del Estado alemán, referencia de la zona euro."
+  },
+  {
+   "sigla": "DXY",
+   "def": "Índice del dólar frente a una cesta de seis divisas (euro, yen, libra…)."
+  },
+  {
+   "sigla": "VIX",
+   "def": "Índice de volatilidad implícita del S&P 500; sube cuando el mercado paga más por protegerse."
+  },
+  {
+   "sigla": "MOVE",
+   "def": "Índice de volatilidad implícita de los bonos del Tesoro de EE. UU."
+  },
+  {
+   "sigla": "TTF",
+   "def": "Title Transfer Facility: mercado de referencia del gas natural en Europa (Países Bajos)."
+  },
+  {
+   "sigla": "Henry Hub",
+   "def": "Punto de referencia del precio del gas natural en EE. UU. (Luisiana)."
+  },
+  {
+   "sigla": "SMIC",
+   "def": "Semiconductor Manufacturing International Corporation, el mayor fabricante de chips de China."
+  },
+  {
+   "sigla": "Prima por plazo",
+   "def": "Rentabilidad extra que se exige por prestar a largo plazo en vez de renovar préstamos cortos."
+  }
+ ],
+ "generado": "2026-12-28T23:20"
+}
