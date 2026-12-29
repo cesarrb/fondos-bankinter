@@ -1,7 +1,7 @@
 {
  "periodo": "diario",
  "clave": "2026-12-28",
- "fase": "mercado",
+ "fase": "completo",
  "titulo": "Ataque de EE. UU. a Cuba y ley de chips: Wall Street cede y Europa sube por séptimo día",
  "resumen": "Primera sesión tras Navidad, con poco volumen y Londres cerrada (festivo sustitutivo del Boxing Day). La noticia que marcó la apertura fue ==un ataque aéreo de EE. UU. contra instalaciones militares en el puerto de La Habana==; Trump habló de una «amenaza inminente» de drones y misiles cubanos y no descartó más ataques. El mecanismo en bolsa fue limitado porque ==Cuba apenas pesa en la economía mundial==, pero añadió aversión al riesgo: el S&P 500 llegó a caer un 0,5 % y cerró ==−0,16 % (7.419)==, el Nasdaq 100 −0,28 % y el Dow −0,11 % (50.482). Cayeron cruceros y aerolíneas, y subieron ligeramente las de defensa (Lockheed Martin, Northrop Grumman, RTX). Las pequeñas (Russell 2000) cedieron un 0,34 %.\n\nEl otro lastre fueron ==los chips: la ley de control de exportaciones de semiconductores a China== (aprobada por unanimidad en el Congreso; Trump tiene hasta el 1 de enero para firmarla o dejar que entre en vigor). En Asia fue el gran tema: ==Kospi (Corea) −1,9 %, con SK hynix −3,7 % y Samsung −2,7 %==, Hang Seng (Hong Kong) −1,2 % con la china SMIC (Semiconductor Manufacturing International Corporation) muy castigada, Taiex (Taiwán) −0,45 % y Nikkei (Japón) −0,5 %. En Samsung pesó además que hoy era el último día para cobrar su dividendo anual.\n\nEuropa fue a contracorriente: ==Stoxx 600 +0,44 % (661,5), séptima sesión seguida al alza y máximo de siete semanas==; DAX +0,57 %, Euro Stoxx 50 +0,53 %, FTSE MIB +0,40 %, SMI +0,50 %, CAC 40 +0,23 % e Ibex 35 plano (+0,03 %, 19.538). Las petroleras tiraron del índice mientras ==ASML (la mayor tecnológica europea) fue el que más bajó== por la ley de chips. Parte de la subida en Alemania, Italia y Suiza es de puesta al día: no cotizaron el 24.\n\nEn materias primas, ==el gas natural de EE. UU. se hundió un 20 % (2,75 $)== por previsiones de un enero más templado de lo normal, producción récord y almacenes por encima de la media. El Brent bajó un 3 % (88,1 $) y el WTI un 1 % (80,1 $): ==la oferta de EE. UU. de hablar directamente con Irán rebaja la prima de riesgo==, aunque los ataques a petroleros cerca de Omán frenan la caída. ==El oro cayó un 1,1 % (3.607 $)== y la plata un 0,9 %: el dólar se fortaleció (DXY +0,35 %; euro −0,17 %, a 1,0677 $) y ==el mercado da un 85 % a que la Reserva Federal (Fed) suba tipos en enero==, lo que encarece no tener rentabilidad. Los tipos apenas se movieron (10 años de EE. UU. en el 5,04 %). El VIX subió un 4,1 % (15,4) y el bitcoin cedió un 1,1 % (≈ 48.650 $).",
  "claves": [
@@ -358,9 +358,75 @@
   ]
  },
  "fondos": {
-  "texto": "",
-  "suben": [],
-  "bajan": []
+  "texto": "Día de muy pocos datos: ==solo 82 fondos (todos de IronIA, con precio del Financial Times) tienen ya valor liquidativo (VL) del 28==; a las 9:40 del 29 Bankinter y ABANCA aún no habían publicado el del lunes. Como casi nadie calculó el 25 (Navidad), ==el VL del 28 se compara con el del 24== y recoge dos sesiones en Asia (el 25 y el 28), pero solo una en Europa y EE. UU.\n\nEl mapa repite el del mercado: ==la renta variable cae una mediana del −0,26 % arrastrada por China, Japón y Asia==, que suman la caída del 25 (Nikkei −0,6 %, Shanghái −0,7 %) y la del 28 por la ley de chips (Hang Seng −1,2 %). ==Ganan los fondos de bolsa europea y de estilo «valor»==, en línea con el Stoxx 600 (+0,44 %), y la renta fija sube algo por el cupón de cuatro días y el dólar. La renta fija queda en mediana plana (0,0 %) y los monetarios +0,01 %. ==El efecto divisa suma unos 0,17 puntos a los fondos en dólares==: el euro bajó de 1,0695 a 1,0677 $, así que sus pérdidas en euros son algo menores que en dólares. Mañana, con los VL de Bankinter, el ranking será más representativo.",
+  "suben": [
+   {
+    "isin": "IE00BD5V3T87",
+    "por_que": "+0,50 %, el que más sube. Fondo de ==bolsa mundial de estilo «valor»== (empresas baratas: bancos, energía, industriales), con mucho peso en Europa: le favorecen ==las petroleras y la séptima subida seguida del Stoxx 600==, y se libra de los chips, que lastran a los índices de crecimiento."
+   },
+   {
+    "isin": "LU1116432458",
+    "por_que": "+0,45 %. Deuda de ==países emergentes==: cobra cuatro días de cupón alto (del 24 al 28) y, con el Tesoro de EE. UU. plano (10 años en el 5,04 %), no sufre por los tipos. Si parte de la cartera no va cubierta, ==el dólar más fuerte (+0,17 % frente al euro) también suma==."
+   },
+   {
+    "isin": "LU1307987211",
+    "por_que": "+0,41 %. Mixto moderado de categoría en dólares (bolsa de dividendo, inmobiliario cotizado y bonos) en clase EUR: ==se apoya en la bolsa europea y en el dólar algo más fuerte==; tiene poca tecnología, así que la ley de chips le afecta poco."
+   },
+   {
+    "isin": "LU2886171557",
+    "por_que": "+0,38 %. Renta fija global: ==cupón de cuatro días y tipos quietos== en EE. UU. y Europa; sin un movimiento de mercado que lo explique mejor, probablemente también algo de efecto divisa."
+   },
+   {
+    "isin": "LU2219429656",
+    "por_que": "+0,37 %. Bolsa mundial de pequeñas compañías. Sorprende con el Russell 2000 a la baja (−0,34 %): ==pesa más su parte europea y japonesa de calidad== que las pequeñas de EE. UU.; poca exposición a semiconductores."
+   },
+   {
+    "isin": "LU0954271465",
+    "por_que": "+0,36 %. Bolsa de la ==zona euro, estilo valor==: sigue al Euro Stoxx 50 (+0,53 %), con petroleras, bancos e industriales al alza; no le afecta el cierre de Londres."
+   },
+   {
+    "isin": "LU0954271549",
+    "por_que": "+0,36 %. Gemelo del anterior en compañías medianas de la zona euro: mismo motor, ==la inercia alcista de Europa== (DAX +0,57 %, FTSE MIB +0,40 %)."
+   },
+   {
+    "isin": "LU0532243267",
+    "por_que": "+0,33 %. Bonos corporativos globales: ==el diferencial de crédito sigue estrecho== y cobra cuatro días de cupón; con la TIR (tasa interna de rentabilidad) del Tesoro a 10 años casi sin cambios (+0,8 pb), el precio no sufre."
+   }
+  ],
+  "bajan": [
+   {
+    "isin": "LU1807302739",
+    "por_que": "−1,28 % en euros (−1,45 % en dólares). Bolsa china: ==suma dos días de caída== (Shanghái −0,7 % el 25 y Hang Seng −1,2 % el 28) por ==la ley de EE. UU. contra la venta de chips a China==, que castigó a SMIC. ==El dólar más fuerte amortigua la pérdida en euros (efecto divisa)==."
+   },
+   {
+    "isin": "LU2305734506",
+    "por_que": "−1,15 %. Bolsa china en clase EUR: mismo motor que el anterior, ==las tecnológicas chinas en el punto de mira de la ley de chips==."
+   },
+   {
+    "isin": "LU1861559471",
+    "por_que": "−1,15 %. Fondo de ==«innovación disruptiva» de ARK==, muy concentrado en crecimiento de alta volatilidad (Tesla, plataformas, genómica): ==Tesla cayó en torno a un 2 %== y el Nasdaq 100 un 0,28 %; este tipo de cartera amplifica las caídas del índice."
+   },
+   {
+    "isin": "LU0289132572",
+    "por_que": "−1,13 %. Bolsa de Japón: el ==Nikkei bajó del 60.615 del 24 al 59.947 del 28 (−1,1 %)==, dos sesiones a la baja con los fabricantes de equipos de chips (dependen de vender a China) presionados; el yen, casi plano frente al euro, no compensa."
+   },
+   {
+    "isin": "LU0577512071",
+    "por_que": "−1,07 %. Sector consumo global: ==pesaron aerolíneas y cruceros tras el ataque a Cuba== y el consumo asiático. Sin la cartera a mano, el motor exacto es una deducción por su categoría."
+   },
+   {
+    "isin": "LU0954270491",
+    "por_que": "−0,97 % en euros (−1,13 % en dólares). Bolsa china: ==dos sesiones de caída y la ley de chips==; como los demás en dólares, ==el efecto divisa le resta unos 0,16 puntos de pérdida==."
+   },
+   {
+    "isin": "LU0954269139",
+    "por_que": "−0,89 % (−1,05 % en dólares). Asia sin Japón: ==Corea (Kospi −1,9 %, SK hynix −3,7 %), Hong Kong y Taiwán== caen por la ley de chips; además, ==Samsung cotizó el último día con derecho a su dividendo==."
+   },
+   {
+    "isin": "LU1881514423",
+    "por_que": "−0,86 %. Tecnología mundial: ==semiconductores y equipos de chips (ASML, coreanos) castigados por la ley de exportaciones a China==, que Trump puede firmar hasta el 1 de enero."
+   }
+  ]
  },
  "agenda": [
   {
@@ -442,7 +508,11 @@
   {
    "sigla": "Prima por plazo",
    "def": "Rentabilidad extra que se exige por prestar a largo plazo en vez de renovar préstamos cortos."
+  },
+  {
+   "sigla": "VL",
+   "def": "Valor liquidativo: precio de una participación del fondo, que la gestora calcula al cierre de cada día hábil."
   }
  ],
- "generado": "2026-12-28T23:20"
+ "generado": "2026-12-29T09:55"
 }
