@@ -1,0 +1,425 @@
+{
+ "periodo": "diario",
+ "clave": "2026-12-30",
+ "fase": "mercado",
+ "titulo": "Actas duras de la Fed: Wall Street cae por tercer día y el dólar sube; petróleo, −3 %",
+ "resumen": "El protagonista fueron ==las actas de la Reserva Federal (Fed)== de su reunión del 8–9 de diciembre, publicadas a las 20:00 hora de España. Mostraron a casi todos los miembros preocupados por una inflación que no cede, ==dispuestos a más subidas de tipos en 2027== y alguno incluso abierto a pasos mayores de 0,25 puntos. El mercado ya daba ≈ 85 % a una subida en enero; ahora apuesta por dos o tres en el año. Con más tipos por delante, las acciones valen menos hoy: ==el S&P 500 cedió un 0,84 % (7.331)==, el Nasdaq 100 un 0,72 %, el Dow Jones un 0,98 % (por debajo de los 50.000) y ==las pequeñas del Russell 2000 un 1,53 %==, las más sensibles al coste de la deuda. Es la tercera caída seguida, con la volatilidad (VIX) subiendo un 8 % hasta 16,8.\n\nLa lectura en divisas fue clara: ==tipos más altos en EE. UU. atraen capital al dólar==. El índice dólar (DXY) subió un 0,16 % hasta 107 y el euro cayó a ==1,0600 dólares (−0,61 % en el cambio del Banco Central Europeo, BCE)==, mínimo de casi dos años. El oro (−0,89 %) y la plata (−1,37 %) bajaron: no pagan intereses y se cotizan en dólares, así que sufren doblemente. Bitcoin, a contracorriente, rebotó un 1,9 %.\n\n==El petróleo fue el gran perdedor del día==. Los inventarios de crudo de EE. UU. ==subieron 5 millones de barriles cuando se esperaba una bajada de 2,1==, señal de demanda floja en pleno invierno, que pesó más que los ataques de los hutíes en la zona del golfo. El Brent cerró en torno a 87 dólares (−2,6 % según la liquidación oficial; el panel lo recoge en 85,1, −4,8 %, por la hora de la toma) y el WTI cayó un 2,4–3,3 %. El gas de EE. UU. (Henry Hub) se hundió un 10 % por ==previsiones de un enero templado== y almacenes llenos.\n\nEuropa y Asia vivieron otra película, porque cerraron antes de las actas. ==El Stoxx 600 subió un 0,16 % (novena sesión seguida al alza)==, con el DAX +0,35 %, el Ibex 35 +0,08 % (19.567) y el CAC 40 +0,11 %, en un día de muy poco volumen. En Asia, Hong Kong (Hang Seng +1,2 %), Taiwán (+0,8 %) y Japón (Nikkei +0,4 %, por encima de 61.000) siguieron rebotando tras el castigo a los chips del lunes, mientras ==Corea (Kospi −1,3 %) cerró el año con recogida de beneficios== tras ganar más de un 20 % en 2026.",
+ "claves": [
+  "==Actas de la Fed duras==: casi todos ven la inflación como problema y anticipan más subidas en 2027.",
+  "Wall Street cae por tercer día: S&P 500 −0,84 %, Russell 2000 −1,53 %; VIX +8 %.",
+  "==El dólar se impone==: euro en 1,06, mínimo de casi dos años; oro −0,9 %.",
+  "Petróleo −3 %: ==inventarios de EE. UU. +5 millones de barriles== frente a una bajada esperada.",
+  "Europa, ajena a las actas (cerró antes): Stoxx 600 +0,16 %, novena subida seguida.",
+  "Bonos de EE. UU. casi quietos: 10 años en 5,06 % (−1 pb); 30 años +1 pb."
+ ],
+ "suben": [
+  {
+   "activo": "Hang Seng (Hong Kong)",
+   "cambio": "+1,21 %",
+   "por_que": "Siguió la ==recompra de tecnológicas== tras la caída del lunes por los chips; fue el mejor índice asiático del día. Cerró antes de las actas de la Fed.",
+   "fuentes": [
+    {
+     "t": "The Edge (Asia Market Wrap)",
+     "u": "https://edgeconsultancykw.com/asia-market-wrap-30-december-2026/"
+    }
+   ]
+  },
+  {
+   "activo": "Cobre",
+   "cambio": "+1,93 %",
+   "por_que": "Sin noticia concreta de peso: rebote con ==poco volumen de fin de año== y apoyo de la mejora de las bolsas chinas (Shanghái +0,6 %), principal comprador del metal.",
+   "fuentes": [
+    {
+     "t": "The Edge (Asia Market Wrap)",
+     "u": "https://edgeconsultancykw.com/asia-market-wrap-30-december-2026/"
+    }
+   ]
+  },
+  {
+   "activo": "Bitcoin",
+   "cambio": "+1,90 %",
+   "por_que": "Rebote técnico tras días de debilidad; sin causa clara, y a contracorriente del dólar fuerte que sí castigó al oro.",
+   "fuentes": []
+  },
+  {
+   "activo": "Taiex (Taiwán)",
+   "cambio": "+0,78 %",
+   "por_que": "Segundo día de rebote de los fabricantes de chips tras el desplome del lunes; ==+3,2 % en dos sesiones==.",
+   "fuentes": [
+    {
+     "t": "The Edge (Asia Market Wrap)",
+     "u": "https://edgeconsultancykw.com/asia-market-wrap-30-december-2026/"
+    }
+   ]
+  },
+  {
+   "activo": "Nikkei 225 (Japón)",
+   "cambio": "+0,42 %",
+   "por_que": "Última sesión del año en Tokio, con cierre en ==61.060 puntos== y más de un 20 % ganado en 2026; ayuda el yen débil para exportadores.",
+   "fuentes": [
+    {
+     "t": "The Edge (Asia Market Wrap)",
+     "u": "https://edgeconsultancykw.com/asia-market-wrap-30-december-2026/"
+    }
+   ]
+  },
+  {
+   "activo": "DAX (Alemania)",
+   "cambio": "+0,35 %",
+   "por_que": "Día plácido y sin volumen antes de los festivos; Europa cerró antes de las actas y ==encadenó la novena subida del Stoxx 600==, camino de su cuarto año seguido al alza.",
+   "fuentes": [
+    {
+     "t": "MarketScreener",
+     "u": "https://www.marketscreener.com/news/stoxx-600-closes-flat-but-marks-longest-winning-streak-in-19-months-ce7959d8dd8bf027"
+    },
+    {
+     "t": "Bloomberg",
+     "u": "https://www.bloomberg.com/news/articles/2026-12-30/european-stocks-climb-as-fourth-straight-yearly-gain-beckons"
+    }
+   ]
+  },
+  {
+   "activo": "Dólar (índice DXY)",
+   "cambio": "+0,16 % (107,0)",
+   "por_que": "==Más subidas de la Fed = más rentabilidad por tener dólares==: las actas reforzaron el diferencial de tipos frente al euro.",
+   "fuentes": [
+    {
+     "t": "FXStreet",
+     "u": "https://fxstreet.com/news/forex-today-king-dollar-reigns-as-fed-signals-more-rate-hikes-202612302149"
+    }
+   ]
+  }
+ ],
+ "bajan": [
+  {
+   "activo": "Gas natural EE. UU. (Henry Hub)",
+   "cambio": "−10,3 %",
+   "por_que": "==Previsiones de un enero más cálido de lo normal== recortan la demanda de calefacción, con almacenes un 6,6 % por encima de la media de cinco años y producción récord. Parte del salto puede deberse al cambio de contrato de referencia (vence el de enero).",
+   "fuentes": [
+    {
+     "t": "FXEmpire",
+     "u": "https://www.fxempire.com/forecasts/article/henry-hub-drops-8-as-warm-january-forecast-hits-gas-outlook-1655729"
+    },
+    {
+     "t": "NGI",
+     "u": "https://naturalgasintel.com/news/weather-fundamentals-in-tug-of-war-as-natural-gas-futures-seek-direction/"
+    }
+   ]
+  },
+  {
+   "activo": "Petróleo Brent",
+   "cambio": "−4,78 % en el panel (≈ −2,6 % en la liquidación, 87,03 $)",
+   "por_que": "==Los inventarios de crudo de EE. UU. subieron 5 millones de barriles== frente a una bajada esperada de 2,1: más oferta almacenada pesa más que el riesgo de los hutíes. La cifra del panel recoge una cotización posterior a la liquidación.",
+   "fuentes": [
+    {
+     "t": "The Korea Times (Reuters)",
+     "u": "https://www.koreatimes.co.kr/world/20261231/oil-down-3-as-us-inventories-rise-prices-still-up-sharply-for-year"
+    },
+    {
+     "t": "OilPrice.com",
+     "u": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Slip-as-Massive-US-Crude-Build-Overshadows-Houthi-Attacks.html"
+    }
+   ]
+  },
+  {
+   "activo": "Russell 2000 (pequeñas EE. UU.)",
+   "cambio": "−1,53 %",
+   "por_que": "Las pequeñas empresas se financian con deuda a tipo variable: ==más subidas de la Fed encarecen directamente su crédito==.",
+   "fuentes": [
+    {
+     "t": "AP (vía WJTV)",
+     "u": "https://www.wjtv.com/news/business/ap-how-major-us-stock-indexes-fared-wednesday-12-30-2026/"
+    },
+    {
+     "t": "Yahoo Finance",
+     "u": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"
+    }
+   ]
+  },
+  {
+   "activo": "Kospi (Corea)",
+   "cambio": "−1,33 %",
+   "por_que": "Recogida de beneficios en la ==última sesión del año== tras ganar más de un 20 % en 2026, con los chips aún tocados por la competencia china y la ley de exportaciones de chips que entra en vigor el 1 de enero.",
+   "fuentes": [
+    {
+     "t": "The Edge (Asia Market Wrap)",
+     "u": "https://edgeconsultancykw.com/asia-market-wrap-30-december-2026/"
+    }
+   ]
+  },
+  {
+   "activo": "Dow Jones",
+   "cambio": "−0,98 %",
+   "por_que": "Perdió los 50.000 puntos (−493 puntos): venta generalizada tras las actas, ==más alzas de tipos restan valor a los beneficios futuros==.",
+   "fuentes": [
+    {
+     "t": "AP (vía WJTV)",
+     "u": "https://www.wjtv.com/news/business/ap-how-major-us-stock-indexes-fared-wednesday-12-30-2026/"
+    }
+   ]
+  },
+  {
+   "activo": "S&P 500",
+   "cambio": "−0,84 %",
+   "por_que": "Tercera caída seguida, encabezada por las tecnológicas. Aun así, sube ≈ 7 % en 2026.",
+   "fuentes": [
+    {
+     "t": "AP (vía WJTV)",
+     "u": "https://www.wjtv.com/news/business/ap-how-major-us-stock-indexes-fared-wednesday-12-30-2026/"
+    },
+    {
+     "t": "Yahoo Finance",
+     "u": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"
+    }
+   ]
+  },
+  {
+   "activo": "Oro",
+   "cambio": "−0,89 %",
+   "por_que": "==No paga intereses y se cotiza en dólares==: con tipos al alza y dólar fuerte, tenerlo cuesta más.",
+   "fuentes": [
+    {
+     "t": "Investing.com",
+     "u": "https://investing.com/analysis/gold-euro-yen-drop-sharply-on-hawkish-fed-minutes-200648669"
+    }
+   ]
+  },
+  {
+   "activo": "Euro / dólar (BCE)",
+   "cambio": "−0,61 % (1,0600)",
+   "por_que": "El bono a 10 años de EE. UU. paga ≈ 1,8 puntos más que el alemán; ==actas duras de la Fed amplían esa ventaja== y empujan al euro a mínimos de casi dos años.",
+   "fuentes": [
+    {
+     "t": "FXStreet (euro)",
+     "u": "https://www.fxstreet.com/news/euro-tests-10600-as-fed-minutes-signal-more-hikes-ahead-202612301913"
+    },
+    {
+     "t": "FXStreet",
+     "u": "https://fxstreet.com/news/forex-today-king-dollar-reigns-as-fed-signals-more-rate-hikes-202612302149"
+    }
+   ]
+  }
+ ],
+ "drivers": [
+  {
+   "tema": "Reserva Federal (Fed): actas de diciembre",
+   "texto": "Las actas de la reunión en la que la Fed subió los tipos al 4,00–4,25 % muestran que ==casi todos los miembros ven la inflación persistente== y que harán falta más subidas; algunos se abren a pasos de medio punto. También subieron su estimación del ==tipo neutral== (el que ni frena ni acelera la economía), lo que implica tipos altos durante más tiempo. El mercado mantiene ≈ 85 % de probabilidad de subida el 27 de enero.",
+   "fuentes": [
+    {
+     "t": "CNBC",
+     "u": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html"
+    },
+    {
+     "t": "Reserva Federal: actas 8–9 dic.",
+     "u": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm"
+    }
+   ]
+  },
+  {
+   "tema": "Inventarios de crudo en EE. UU.",
+   "texto": "La Administración de Información Energética (EIA) informó de ==5 millones de barriles más en almacén== (428,3 millones), cuando se esperaba un descenso. El Instituto Americano del Petróleo (API) ya había anticipado una subida de 8,5. Aun así, el Brent acumula ≈ +43 % en el año por la guerra con Irán.",
+   "fuentes": [
+    {
+     "t": "The Korea Times (Reuters)",
+     "u": "https://www.koreatimes.co.kr/world/20261231/oil-down-3-as-us-inventories-rise-prices-still-up-sharply-for-year"
+    },
+    {
+     "t": "OilPrice.com",
+     "u": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Slip-as-Massive-US-Crude-Build-Overshadows-Houthi-Attacks.html"
+    }
+   ]
+  },
+  {
+   "tema": "Fin de año con poco volumen",
+   "texto": "Japón y Corea cerraron su último día; mañana Europa abre media sesión (Alemania e Italia cerradas). ==Con poca liquidez, cualquier noticia mueve más los precios==: Europa subió en calma porque cerró antes de las actas.",
+   "fuentes": [
+    {
+     "t": "The Edge (Asia Market Wrap)",
+     "u": "https://edgeconsultancykw.com/asia-market-wrap-30-december-2026/"
+    },
+    {
+     "t": "MarketScreener",
+     "u": "https://www.marketscreener.com/news/stoxx-600-closes-flat-but-marks-longest-winning-streak-in-19-months-ce7959d8dd8bf027"
+    }
+   ]
+  },
+  {
+   "tema": "Dólar fuerte",
+   "texto": "El euro toca 1,06 y el dólar marca máximos de 22 meses: ==diferencial de tipos a favor de EE. UU.==. Para un inversor en euros, el dólar fuerte suaviza las caídas de los fondos de bolsa estadounidense sin cubrir.",
+   "fuentes": [
+    {
+     "t": "FXStreet",
+     "u": "https://fxstreet.com/news/forex-today-king-dollar-reigns-as-fed-signals-more-rate-hikes-202612302149"
+    },
+    {
+     "t": "FXStreet (euro)",
+     "u": "https://www.fxstreet.com/news/euro-tests-10600-as-fed-minutes-signal-more-hikes-ahead-202612301913"
+    }
+   ]
+  }
+ ],
+ "tipos": {
+  "texto": "Sorprende que, con unas actas tan duras, ==los bonos de EE. UU. apenas se movieran==. La razón: el mercado ya esperaba ese tono y tenía descontada la subida de enero (≈ 85 %). El 2 años, el más ligado a la Fed, bajó ≈ 2 pb hasta ≈ 4,84 % (el panel aún no tiene el dato de la Reserva Federal de San Luis, FRED; cifra de prensa), y el 10 años cedió 1 pb hasta el ==5,06 %==, con algo de ==refugio por la caída de la bolsa== y del petróleo (menos inflación esperada).\n\nEn cambio, ==el 30 años subió 1 pb hasta el 5,47 %==: es la prima por plazo, lo que se exige por prestar a muy largo plazo con inflación y déficit altos. En la zona euro, el BCE publica con un día de retraso: el martes el AAA a 10 años subió 3 pb hasta el 3,34 % y la prensa sitúa hoy el Bund en ≈ 3,29 %, ==camino de +45 pb en 2026== tras las tres subidas del BCE. Las bolsas europeas cerraron antes de las actas, así que su efecto llegará el jueves.",
+  "puntos": [
+   {
+    "bono": "EE. UU. 2 años",
+    "cambio": "≈ −2 pb (4,84 %, dato de prensa)",
+    "por_que": "Las actas confirmaron lo que ya estaba en precio (subida en enero); sin sorpresa, ligera compra de bonos.",
+    "fuentes": [
+     {
+      "t": "Longbridge",
+      "u": "https://longbridge.com/en/news/310105943"
+     }
+    ]
+   },
+   {
+    "bono": "EE. UU. 10 años",
+    "cambio": "−1 pb (5,06 %)",
+    "por_que": "Refugio leve por la bolsa a la baja y el petróleo cayendo (menos inflación esperada) compensa el tono duro de la Fed.",
+    "fuentes": [
+     {
+      "t": "Longbridge",
+      "u": "https://longbridge.com/en/news/310105943"
+     }
+    ]
+   },
+   {
+    "bono": "EE. UU. 30 años",
+    "cambio": "+1 pb (5,47 %)",
+    "por_que": "Prima por plazo: con inflación persistente y déficit elevado, los inversores piden más por el tramo largo.",
+    "fuentes": [
+     {
+      "t": "Longbridge",
+      "u": "https://longbridge.com/en/news/310105943"
+     }
+    ]
+   },
+   {
+    "bono": "Zona euro AAA 10 años (≈ Bund)",
+    "cambio": "+3 pb el martes (3,34 %); hoy ≈ 3,29 % según prensa",
+    "por_que": "Dato del BCE con un día de retraso. Las subidas del BCE (depósito al 2,75 %) y el contagio de EE. UU. mantienen los tipos europeos cerca de máximos de un mes.",
+    "fuentes": [
+     {
+      "t": "Investing.com",
+      "u": "https://ph.investing.com/news/forex-news/euro-yields-edge-higher-toward-1month-peaks-as-cuba-risks-fades-2770100"
+     }
+    ]
+   },
+   {
+    "bono": "Diferencial high yield EE. UU.",
+    "cambio": "−1 pb (3,51 %, martes)",
+    "por_que": "El crédito de alto riesgo sigue tranquilo pese a la bolsa: sin señales de estrés de impagos."
+   }
+  ],
+  "fuentes": [
+   {
+    "t": "Longbridge",
+    "u": "https://longbridge.com/en/news/310105943"
+   },
+   {
+    "t": "Investing.com",
+    "u": "https://ph.investing.com/news/forex-news/euro-yields-edge-higher-toward-1month-peaks-as-cuba-risks-fades-2770100"
+   },
+   {
+    "t": "CNBC",
+    "u": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html"
+   }
+  ]
+ },
+ "fondos": {
+  "texto": "",
+  "suben": [],
+  "bajan": []
+ },
+ "agenda": [
+  {
+   "fecha": "2026-12-31",
+   "evento": "Último día del año: Wall Street abre; media sesión en Londres, París y Madrid; Alemania e Italia cerradas",
+   "por_que_importa": "Europa reaccionará a las actas de la Fed y al euro en 1,06; valor liquidativo (VL) de cierre de año de los fondos."
+  },
+  {
+   "fecha": "2027-01-01",
+   "evento": "Mercados cerrados; entra en vigor la ley de control de exportaciones de chips a China",
+   "por_que_importa": "Clave para semiconductores de EE. UU., Corea, Taiwán, Japón y Europa; atentos a la respuesta de Pekín."
+  },
+  {
+   "fecha": "2027-01-04",
+   "evento": "Índice ISM manufacturero de EE. UU. de diciembre (previsto)",
+   "por_que_importa": "Primer termómetro de la industria en 2027; un dato fuerte refuerza la subida de enero."
+  },
+  {
+   "fecha": "2027-01-07",
+   "evento": "Inflación adelantada de la zona euro (IPCA) de diciembre (prevista)",
+   "por_que_importa": "Decide si el BCE sigue subiendo tipos: mueve el Bund y los fondos de renta fija en euros."
+  },
+  {
+   "fecha": "2027-01-08",
+   "evento": "Informe de empleo de EE. UU. de diciembre (previsto)",
+   "por_que_importa": "Último gran dato antes de la Fed; puede inclinar entre una subida de 0,25 o de 0,50 puntos."
+  },
+  {
+   "fecha": "2027-01-27",
+   "evento": "Decisión de la Fed (reunión 26–27 de enero)",
+   "por_que_importa": "El mercado da ≈ 85 % a una subida de 0,25 puntos."
+  }
+ ],
+ "glosario": [
+  {
+   "sigla": "Fed",
+   "def": "Reserva Federal, el banco central de EE. UU."
+  },
+  {
+   "sigla": "BCE",
+   "def": "Banco Central Europeo."
+  },
+  {
+   "sigla": "TIR",
+   "def": "Tasa interna de rentabilidad: lo que rinde un bono si se mantiene hasta su vencimiento."
+  },
+  {
+   "sigla": "pb",
+   "def": "Punto básico: 0,01 puntos porcentuales."
+  },
+  {
+   "sigla": "VIX",
+   "def": "Índice de volatilidad del S&P 500, «índice del miedo»."
+  },
+  {
+   "sigla": "DXY",
+   "def": "Índice que mide el dólar frente a una cesta de seis divisas principales."
+  },
+  {
+   "sigla": "EIA",
+   "def": "Energy Information Administration: Administración de Información Energética de EE. UU."
+  },
+  {
+   "sigla": "API",
+   "def": "American Petroleum Institute: Instituto Americano del Petróleo, publica inventarios un día antes que la EIA."
+  },
+  {
+   "sigla": "FRED",
+   "def": "Federal Reserve Economic Data: base de datos de la Reserva Federal de San Luis."
+  },
+  {
+   "sigla": "WTI",
+   "def": "West Texas Intermediate: petróleo de referencia en EE. UU."
+  },
+  {
+   "sigla": "ISM",
+   "def": "Institute for Supply Management: Instituto de Gestión de Suministros, publica encuestas de actividad."
+  },
+  {
+   "sigla": "IPCA",
+   "def": "Índice de precios de consumo armonizado de la zona euro."
+  },
+  {
+   "sigla": "VL",
+   "def": "Valor liquidativo: precio de una participación de un fondo."
+  },
+  {
+   "sigla": "Tipo neutral",
+   "def": "Tipo de interés que ni estimula ni frena la economía."
+  }
+ ],
+ "generado": "2026-12-30T23:20"
+}

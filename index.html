@@ -4213,8 +4213,12 @@ function loadVLH(){ if(window.__vlh)return Promise.resolve(window.__vlh);  // se
 // Serie diaria de VL de UN fondo: histórico profundo de data/ft_daily/<ISIN>.json (local, 2018→) SOLO si está en
 // EUR, superpuesto con la cola fresca y pública de vl_history.csv (EUR; gana en solapamiento). Rebasada a %
 // (Rentabilidad) o VL bruto (Valoración), con selector de periodo YTD/1A/3A/5A/Máx como en la ficha de IronIA.
-window.__evi = window.__evi || {isin:"", per:"ytd", mode:"ret"};
+window.__evi = window.__evi || {isins:[], per:"ytd", mode:"ret"};
+if(window.__evi.isin && !(window.__evi.isins&&window.__evi.isins.length)){window.__evi.isins=[window.__evi.isin];} // migra formato antiguo (1 ISIN)
+if(!Array.isArray(window.__evi.isins))window.__evi.isins=[];
 window.__eviCache = window.__eviCache || {};
+const EVI_COLORS=["#e8713b","#2563eb","#16a34a","#7c3aed","#dc2626","#0891b2","#d97706","#ca8a04"];
+const EVI_MAX=8;
 function eviExtractIsin(s){ const m=String(s||"").toUpperCase().match(/[A-Z]{2}[A-Z0-9]{9}[0-9]/); return m?m[0]:String(s||"").trim().toUpperCase(); }
 function eviMeta(isin){
   let f=(typeof DATA!=="undefined"&&DATA)?DATA.find(d=>d.Isin===isin):null;
@@ -4261,77 +4265,112 @@ function showEvoISIN(){
   const fl=document.getElementById("fundlist");
   if(fl&&!fl.children.length&&typeof DATA!=="undefined"&&DATA){fl.innerHTML=DATA.map(d=>`<option value="${escHtml((d.Name||'')+" — "+d.Isin)}">`).join("");}
   eviShell();
-  if(window.__evi.isin)eviLoadDraw();
+  if(window.__evi.isins.length)eviLoadDraw();
 }
 function eviShell(){
   const S=window.__evi, el=document.getElementById("evofondo");
-  const perBtn=(v,l)=>`<button onclick="__eviPer('${v}')" style="padding:6px 12px;border:1px solid var(--line);border-radius:999px;cursor:pointer;font-size:13px;${S.per===v?'background:var(--navy);color:#fff;border-color:var(--navy)':'background:var(--card);color:var(--ink)'}">${l}</button>`;
-  const modeBtn=(v,l)=>`<button onclick="__eviMode('${v}')" style="padding:6px 14px;border:1px solid var(--line);cursor:pointer;font-size:13px;${v==='ret'?'border-radius:8px 0 0 8px':'border-radius:0 8px 8px 0;border-left:none'}${S.mode===v?';background:#dbe4f5;color:var(--navy);font-weight:700':';background:var(--card);color:var(--ink)'}">${l}</button>`;
-  el.innerHTML=`<div class="eu-head">🔎 Evolución de un fondo por ISIN</div>
-   <div class="eu-note" style="margin-bottom:10px">Escribe un <b>ISIN</b> (o el nombre) y mira su evolución —como en la ficha de IronIA—. Histórico profundo del archivo diario (local) + cola fresca del VL diario; todo en EUR.</div>
-   <div class="mk-bar" style="gap:8px;flex-wrap:wrap;margin-bottom:12px">
-     <input list="fundlist" id="eviInput" placeholder="ISIN (p. ej. LU0552029406) o nombre del fondo…" value="${escHtml(S.isin)}"
-       onkeydown="if(event.key==='Enter')__eviGo()" style="flex:1;min-width:280px;padding:9px 12px;border:1px solid var(--line);border-radius:9px;background:var(--card);color:var(--ink)">
-     <button onclick="__eviGo()" style="padding:9px 18px;border:none;border-radius:9px;background:var(--navy);color:#fff;font-weight:600;cursor:pointer">Ver evolución</button>
+  const chips=S.isins.map((is,i)=>{const mt=eviMeta(is),c=EVI_COLORS[i%EVI_COLORS.length];
+    return `<span style="display:inline-flex;align-items:center;gap:6px;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:4px 6px 4px 10px;font-size:12.5px"><span style="width:10px;height:10px;border-radius:50%;background:${c};flex:none"></span>${escHtml((mt.name||is).slice(0,34))} <span style="color:var(--muted)">${escHtml(is)}</span><button onclick="__eviDel(${i})" title="Quitar" style="border:none;background:none;color:var(--muted);cursor:pointer;font-size:16px;line-height:1;padding:0 2px">×</button></span>`;}).join(" ");
+  el.innerHTML=`<div class="eu-head">🔎 Evolución por ISIN — compara varios fondos</div>
+   <div class="eu-note" style="margin-bottom:10px">Añade uno o varios <b>ISIN</b> (o nombres) y compáralos en la misma gráfica —como en la ficha de IronIA—. Histórico profundo del archivo diario (local) + cola fresca del VL diario; todo en EUR. Hasta ${EVI_MAX} fondos.</div>
+   <div class="mk-bar" style="gap:8px;flex-wrap:wrap;margin-bottom:10px">
+     <input list="fundlist" id="eviInput" placeholder="ISIN (p. ej. LU0552029406) o nombre del fondo…"
+       onkeydown="if(event.key==='Enter')__eviAdd()" style="flex:1;min-width:280px;padding:9px 12px;border:1px solid var(--line);border-radius:9px;background:var(--card);color:var(--ink)">
+     <button onclick="__eviAdd()" style="padding:9px 18px;border:none;border-radius:9px;background:var(--navy);color:#fff;font-weight:600;cursor:pointer">+ Añadir</button>
+     ${S.isins.length?`<button onclick="__eviClear()" style="padding:9px 14px;border:1px solid var(--line);border-radius:9px;background:var(--card);color:var(--ink);cursor:pointer">Limpiar</button>`:''}
    </div>
+   ${S.isins.length?`<div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px">${chips}</div>`:''}
    <div id="eviBody"></div>`;
-  if(!S.isin)document.getElementById("eviBody").innerHTML=`<div class="eu-note" style="padding:14px 2px;color:var(--muted)">Introduce un ISIN para empezar. Ejemplos: <code>LU0552029406</code>, <code>IE00B4L5Y983</code>.</div>`;
+  if(!S.isins.length)document.getElementById("eviBody").innerHTML=`<div class="eu-note" style="padding:14px 2px;color:var(--muted)">Introduce un ISIN para empezar. Ejemplos: <code>LU0552029406</code>, <code>IE00B4L5Y983</code>. Puedes añadir varios y compararlos.</div>`;
 }
-window.__eviGo=function(){const raw=document.getElementById("eviInput").value;const isin=eviExtractIsin(raw);window.__evi.isin=isin;eviShell();eviLoadDraw();};
-window.__eviPer=function(p){window.__evi.per=p;eviShell();if(window.__evi.isin)eviLoadDraw();};
-window.__eviMode=function(m){window.__evi.mode=m;eviShell();if(window.__evi.isin)eviLoadDraw();};
+window.__eviAdd=function(){const inp=document.getElementById("eviInput");const raw=inp?inp.value:"";const isin=eviExtractIsin(raw);
+  if(!isin)return;const S=window.__evi;
+  if(S.isins.includes(isin)){if(inp)inp.value="";return;}
+  if(S.isins.length>=EVI_MAX){alert("Máximo "+EVI_MAX+" fondos a la vez. Quita alguno para añadir otro.");return;}
+  S.isins.push(isin);if(inp)inp.value="";eviShell();eviLoadDraw();};
+window.__eviDel=function(i){window.__evi.isins.splice(i,1);eviShell();if(window.__evi.isins.length)eviLoadDraw();};
+window.__eviClear=function(){window.__evi.isins=[];eviShell();};
+window.__eviPer=function(p){window.__evi.per=p;eviShell();if(window.__evi.isins.length)eviLoadDraw();};
+window.__eviMode=function(m){window.__evi.mode=m;eviShell();if(window.__evi.isins.length)eviLoadDraw();};
 function eviLoadDraw(){
   const S=window.__evi, body=document.getElementById("eviBody");
-  if(!S.isin){eviShell();return;}
-  body.innerHTML=`<div class="eu-note" style="padding:14px 2px">Cargando la evolución de <b>${escHtml(S.isin)}</b>…</div>`;
-  Promise.all([eviSeries(S.isin),loadECharts()]).then(([ser])=>{
-    if(!ser||ser.length<2){body.innerHTML=`<div class="mk-pend">No hay serie de VL para <b>${escHtml(S.isin)}</b> en las fuentes locales (ft_daily / vl_history.csv). Prueba un ISIN de Bankinter o ABANCA.</div>`;return;}
-    eviDraw(ser);
+  if(!S.isins.length){eviShell();return;}
+  body.innerHTML=`<div class="eu-note" style="padding:14px 2px">Cargando la evolución de <b>${S.isins.length}</b> fondo(s)…</div>`;
+  Promise.all([Promise.all(S.isins.map(is=>eviSeries(is).catch(()=>[]))),loadECharts()]).then(([seriesArr])=>{
+    const items=[],missing=[];
+    S.isins.forEach((is,i)=>{const ser=seriesArr[i];if(ser&&ser.length>=2)items.push({isin:is,ser,ci:i});else missing.push(is);});
+    if(!items.length){body.innerHTML=`<div class="mk-pend">No hay serie de VL para ${missing.map(x=>'<b>'+escHtml(x)+'</b>').join(', ')} en las fuentes locales (ft_daily / vl_history.csv). Prueba ISIN de Bankinter o ABANCA.</div>`;return;}
+    eviDraw(items,missing);
   }).catch(e=>{body.innerHTML=`<div class="mk-pend">Error cargando la evolución: ${escHtml(String(e))}</div>`;});
 }
-function eviDraw(ser){
-  const S=window.__evi, meta=eviMeta(S.isin), body=document.getElementById("eviBody");
-  const dates=ser.map(x=>x[0]);
-  const start=eviWindowStart(dates,S.per);
-  let seg=ser.filter(x=>x[0]>=start);
-  if(seg.length<2)seg=ser.slice(-2);
-  const st=eviStats(seg), v0=seg[0][1];
-  const isRet=S.mode==='ret';
-  const data=seg.map(([d,v])=>[d, isRet?+((v/v0-1)*100).toFixed(3):+v.toFixed(4)]);
+function eviDraw(items,missing){
+  const S=window.__evi, body=document.getElementById("eviBody");
+  const isRet=S.mode==='ret', multi=items.length>1;
+  // segmento de cada fondo en la ventana elegida + rebase a 0 % sobre su primer punto de la ventana
+  const rows=items.map(it=>{
+    const dates=it.ser.map(x=>x[0]);
+    const start=eviWindowStart(dates,S.per);
+    let seg=it.ser.filter(x=>x[0]>=start);
+    if(seg.length<2)seg=it.ser.slice(-2);
+    const v0=seg[0][1], st=eviStats(seg), meta=eviMeta(it.isin), color=EVI_COLORS[it.ci%EVI_COLORS.length];
+    const data=seg.map(([d,v])=>[d, isRet?+((v/v0-1)*100).toFixed(3):+v.toFixed(4)]);
+    return {isin:it.isin,meta,color,st,data,src:it.ser.__src||[]};
+  });
   const perBtn=(v,l)=>`<button onclick="__eviPer('${v}')" style="padding:6px 12px;border:1px solid var(--line);border-radius:999px;cursor:pointer;font-size:13px;${S.per===v?'background:var(--navy);color:#fff;border-color:var(--navy)':'background:var(--card);color:var(--ink)'}">${l}</button>`;
   const modeBtn=(v,l)=>`<button onclick="__eviMode('${v}')" style="padding:6px 14px;border:1px solid var(--line);cursor:pointer;font-size:13px;${v==='ret'?'border-radius:8px 0 0 8px':'border-radius:0 8px 8px 0;border-left:none'}${S.mode===v?';background:#dbe4f5;color:var(--navy);font-weight:700':';background:var(--card);color:var(--ink)'}">${l}</button>`;
   const ORG={Bankinter:"#1f3a63",ABANCA:"#0a8f57",IronIA:"#be123c"};
-  const ficha=(typeof window.__fichaFondo==="function")?window.__fichaFondo(S.isin,meta.origen):"";
   const pc=(v,d=2)=>v==null?'—':`<span style="color:${v>=0?'#16a34a':'#dc2626'};font-weight:700">${v>=0?'+':''}${v.toFixed(d)} %</span>`;
   const card=(t,v)=>`<div style="flex:1;min-width:120px;border:1px solid var(--line);border-radius:10px;padding:8px 12px;background:var(--card)"><div style="color:var(--muted);font-size:11.5px">${t}</div><div style="font-size:17px;font-weight:700">${v}</div></div>`;
   const perLbl={ytd:"Año en curso",'1a':"1 año",'3a':"3 años",'5a':"5 años",max:"Máximo"}[S.per];
+  // cabecera: ficha del fondo si es 1; genérica si son varios
+  let headHtml;
+  if(!multi){const r=rows[0];const ficha=(typeof window.__fichaFondo==="function")?window.__fichaFondo(r.isin,r.meta.origen):"";
+    headHtml=`<div><div style="font-size:17px;font-weight:700;color:var(--navy)">${ficha?`<a href="${ficha}" target="_blank" rel="noopener" style="color:var(--navy)">${escHtml(r.meta.name)}</a>`:escHtml(r.meta.name)}</div>
+      <div style="color:var(--muted);font-size:12.5px">${escHtml(r.isin)}${r.meta.ccy?' · '+escHtml(r.meta.ccy):''}${r.meta.cat?' · '+escHtml(r.meta.cat):''}${r.meta.origen?` · <span style="background:${ORG[r.meta.origen]||'#64748b'};color:#fff;border-radius:4px;padding:1px 6px;font-size:11px">${r.meta.origen}</span>`:''}</div></div>`;
+  }else{
+    headHtml=`<div><div style="font-size:17px;font-weight:700;color:var(--navy)">Comparativa de ${rows.length} fondos</div><div style="color:var(--muted);font-size:12.5px">${perLbl} · ${isRet?'rentabilidad rebasada a 0 %':'valor liquidativo (EUR)'}</div></div>`;
+  }
+  // estadísticas: tarjetas si 1 fondo, tabla comparativa si varios
+  let statsHtml;
+  if(!multi){const st=rows[0].st;
+    statsHtml=`<div style="display:flex;gap:10px;flex-wrap:wrap;margin:10px 0">${card("Rentab. "+perLbl,pc(st.retAcum))}${card("Anualizada",st.retAnual==null?'—':pc(st.retAnual))}${card("Volatilidad",st.vol==null?'—':st.vol.toFixed(1)+' %')}${card("Máx. caída",pc(st.mdd))}</div>`;
+  }else{
+    const trs=rows.map(r=>`<tr>
+      <td style="padding:6px 8px"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:${r.color};margin-right:6px"></span>${escHtml((r.meta.name||r.isin).slice(0,42))}<div style="color:var(--muted);font-size:11px;margin-left:16px">${escHtml(r.isin)}${r.meta.origen?' · '+escHtml(r.meta.origen):''}</div></td>
+      <td style="padding:6px 8px;text-align:right">${pc(r.st.retAcum)}</td>
+      <td style="padding:6px 8px;text-align:right">${r.st.retAnual==null?'—':pc(r.st.retAnual)}</td>
+      <td style="padding:6px 8px;text-align:right">${r.st.vol==null?'—':r.st.vol.toFixed(1)+' %'}</td>
+      <td style="padding:6px 8px;text-align:right">${pc(r.st.mdd)}</td></tr>`).join("");
+    statsHtml=`<div class="mk-card" style="overflow-x:auto;margin:10px 0"><table style="width:100%;border-collapse:collapse;font-size:13px">
+      <thead><tr style="color:var(--muted);font-size:11.5px"><th style="text-align:left;padding:6px 8px">Fondo</th><th style="text-align:right;padding:6px 8px">Rentab. ${perLbl}</th><th style="text-align:right;padding:6px 8px">Anualizada</th><th style="text-align:right;padding:6px 8px">Volatilidad</th><th style="text-align:right;padding:6px 8px">Máx. caída</th></tr></thead>
+      <tbody>${trs}</tbody></table></div>`;
+  }
+  const anyCcy=rows[0].meta.ccy||'';
   body.innerHTML=`
     <div style="display:flex;justify-content:space-between;align-items:flex-start;flex-wrap:wrap;gap:8px;margin-bottom:8px">
-      <div><div style="font-size:17px;font-weight:700;color:var(--navy)">${ficha?`<a href="${ficha}" target="_blank" rel="noopener" style="color:var(--navy)">${escHtml(meta.name)}</a>`:escHtml(meta.name)}</div>
-        <div style="color:var(--muted);font-size:12.5px">${escHtml(S.isin)}${meta.ccy?' · '+escHtml(meta.ccy):''}${meta.cat?' · '+escHtml(meta.cat):''}${meta.origen?` · <span style="background:${ORG[meta.origen]||'#64748b'};color:#fff;border-radius:4px;padding:1px 6px;font-size:11px">${meta.origen}</span>`:''}</div></div>
+      ${headHtml}
       <div style="display:flex">${modeBtn('ret','Rentabilidad')}${modeBtn('val','Valoración')}</div>
     </div>
     <div class="mk-bar" style="gap:6px;flex-wrap:wrap;margin-bottom:6px">${perBtn('ytd','Año en curso')}${perBtn('1a','1 año')}${perBtn('3a','3 años')}${perBtn('5a','5 años')}${perBtn('max','Máx')}</div>
-    <div class="mk-card"><div id="eviChart" style="height:420px"></div></div>
-    <div style="display:flex;gap:10px;flex-wrap:wrap;margin:10px 0">
-      ${card("Rentab. "+perLbl,pc(st.retAcum))}
-      ${card("Anualizada",st.retAnual==null?'—':pc(st.retAnual))}
-      ${card("Volatilidad",st.vol==null?'—':st.vol.toFixed(1)+' %')}
-      ${card("Máx. caída",pc(st.mdd))}
-    </div>
-    <div class="eu-note">Periodo mostrado: <b>${escHtml(st.desde)}</b> → <b>${escHtml(st.hasta)}</b> · ${st.n.toLocaleString('es-ES')} puntos · fuente: ${(ser.__src||[]).join(" + ")||"VL diario"}. ${isRet?'«Rentabilidad»: todo parte de 0 % en la fecha inicial.':'«Valoración»: valor liquidativo bruto en EUR.'} La volatilidad y la caída máxima se calculan sobre la ventana elegida.</div>`;
+    <div class="mk-card"><div id="eviChart" style="height:440px"></div></div>
+    ${statsHtml}
+    ${missing&&missing.length?`<div class="eu-note" style="color:#b45309">Sin serie local (omitidos): ${missing.map(x=>escHtml(x)).join(', ')}.</div>`:''}
+    <div class="eu-note">Periodo: <b>${escHtml(rows[0].st.desde)}</b> → <b>${escHtml(rows[0].st.hasta)}</b> · fuente: ${([...new Set(rows.flatMap(r=>r.src))].join(" + "))||"VL diario"}. ${isRet?'«Rentabilidad»: cada fondo parte de 0 % al inicio de la ventana.':'«Valoración»: valor liquidativo bruto en EUR (escalas distintas entre fondos).'} Volatilidad y caída máxima sobre la ventana elegida.</div>`;
   const dark=matchMedia("(prefers-color-scheme: dark)").matches;
   const chEl=document.getElementById("eviChart");
   const ch=echarts.getInstanceByDom(chEl)||echarts.init(chEl);
-  const line="#e8713b";
-  ch.setOption({animation:false,grid:{left:58,right:24,top:18,bottom:54},
-    tooltip:{trigger:"axis",formatter:p=>{const z=p[0];return `<b>${z.axisValueLabel}</b><br>${z.marker}${isRet?(z.value[1]>=0?'+':'')+z.value[1].toFixed(2)+' %':z.value[1].toFixed(4)+' '+(meta.ccy||'')}`;}},
+  const eseries=rows.map(r=>({name:(r.meta.name||r.isin).slice(0,30),type:"line",showSymbol:false,sampling:"lttb",data:r.data,
+    lineStyle:{width:2,color:r.color},itemStyle:{color:r.color},
+    areaStyle:(!multi&&isRet)?{color:new echarts.graphic.LinearGradient(0,0,0,1,[{offset:0,color:"rgba(232,113,59,.18)"},{offset:1,color:"rgba(232,113,59,0)"}])}:undefined}));
+  const opt={animation:false,grid:{left:58,right:24,top:multi?44:18,bottom:54},
+    tooltip:{trigger:"axis",formatter:ps=>{let out='<b>'+ps[0].axisValueLabel+'</b>';ps.forEach(z=>{out+='<br>'+z.marker+escHtml(z.seriesName)+': '+(isRet?(z.value[1]>=0?'+':'')+z.value[1].toFixed(2)+' %':z.value[1].toFixed(4)+(anyCcy?' '+anyCcy:''));});return out;}},
+    legend:multi?{top:6,type:"scroll",textStyle:{color:dark?'#cbd5e1':'#334155'}}:undefined,
     xAxis:{type:"time"},
     yAxis:{type:"value",scale:true,axisLabel:{formatter:v=>isRet?v.toFixed(0)+' %':v.toFixed(0)}},
     dataZoom:[{type:"inside"},{type:"slider",height:16,bottom:10}],
-    series:[{type:"line",showSymbol:false,sampling:"lttb",data,lineStyle:{width:2,color:line},itemStyle:{color:line},
-      areaStyle:isRet?{color:new echarts.graphic.LinearGradient(0,0,0,1,[{offset:0,color:"rgba(232,113,59,.18)"},{offset:1,color:"rgba(232,113,59,0)"}])}:undefined,
-      markLine:isRet?{silent:true,symbol:"none",lineStyle:{color:dark?"#888":"#aaa",type:"dashed"},data:[{yAxis:0}]}:undefined}]},true);
+    series:eseries};
+  if(isRet){opt.series[0]=Object.assign({},opt.series[0],{markLine:{silent:true,symbol:"none",lineStyle:{color:dark?"#888":"#aaa",type:"dashed"},data:[{yAxis:0}]}});}
+  ch.setOption(opt,true);
 }
 
 const CHART_COLORS=["#2563eb","#dc2626","#16a34a","#d97706","#7c3aed","#0891b2"];
