@@ -1,7 +1,7 @@
 {
  "periodo": "diario",
  "clave": "2026-12-29",
- "fase": "mercado",
+ "fase": "completo",
  "titulo": "Bonos al 5,06 % y chips de memoria a la baja: Wall Street cede; Asia rebota",
  "resumen": "Sesión de fin de año con poco volumen y una idea dominante: ==los tipos largos de EE. UU. volvieron a subir==. El bono a 10 años ganó 3 pb hasta el ==5,06 %== (llegó a tocar el 5,10 % en la sesión, máximo de casi cuatro semanas), presionado por ==la subasta de 44.000 millones de dólares en bonos a 7 años== y la espera de las actas de la Reserva Federal (Fed) del miércoles. Con el dinero «sin riesgo» pagando más del 5 %, las acciones caras pierden atractivo: ==el S&P 500 cedió un 0,34 % (7.393) y el Nasdaq 100 un 0,60 %==, mientras el Dow quedó plano (−0,05 %) y el Russell 2000 bajó un 0,22 %. La media de 50 sesiones del S&P 500 cruzó a la baja la de 200 (el llamado «cruce de la muerte»), algo que no pasaba desde abril de 2025.\n\nEl otro foco fueron ==los chips de memoria==: Micron cayó cerca de un 4,8 % y SK hynix más de un 3 % ante ==la competencia creciente de la china CXMT (ChangXin Memory Technologies)==, a lo que se suma la ley de control de exportaciones de chips a China, que entra en vigor el 1 de enero. Nvidia, AMD, Broadcom e Intel también bajaron. En cambio, ==Asia rebotó con fuerza tras el castigo del lunes==: Taiex (Taiwán) +2,39 %, Kospi (Corea) +1,82 % (con las solares disparadas), Nikkei (Japón) +1,0 % por encima de los 60.000 puntos y Hang Seng (Hong Kong) +0,89 %. Es la típica recompra tras una caída fuerte por un mismo titular.\n\nEuropa, casi plana: Stoxx 600 +0,07 % (octava sesión sin caer), DAX +0,15 %, Euro Stoxx 50 +0,10 %, Ibex 35 +0,07 % (19.552) y CAC 40 −0,06 %. ==ASML y los semiconductores europeos se apuntaron al rebote asiático== y las petroleras (BP, Shell, TotalEnergies, Repsol) subieron más de un 1 %. El FTSE MIB (+0,36 %) destacó por banca y energía; el SMI suizo cedió un 0,40 % por sus defensivas (farmacéuticas y consumo), que sufren cuando suben los tipos. Londres reabrió tras el festivo con +0,07 %.\n\nEn materias primas, ==el oro cayó un 1,3 % (3.555 $)== por segundo día: suben los tipos reales y el dólar (DXY +0,37 %; euro −0,14 %, 1,066 $), y el mercado da ≈ 82 % a una subida de la Fed en enero. El petróleo bajó de forma moderada según los cierres oficiales (==Brent −0,9 %, 89,4 $; WTI −1,2 %, 78,9 $==): los nuevos ataques a petroleros cerca de Ormuz solo lo subieron al principio, porque pesa más la posibilidad de diálogo entre EE. UU. e Irán. Ojo: en el panel el Brent figura con −3,6 % y el gas de EE. UU. con −6,6 % porque ==la serie cambió al siguiente contrato de futuros== (fin de mes); el gas Henry Hub cerró en realidad casi plano (+0,2 %). El bitcoin perdió un 2 % (≈ 48.000 $) y el VIX apenas se movió (15,6).",
  "claves": [
@@ -9,7 +9,8 @@
   "Wall Street cede: ==S&P 500 −0,34 % y Nasdaq 100 −0,60 %==; Micron −4,8 % por la competencia china en memoria (CXMT).",
   "==Asia rebota tras el castigo por la ley de chips==: Taiex +2,4 %, Kospi +1,8 %, Nikkei +1,0 % (sobre 60.000).",
   "Europa plana (Stoxx 600 +0,07 %, Ibex 35 +0,07 %); ASML y petroleras suben, el SMI suizo cae un 0,4 %.",
-  "==Oro −1,3 % (3.555 $)== por tipos y dólar al alza; Brent −0,9 % (89,4 $) según el cierre oficial."
+  "==Oro −1,3 % (3.555 $)== por tipos y dólar al alza; Brent −0,9 % (89,4 $) según el cierre oficial.",
+  "En fondos, ==ganan los asiáticos y de chips (Schroder Taiwán +3,1 %)==; pierden biotecnología, minas de oro y crecimiento EE. UU. cubierto."
  ],
  "suben": [
   {
@@ -330,9 +331,89 @@
   ]
  },
  "fondos": {
-  "texto": "",
-  "suben": [],
-  "bajan": []
+  "texto": "En los fondos, el 29 fue ==un día de Asia==: los 12 que más suben son todos de renta variable asiática o emergente, porque ==sus valores liquidativos (VL) recogen el rebote de Taiwán y Corea== (Taiex +2,4 %, Kospi +1,8 %) tras el castigo del lunes por la ley de chips. Por eso la renta variable cierra con una mediana de +0,41 %, mejor de lo que sugiere Wall Street: muchos fondos europeos y asiáticos valoran con precios de cierre previos a la caída del Nasdaq.\n\nAbajo están ==los sectores más sensibles a un bono de EE. UU. al 5 %==: biotecnología (−0,7 % a −1,1 %), crecimiento de EE. UU. cubierto a euros (−0,6 % a −0,8 %) y ==oro y materias primas== (minas de oro −1,0 %, materias primas diversificadas −1,3 %), en línea con el oro −1,3 % y el Brent a la baja. La renta fija, casi plana (mediana −0,03 %), con pérdidas en ==deuda pública larga euro (−0,5 %)== por la subida del Bund. ==El dólar firme (+0,14 % frente al euro)== da +0,15 % a los monetarios en dólares medidos en euros: es solo efecto divisa (en dólares ganan un 0,01 %).",
+  "suben": [
+   {
+    "isin": "LU0270816068",
+    "por_que": "==Taiwán puro (97 %) y 74 % tecnología==: TSMC (10 %), ASE, MediaTek y Hon Hai lideran el rebote de los chips. En euros gana algo más (+3,09 %) que en dólares (+2,95 %) por la subida del dólar."
+   },
+   {
+    "isin": "LU0336300933",
+    "por_que": "Asia emergente con peso en chips de Corea y Taiwán: ==recompra de Samsung, SK hynix y TSMC== tras la venta del lunes."
+   },
+   {
+    "isin": "LU1846739917",
+    "por_que": "Emergentes de pequeña y mediana capitalización, muy cargado de Taiwán, Corea e India tecnológica: ==el rebote se amplifica en valores menos líquidos==."
+   },
+   {
+    "isin": "LU0348784041",
+    "por_que": "Asia-Pacífico con 42 % en Taiwán y Japón y 42 % tecnología: ==Aspeed, SK hynix, ASE y EO Technics==, más industriales japoneses (Mitsubishi Heavy) con el Nikkei sobre 60.000."
+   },
+   {
+    "isin": "LU0273689215",
+    "por_que": "Gran China (Hong Kong, Taiwán y China continental): Hang Seng +0,9 % y ==Taiwán +2,4 %== con las chinas de semiconductores recuperando terreno."
+   },
+   {
+    "isin": "LU0336299580",
+    "por_que": "==Casi 80 % tecnología==: Samsung (11 %), TSMC (10 %) y SK hynix (10 % entre acción y ADR), justo los valores castigados el lunes que rebotaron el martes."
+   },
+   {
+    "isin": "LU0577512071",
+    "por_que": "Fondo de consumo con sesgo a Asia/China (sin cartera en el panel): sube con Hong Kong y la recompra general asiática; ==dato que conviene vigilar== porque es un movimiento grande para el sector."
+   },
+   {
+    "isin": "LU0593848723",
+    "por_que": "Pese al nombre «consumo», su cartera es ==casi gemela del Mirae Sector Leader==: Samsung, TSMC y SK hynix (79 % tecnología). Por eso sube lo mismo."
+   }
+  ],
+  "bajan": [
+   {
+    "isin": "LU1706853931",
+    "por_que": "Materias primas diversificadas: ==oro −1,3 % y petróleo a la baja== (Brent −0,9 % en cierre oficial). El cambio de contrato de futuros a fin de mes también puede distorsionar el dato diario."
+   },
+   {
+    "isin": "LU2441282899",
+    "por_que": "Biotecnología de EE. UU. (91 %; Gilead, Revolution Medicines, argenx): sin noticia concreta, pero ==son negocios de beneficios lejanos==, los que más pierden valor cuando el bono a 10 años supera el 5 %."
+   },
+   {
+    "isin": "LU0326422689",
+    "por_que": "Mineras de oro (Barrick, Agnico Eagle, Newmont): ==amplifican la caída del oro== (−1,3 %) por los tipos reales al alza. La clase está cubierta a euros, así que no le ayuda el dólar."
+   },
+   {
+    "isin": "AT0000745872",
+    "por_que": "==Dato raro==: emergentes que bajan el día que Asia rebota. Probablemente su VL va con un día de desfase y recoge aún la caída asiática del lunes; cabe esperar que lo recupere en el siguiente."
+   },
+   {
+    "isin": "LU1307991163",
+    "por_que": "Crecimiento de EE. UU. concentrado y cubierto a euros: ==recoge entera la caída del Nasdaq 100 (−0,6 %)== sin el colchón del dólar."
+   },
+   {
+    "isin": "AT0000673165",
+    "por_que": "Segunda biotecnológica en la lista: confirma que ==el sector sufrió como grupo== por los tipos largos, no por una compañía concreta."
+   },
+   {
+    "isin": "LU1985810891",
+    "por_que": "Mismo caso que el otro MFS: crecimiento de EE. UU. cubierto a euros, ==expuesto a tecnológicas y a tipos al 5 %==."
+   },
+   {
+    "isin": "LU1755418297",
+    "por_que": "Bolsa de EE. UU. de todo tamaño cubierta a euros: S&P 500 −0,34 % y Russell 2000 −0,22 %, ==sin efecto divisa a favor== por la cobertura."
+   }
+  ],
+  "por_clase": [
+   {
+    "clase": "Renta variable",
+    "texto": "Mediana +0,41 %: ==Asia arriba, EE. UU. cubierto, biotecnología y oro abajo==."
+   },
+   {
+    "clase": "Renta fija",
+    "texto": "Mediana −0,03 %: pierden la deuda pública larga euro (Vanguard 20+ años −0,5 %) y el alto rendimiento euro; ganan algo los convertibles asiáticos (+0,5 %)."
+   },
+   {
+    "clase": "Monetarios",
+    "texto": "Los de dólar suben +0,15 % en euros solo por el tipo de cambio; los de franco suizo bajan levemente."
+   }
+  ]
  },
  "agenda": [
   {
@@ -423,5 +504,5 @@
    "def": "Valor liquidativo: precio diario de una participación de un fondo."
   }
  ],
- "generado": "2026-12-29T23:25"
+ "generado": "2026-12-30T09:55"
 }
