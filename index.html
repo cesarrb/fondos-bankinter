@@ -159,6 +159,7 @@
 <div id="antiinfla" style="display:none"></div>
 <div id="ironia" style="display:none"></div>
 <div id="mercados" style="display:none"></div>
+<div id="evofondo" style="display:none"></div>
 <div id="gzModal" style="display:none;position:fixed;inset:0;z-index:9999;background:rgba(0,0,0,.55);padding:2vh 2vw" onclick="if(event.target===this)guiaClose()"></div>
 <div id="gzPickBar" style="display:none;position:fixed;left:18px;bottom:18px;z-index:30;gap:8px;align-items:center;background:var(--navy);color:#fff;padding:10px 14px;border-radius:12px;box-shadow:0 6px 24px rgba(0,0,0,.25)"></div>
 <datalist id="fundlist"></datalist>
@@ -304,7 +305,7 @@ const GROUPS=[
   {g:"Mercados",tabs:["Diario","Semanal","Quincenal","Mensual","Trimestral","Semestral","Anual","Personalizado","Evolución"]},
   {g:"Indicadores de los fondos",tabs:["General","Pignoración","Rent. Acumuladas","Rent. Anuales","Consistencia","Cartera","Ratios","Riesgo","Comisiones"]},
   {g:"Rankings y movimientos",tabs:["Top Movers","Semanal Histórico","Multi-periodo","Semanas","Score","Percentiles","Escenarios","Rankings"]},
-  {g:"Gráficos",tabs:["Riesgo-Rentabilidad","Coste-Rentabilidad","Ranking Sharpe","Heatmap","Box-plot","Drawdown","Correlación","Anti-inflación"]},
+  {g:"Gráficos",tabs:["Riesgo-Rentabilidad","Coste-Rentabilidad","Ranking Sharpe","Heatmap","Box-plot","Drawdown","Correlación","Anti-inflación","Evolución por ISIN"]},
   {g:"Herramientas",tabs:["Mi Cartera","Constructor","Cuándo","Clases hermanas"]},
   {g:"Carteras modelo",tabs:["Carteras modelo"]},
   {g:"IronIA",tabs:["Catálogo IronIA"]},
@@ -312,11 +313,11 @@ const GROUPS=[
   {g:"Chat IA",tabs:["Chat IA"]}
 ];
 const GROUP_ICON={"Guía":"📖 ","Mercados":"📰 ","Historia":"📜 ","Indicadores de los fondos":"📋 ","Rankings y movimientos":"📊 ","Gráficos":"📈 ","Herramientas":"🛠️ ","Carteras modelo":"🗂️ ","IronIA":"🔺 ","Contexto":"🏦 ","Chat IA":"💬 "};
-const TAB_ICON={"Chat IA":"💬 ","Top Movers":"📊 ","Semanal Histórico":"🗓️ ","Multi-periodo":"📅 ","Semanas":"📆 ","Score":"📈 ","Rankings":"🗓️ ","Mi Cartera":"💼 ","Constructor":"🧭 ","Cuándo":"🕐 ","Clasificación":"📖 ","Estructura web":"🗺️ ","Percentiles":"🎯 ","Escenarios":"🌦️ "};
+const TAB_ICON={"Chat IA":"💬 ","Top Movers":"📊 ","Semanal Histórico":"🗓️ ","Multi-periodo":"📅 ","Semanas":"📆 ","Score":"📈 ","Rankings":"🗓️ ","Mi Cartera":"💼 ","Constructor":"🧭 ","Cuándo":"🕐 ","Clasificación":"📖 ","Estructura web":"🗺️ ","Percentiles":"🎯 ","Escenarios":"🌦️ ","Evolución por ISIN":"🔎 "};
 function groupOf(tab){const gg=GROUPS.find(x=>x.tabs.includes(tab));return gg?gg.g:GROUPS[0].g;}
 function selectTab(name){
   curTab=name;
-  {const _ir=document.getElementById("ironia");if(_ir)_ir.style.display="none";const _mk=document.getElementById("mercados");if(_mk)_mk.style.display="none";}
+  {const _ir=document.getElementById("ironia");if(_ir)_ir.style.display="none";const _mk=document.getElementById("mercados");if(_mk)_mk.style.display="none";const _ef=document.getElementById("evofondo");if(_ef)_ef.style.display="none";}
   const _pb=document.getElementById("gzPickBar");if(_pb&&name!=="Clasificación")_pb.style.display="none";
   document.querySelectorAll("#tabs button").forEach(x=>x.classList.toggle('active',x.dataset.t===curTab));
   if(curTab==="EURIBOR"){showEuribor();return;}
@@ -334,6 +335,7 @@ function selectTab(name){
   if(curTab==="Constructor"){showConstructor();return;}
   if(curTab==="Cuándo"){showCuando();return;}
   if(curTab==="Clases hermanas"){showSiblings();return;}
+  if(curTab==="Evolución por ISIN"){showEvoISIN();return;}
   if(curTab==="Riesgo-Rentabilidad"){showMapa('rr');return;}
   if(curTab==="Coste-Rentabilidad"){showMapa('cr');return;}
   if(curTab==="Ranking Sharpe"){showMapa('sharpe');return;}
@@ -4206,6 +4208,132 @@ function loadVLH(){ if(window.__vlh)return Promise.resolve(window.__vlh);  // se
     t.trim().split("\n").slice(1).forEach(l=>{const p=l.split(";");if(p.length>=3&&p[1]){const v=parseFloat(p[2]);if(!isNaN(v))(m[p[1]]=m[p[1]]||[]).push([p[0],v]);}});
     for(const k in m)m[k].sort((a,b)=>a[0]<b[0]?-1:1);
     window.__vlh=m;return m;}).catch(()=>{window.__vlh={};return window.__vlh;}); }
+
+// ================= Evolución por ISIN (ficha de un fondo) =================
+// Serie diaria de VL de UN fondo: histórico profundo de data/ft_daily/<ISIN>.json (local, 2018→) SOLO si está en
+// EUR, superpuesto con la cola fresca y pública de vl_history.csv (EUR; gana en solapamiento). Rebasada a %
+// (Rentabilidad) o VL bruto (Valoración), con selector de periodo YTD/1A/3A/5A/Máx como en la ficha de IronIA.
+window.__evi = window.__evi || {isin:"", per:"ytd", mode:"ret"};
+window.__eviCache = window.__eviCache || {};
+function eviExtractIsin(s){ const m=String(s||"").toUpperCase().match(/[A-Z]{2}[A-Z0-9]{9}[0-9]/); return m?m[0]:String(s||"").trim().toUpperCase(); }
+function eviMeta(isin){
+  let f=(typeof DATA!=="undefined"&&DATA)?DATA.find(d=>d.Isin===isin):null;
+  if(f)return {name:f.Name||f.LegalName||isin, ccy:f.Currency||"", origen:(f.Fuente||"Bankinter"), cat:f.GlobalCategoryName||f.CategoryName||""};
+  const ir=(window.__ir||[]).find(x=>x.isin===isin);
+  if(ir)return {name:ir.name||isin, ccy:ir.currency||"", origen:"IronIA", cat:ir.subcategory||""};
+  return {name:isin, ccy:"", origen:"", cat:""};
+}
+function eviSeries(isin){
+  if(window.__eviCache[isin])return Promise.resolve(window.__eviCache[isin]);
+  const pVlh=(typeof loadVLH==="function")?loadVLH():Promise.resolve(window.__vlh||{});
+  const pFt=fetch("data/ft_daily/"+encodeURIComponent(isin)+".json",{cache:"no-store"}).then(r=>r.ok?r.json():null).catch(()=>null);
+  return Promise.all([pVlh,pFt]).then(([vlh,ft])=>{
+    const m={}; let src=[];
+    if(ft&&ft.ccy==="EUR"&&ft.px){for(const d in ft.px){const v=+ft.px[d];if(isFinite(v)&&v>0)m[d]=v;} if(Object.keys(m).length)src.push("histórico FT");}
+    const arr=((vlh||window.__vlh||{})[isin])||[];
+    if(arr.length){arr.forEach(([d,v])=>{if(v!=null&&isFinite(+v)&&+v>0)m[d]=+v;}); src.push("VL diario");}
+    const out=Object.keys(m).sort().map(d=>[d,m[d]]); out.__src=src;
+    window.__eviCache[isin]=out; return out;
+  });
+}
+function eviWindowStart(dates,per){
+  const last=dates[dates.length-1];
+  if(per==="max")return dates[0];
+  if(per==="ytd")return last.slice(0,4)+"-01-01";
+  const yrs={"1a":1,"3a":3,"5a":5}[per]||1;
+  const d=new Date(last); d.setFullYear(d.getFullYear()-yrs); return d.toISOString().slice(0,10);
+}
+function eviStats(seg){
+  if(!seg||seg.length<2)return null;
+  const v0=seg[0][1],vN=seg[seg.length-1][1];
+  const retAcum=(vN/v0-1)*100;
+  const yrs=(new Date(seg[seg.length-1][0])-new Date(seg[0][0]))/31557600000;
+  const retAnual=yrs>=0.99?(Math.pow(vN/v0,1/yrs)-1)*100:null;
+  let rets=[]; for(let i=1;i<seg.length;i++){if(seg[i-1][1]>0)rets.push(seg[i][1]/seg[i-1][1]-1);}
+  let vol=null; if(rets.length>5){const mu=rets.reduce((a,b)=>a+b,0)/rets.length;const va=rets.reduce((a,b)=>a+(b-mu)*(b-mu),0)/(rets.length-1);vol=Math.sqrt(va)*Math.sqrt(252)*100;}
+  let peak=seg[0][1],mdd=0; seg.forEach(([,v])=>{if(v>peak)peak=v;const dd=v/peak-1;if(dd<mdd)mdd=dd;});
+  return {retAcum,retAnual,vol,mdd:mdd*100,desde:seg[0][0],hasta:seg[seg.length-1][0],n:seg.length};
+}
+function showEvoISIN(){
+  ["toolbar","legend","chips","wrap","euribor","intereses","chat","movers","semanal","panel","score","cartera","constructor","cuando","guia","estructura","percentiles","scenarios","weekly","weekhist","carteras","siblings","mapa","antiinfla","ironia","mercados"].forEach(id=>{const e=document.getElementById(id);if(e)e.style.display="none";});
+  document.getElementById("evofondo").style.display="block";
+  // rellena el datalist si aún está vacío (p. ej. si no se ha abierto «Mi Cartera»)
+  const fl=document.getElementById("fundlist");
+  if(fl&&!fl.children.length&&typeof DATA!=="undefined"&&DATA){fl.innerHTML=DATA.map(d=>`<option value="${escHtml((d.Name||'')+" — "+d.Isin)}">`).join("");}
+  eviShell();
+  if(window.__evi.isin)eviLoadDraw();
+}
+function eviShell(){
+  const S=window.__evi, el=document.getElementById("evofondo");
+  const perBtn=(v,l)=>`<button onclick="__eviPer('${v}')" style="padding:6px 12px;border:1px solid var(--line);border-radius:999px;cursor:pointer;font-size:13px;${S.per===v?'background:var(--navy);color:#fff;border-color:var(--navy)':'background:var(--card);color:var(--ink)'}">${l}</button>`;
+  const modeBtn=(v,l)=>`<button onclick="__eviMode('${v}')" style="padding:6px 14px;border:1px solid var(--line);cursor:pointer;font-size:13px;${v==='ret'?'border-radius:8px 0 0 8px':'border-radius:0 8px 8px 0;border-left:none'}${S.mode===v?';background:#dbe4f5;color:var(--navy);font-weight:700':';background:var(--card);color:var(--ink)'}">${l}</button>`;
+  el.innerHTML=`<div class="eu-head">🔎 Evolución de un fondo por ISIN</div>
+   <div class="eu-note" style="margin-bottom:10px">Escribe un <b>ISIN</b> (o el nombre) y mira su evolución —como en la ficha de IronIA—. Histórico profundo del archivo diario (local) + cola fresca del VL diario; todo en EUR.</div>
+   <div class="mk-bar" style="gap:8px;flex-wrap:wrap;margin-bottom:12px">
+     <input list="fundlist" id="eviInput" placeholder="ISIN (p. ej. LU0552029406) o nombre del fondo…" value="${escHtml(S.isin)}"
+       onkeydown="if(event.key==='Enter')__eviGo()" style="flex:1;min-width:280px;padding:9px 12px;border:1px solid var(--line);border-radius:9px;background:var(--card);color:var(--ink)">
+     <button onclick="__eviGo()" style="padding:9px 18px;border:none;border-radius:9px;background:var(--navy);color:#fff;font-weight:600;cursor:pointer">Ver evolución</button>
+   </div>
+   <div id="eviBody"></div>`;
+  if(!S.isin)document.getElementById("eviBody").innerHTML=`<div class="eu-note" style="padding:14px 2px;color:var(--muted)">Introduce un ISIN para empezar. Ejemplos: <code>LU0552029406</code>, <code>IE00B4L5Y983</code>.</div>`;
+}
+window.__eviGo=function(){const raw=document.getElementById("eviInput").value;const isin=eviExtractIsin(raw);window.__evi.isin=isin;eviShell();eviLoadDraw();};
+window.__eviPer=function(p){window.__evi.per=p;eviShell();if(window.__evi.isin)eviLoadDraw();};
+window.__eviMode=function(m){window.__evi.mode=m;eviShell();if(window.__evi.isin)eviLoadDraw();};
+function eviLoadDraw(){
+  const S=window.__evi, body=document.getElementById("eviBody");
+  if(!S.isin){eviShell();return;}
+  body.innerHTML=`<div class="eu-note" style="padding:14px 2px">Cargando la evolución de <b>${escHtml(S.isin)}</b>…</div>`;
+  Promise.all([eviSeries(S.isin),loadECharts()]).then(([ser])=>{
+    if(!ser||ser.length<2){body.innerHTML=`<div class="mk-pend">No hay serie de VL para <b>${escHtml(S.isin)}</b> en las fuentes locales (ft_daily / vl_history.csv). Prueba un ISIN de Bankinter o ABANCA.</div>`;return;}
+    eviDraw(ser);
+  }).catch(e=>{body.innerHTML=`<div class="mk-pend">Error cargando la evolución: ${escHtml(String(e))}</div>`;});
+}
+function eviDraw(ser){
+  const S=window.__evi, meta=eviMeta(S.isin), body=document.getElementById("eviBody");
+  const dates=ser.map(x=>x[0]);
+  const start=eviWindowStart(dates,S.per);
+  let seg=ser.filter(x=>x[0]>=start);
+  if(seg.length<2)seg=ser.slice(-2);
+  const st=eviStats(seg), v0=seg[0][1];
+  const isRet=S.mode==='ret';
+  const data=seg.map(([d,v])=>[d, isRet?+((v/v0-1)*100).toFixed(3):+v.toFixed(4)]);
+  const perBtn=(v,l)=>`<button onclick="__eviPer('${v}')" style="padding:6px 12px;border:1px solid var(--line);border-radius:999px;cursor:pointer;font-size:13px;${S.per===v?'background:var(--navy);color:#fff;border-color:var(--navy)':'background:var(--card);color:var(--ink)'}">${l}</button>`;
+  const modeBtn=(v,l)=>`<button onclick="__eviMode('${v}')" style="padding:6px 14px;border:1px solid var(--line);cursor:pointer;font-size:13px;${v==='ret'?'border-radius:8px 0 0 8px':'border-radius:0 8px 8px 0;border-left:none'}${S.mode===v?';background:#dbe4f5;color:var(--navy);font-weight:700':';background:var(--card);color:var(--ink)'}">${l}</button>`;
+  const ORG={Bankinter:"#1f3a63",ABANCA:"#0a8f57",IronIA:"#be123c"};
+  const ficha=(typeof window.__fichaFondo==="function")?window.__fichaFondo(S.isin,meta.origen):"";
+  const pc=(v,d=2)=>v==null?'—':`<span style="color:${v>=0?'#16a34a':'#dc2626'};font-weight:700">${v>=0?'+':''}${v.toFixed(d)} %</span>`;
+  const card=(t,v)=>`<div style="flex:1;min-width:120px;border:1px solid var(--line);border-radius:10px;padding:8px 12px;background:var(--card)"><div style="color:var(--muted);font-size:11.5px">${t}</div><div style="font-size:17px;font-weight:700">${v}</div></div>`;
+  const perLbl={ytd:"Año en curso",'1a':"1 año",'3a':"3 años",'5a':"5 años",max:"Máximo"}[S.per];
+  body.innerHTML=`
+    <div style="display:flex;justify-content:space-between;align-items:flex-start;flex-wrap:wrap;gap:8px;margin-bottom:8px">
+      <div><div style="font-size:17px;font-weight:700;color:var(--navy)">${ficha?`<a href="${ficha}" target="_blank" rel="noopener" style="color:var(--navy)">${escHtml(meta.name)}</a>`:escHtml(meta.name)}</div>
+        <div style="color:var(--muted);font-size:12.5px">${escHtml(S.isin)}${meta.ccy?' · '+escHtml(meta.ccy):''}${meta.cat?' · '+escHtml(meta.cat):''}${meta.origen?` · <span style="background:${ORG[meta.origen]||'#64748b'};color:#fff;border-radius:4px;padding:1px 6px;font-size:11px">${meta.origen}</span>`:''}</div></div>
+      <div style="display:flex">${modeBtn('ret','Rentabilidad')}${modeBtn('val','Valoración')}</div>
+    </div>
+    <div class="mk-bar" style="gap:6px;flex-wrap:wrap;margin-bottom:6px">${perBtn('ytd','Año en curso')}${perBtn('1a','1 año')}${perBtn('3a','3 años')}${perBtn('5a','5 años')}${perBtn('max','Máx')}</div>
+    <div class="mk-card"><div id="eviChart" style="height:420px"></div></div>
+    <div style="display:flex;gap:10px;flex-wrap:wrap;margin:10px 0">
+      ${card("Rentab. "+perLbl,pc(st.retAcum))}
+      ${card("Anualizada",st.retAnual==null?'—':pc(st.retAnual))}
+      ${card("Volatilidad",st.vol==null?'—':st.vol.toFixed(1)+' %')}
+      ${card("Máx. caída",pc(st.mdd))}
+    </div>
+    <div class="eu-note">Periodo mostrado: <b>${escHtml(st.desde)}</b> → <b>${escHtml(st.hasta)}</b> · ${st.n.toLocaleString('es-ES')} puntos · fuente: ${(ser.__src||[]).join(" + ")||"VL diario"}. ${isRet?'«Rentabilidad»: todo parte de 0 % en la fecha inicial.':'«Valoración»: valor liquidativo bruto en EUR.'} La volatilidad y la caída máxima se calculan sobre la ventana elegida.</div>`;
+  const dark=matchMedia("(prefers-color-scheme: dark)").matches;
+  const chEl=document.getElementById("eviChart");
+  const ch=echarts.getInstanceByDom(chEl)||echarts.init(chEl);
+  const line="#e8713b";
+  ch.setOption({animation:false,grid:{left:58,right:24,top:18,bottom:54},
+    tooltip:{trigger:"axis",formatter:p=>{const z=p[0];return `<b>${z.axisValueLabel}</b><br>${z.marker}${isRet?(z.value[1]>=0?'+':'')+z.value[1].toFixed(2)+' %':z.value[1].toFixed(4)+' '+(meta.ccy||'')}`;}},
+    xAxis:{type:"time"},
+    yAxis:{type:"value",scale:true,axisLabel:{formatter:v=>isRet?v.toFixed(0)+' %':v.toFixed(0)}},
+    dataZoom:[{type:"inside"},{type:"slider",height:16,bottom:10}],
+    series:[{type:"line",showSymbol:false,sampling:"lttb",data,lineStyle:{width:2,color:line},itemStyle:{color:line},
+      areaStyle:isRet?{color:new echarts.graphic.LinearGradient(0,0,0,1,[{offset:0,color:"rgba(232,113,59,.18)"},{offset:1,color:"rgba(232,113,59,0)"}])}:undefined,
+      markLine:isRet?{silent:true,symbol:"none",lineStyle:{color:dark?"#888":"#aaa",type:"dashed"},data:[{yAxis:0}]}:undefined}]},true);
+}
+
 const CHART_COLORS=["#2563eb","#dc2626","#16a34a","#d97706","#7c3aed","#0891b2"];
 // Prefiere la serie DIARIA de VL (real) si hay suficientes puntos; si no, la anual reconstruida.
 function growthChart(funds){ return dailyGrowthChart(funds) || annualGrowthChart(funds); }
