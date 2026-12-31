@@ -1,7 +1,7 @@
 {
  "periodo": "diario",
  "clave": "2026-12-30",
- "fase": "mercado",
+ "fase": "completo",
  "titulo": "Actas duras de la Fed: Wall Street cae por tercer día y el dólar sube; petróleo, −3 %",
  "resumen": "El protagonista fueron ==las actas de la Reserva Federal (Fed)== de su reunión del 8–9 de diciembre, publicadas a las 20:00 hora de España. Mostraron a casi todos los miembros preocupados por una inflación que no cede, ==dispuestos a más subidas de tipos en 2027== y alguno incluso abierto a pasos mayores de 0,25 puntos. El mercado ya daba ≈ 85 % a una subida en enero; ahora apuesta por dos o tres en el año. Con más tipos por delante, las acciones valen menos hoy: ==el S&P 500 cedió un 0,84 % (7.331)==, el Nasdaq 100 un 0,72 %, el Dow Jones un 0,98 % (por debajo de los 50.000) y ==las pequeñas del Russell 2000 un 1,53 %==, las más sensibles al coste de la deuda. Es la tercera caída seguida, con la volatilidad (VIX) subiendo un 8 % hasta 16,8.\n\nLa lectura en divisas fue clara: ==tipos más altos en EE. UU. atraen capital al dólar==. El índice dólar (DXY) subió un 0,16 % hasta 107 y el euro cayó a ==1,0600 dólares (−0,61 % en el cambio del Banco Central Europeo, BCE)==, mínimo de casi dos años. El oro (−0,89 %) y la plata (−1,37 %) bajaron: no pagan intereses y se cotizan en dólares, así que sufren doblemente. Bitcoin, a contracorriente, rebotó un 1,9 %.\n\n==El petróleo fue el gran perdedor del día==. Los inventarios de crudo de EE. UU. ==subieron 5 millones de barriles cuando se esperaba una bajada de 2,1==, señal de demanda floja en pleno invierno, que pesó más que los ataques de los hutíes en la zona del golfo. El Brent cerró en torno a 87 dólares (−2,6 % según la liquidación oficial; el panel lo recoge en 85,1, −4,8 %, por la hora de la toma) y el WTI cayó un 2,4–3,3 %. El gas de EE. UU. (Henry Hub) se hundió un 10 % por ==previsiones de un enero templado== y almacenes llenos.\n\nEuropa y Asia vivieron otra película, porque cerraron antes de las actas. ==El Stoxx 600 subió un 0,16 % (novena sesión seguida al alza)==, con el DAX +0,35 %, el Ibex 35 +0,08 % (19.567) y el CAC 40 +0,11 %, en un día de muy poco volumen. En Asia, Hong Kong (Hang Seng +1,2 %), Taiwán (+0,8 %) y Japón (Nikkei +0,4 %, por encima de 61.000) siguieron rebotando tras el castigo a los chips del lunes, mientras ==Corea (Kospi −1,3 %) cerró el año con recogida de beneficios== tras ganar más de un 20 % en 2026.",
  "claves": [
@@ -10,7 +10,8 @@
   "==El dólar se impone==: euro en 1,06, mínimo de casi dos años; oro −0,9 %.",
   "Petróleo −3 %: ==inventarios de EE. UU. +5 millones de barriles== frente a una bajada esperada.",
   "Europa, ajena a las actas (cerró antes): Stoxx 600 +0,16 %, novena subida seguida.",
-  "Bonos de EE. UU. casi quietos: 10 años en 5,06 % (−1 pb); 30 años +1 pb."
+  "Bonos de EE. UU. casi quietos: 10 años en 5,06 % (−1 pb); 30 años +1 pb.",
+  "Fondos: ==China y Japón lideran== (+1,5–2 % en euros, ayudados por el euro débil); ==oro, mineras y pequeñas de EE. UU.==, a la cola."
  ],
  "suben": [
   {
@@ -327,9 +328,76 @@
   ]
  },
  "fondos": {
-  "texto": "",
-  "suben": [],
-  "bajan": []
+  "texto": "Con 1.093 fondos con valor liquidativo (VL) del día, la jornada fue ==tranquila en el conjunto== (mediana de renta variable +0,20 %, renta fija +0,05 %), pero con ==dos mundos muy distintos==. Arriba dominan ==China y Japón==: sus bolsas cerraron antes de las actas de la Fed y siguieron rebotando, y además ==el euro cayó un 0,6 %==, lo que sumó a los fondos sin cubrir medidos en euros. Abajo están ==oro y mineras, pequeñas compañías de EE. UU. y materias primas==, justo los activos que castigaron el dólar fuerte, la amenaza de más subidas de tipos y el petróleo (−3 %).\n\n==La divisa explica buena parte del día==. En las clases en dólares, la rentabilidad en euros (r) supera en ≈ 0,6 puntos a la de su propia divisa (rn): el HSBC China A sube un 2,04 % en euros pero un 1,42 % en dólares. Y en Japón, la clase en yenes del UBS gana un 0,78 % en su divisa y un 1,56 % en euros, porque el yen también se apreció frente al euro. ==Los fondos cubiertos a euro (EURHDG) no tienen ese colchón==: por eso las clases cubiertas de bolsa de EE. UU. y de Asia aparecen entre las peores.",
+  "suben": [
+   {
+    "isin": "LU2286300988",
+    "por_que": "Fondo de ciberseguridad con ==92 % en EE. UU.== (Netskope, Palo Alto, Rubrik, CrowdStrike, Cloudflare). Sube un 2,2 % en un día en que el Nasdaq 100 cedió un 0,72 %: ==no hemos encontrado noticia concreta del sector==. Lo más probable es una mezcla de efecto divisa (clase en euros sin cubrir, dólar +0,6 %) y rebote de un sector muy castigado; conviene tomarlo con cautela."
+   },
+   {
+    "isin": "LU2038982661",
+    "por_que": "Acciones A chinas (las que cotizan en Shanghái y Shenzhen). ==Shanghái subió un 0,6 % y Hong Kong un 1,2 %== en la recompra de tecnológicas tras el lunes. Clase en dólares: +1,42 % en su divisa y ==+2,04 % en euros por el euro débil==."
+   },
+   {
+    "isin": "LU1678960904",
+    "por_que": "China con sesgo a tecnología y consumo: aprovecha el ==rebote del Hang Seng (+1,2 %)==. Clase en euros sin cubrir, así que también suma la subida del dólar de Hong Kong (atado al dólar)."
+   },
+   {
+    "isin": "LU1670626446",
+    "por_que": "Japón de grandes compañías: bancos (Mitsubishi UFJ, Mizuho), Toyota, Sony, Hitachi. El Nikkei subió un 0,4 % en la ==última sesión del año (61.060)== y ==el yen se apreció ≈ 0,8 % frente al euro==, lo que en euros casi triplica la subida del índice."
+   },
+   {
+    "isin": "LU0954270491",
+    "por_que": "Bolsa china amplia (Hong Kong y continente). +1,01 % en dólares y ==+1,63 % en euros==: la diferencia es el efecto divisa del día."
+   },
+   {
+    "isin": "LU0348825174",
+    "por_que": "China con fuerte peso en tecnología e internet de Hong Kong, el ==sector que lideró el rebote asiático==. Clase de reparto (D) en euros sin cubrir."
+   },
+   {
+    "isin": "LU1720050555",
+    "por_que": "China «todas las acciones» (A, H y ADR). +0,98 % en dólares y +1,60 % en euros: ==más de un tercio de la subida es efecto divisa==."
+   },
+   {
+    "isin": "LU0830621776",
+    "por_que": "Mismo patrón que el resto de China: rebote de Hong Kong y Shanghái antes de las actas de la Fed y ==+0,6 puntos de efecto divisa== por ser una clase en dólares medida en euros."
+   }
+  ],
+  "bajan": [
+   {
+    "isin": "LU0179866602",
+    "por_que": "Mixto flexible en euros que cae un ==2,59 %, demasiado para un día plácido== (mediana de mixtos +0,10 %). Es una ==clase de reparto (D)==: lo más probable es que haya descontado el dividendo anual del VL, no una pérdida real. Pendiente de confirmar con la gestora."
+   },
+   {
+    "isin": "LU1128910137",
+    "por_que": "Mineras de metales preciosos. ==El oro bajó un 0,89 % y la plata un 1,37 %== con el dólar fuerte y la Fed dura; las mineras amplifican el movimiento del metal (apalancamiento operativo: sus costes son fijos), de ahí el −2,1 %."
+   },
+   {
+    "isin": "LU1223083087",
+    "por_que": "Mineras de oro (Barrick, Agnico Eagle, Newmont) con ==cobertura de divisa a euro== (contratos de compra de euros en cartera). El −1,72 % es casi el doble que el oro: ==efecto amplificador de las mineras== y sin el colchón del dólar."
+   },
+   {
+    "isin": "LU2600676139",
+    "por_que": "Pequeñas compañías globales, sobre todo de EE. UU. ==Las pequeñas son las que más sufren con tipos altos== (más deuda a tipo variable): el Russell 2000 perdió un 1,53 %."
+   },
+   {
+    "isin": "IE00BFRSZ511",
+    "por_que": "Pequeñas y medianas de EE. UU. de estilo valor, en ==clase cubierta a euro==: recoge entera la caída del Russell 2000 (−1,53 %) sin la compensación del dólar."
+   },
+   {
+    "isin": "LU2271365962",
+    "por_que": "Emergentes con clase cubierta a euro. Pesa ==Corea (Kospi −1,3 %, recogida de beneficios de fin de año)== y no se beneficia de la apreciación del dólar y las divisas ligadas a él frente al euro."
+   },
+   {
+    "isin": "LU0518135024",
+    "por_que": "Materias primas diversificadas, con mucha energía: ==petróleo −3 % y gas de EE. UU. −10 %== por inventarios altos y un enero templado; también bajaron oro y plata. Clase cubierta a euro."
+   },
+   {
+    "isin": "LU3086256560",
+    "por_que": "Pequeñas compañías de EE. UU.: mismo motivo que el Russell 2000 (−1,53 %), ==más subidas de la Fed encarecen su financiación==."
+   }
+  ],
+  "por_clase": []
  },
  "agenda": [
   {
@@ -419,7 +487,11 @@
   {
    "sigla": "Tipo neutral",
    "def": "Tipo de interés que ni estimula ni frena la economía."
+  },
+  {
+   "sigla": "EURHDG",
+   "def": "Clase de un fondo cubierta a euros: neutraliza el efecto de la divisa."
   }
  ],
- "generado": "2026-12-30T23:20"
+ "generado": "2026-12-31T09:45"
 }
