@@ -1,12 +1,12 @@
 {
-  "fecha": "2026-12-01",
+  "fecha": "2027-01-01",
   "total_catalogo": 279,
   "procesados": 279,
-  "refrescados": 273,
-  "vivos": 279,
-  "sin_fuente": 0,
-  "en_vigilancia": 0,
+  "refrescados": 272,
+  "vivos": 278,
+  "sin_fuente": 1,
+  "en_vigilancia": 1,
   "bajas_aplicadas": 0,
-  "duracion_s": 210.0,
-  "rollover_cambio_de_anyo": false
+  "duracion_s": 223.5,
+  "rollover_cambio_de_anyo": true
 }
