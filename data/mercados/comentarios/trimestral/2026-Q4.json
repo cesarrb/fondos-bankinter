@@ -1,0 +1,786 @@
+{
+ "periodo": "trimestral",
+ "clave": "2026-Q4",
+ "fase": "completo",
+ "titulo": "4T: la IA y la Fed tumban el Nasdaq (−10 %); ganan Europa e India y el crudo cede",
+ "resumen": "El cuarto trimestre empezó con ==el bono de EE. UU. a 10 años en el 5,29 %, máximo desde 2007==, el Brent por encima de 100 $ y la Reserva Federal (Fed) recién estrenada en las subidas de tipos. Se esperaba un trimestre dominado por la inflación del petróleo. ==Lo que mandó fue la duda sobre la inteligencia artificial (IA)==: quién paga los centros de datos si el dinero cuesta un 5 %. Los beneficios del tercer trimestre fueron muy buenos (+29,5 % en el S&P 500, según FactSet), pero ==el mercado castigó el gasto, no las ventas==: flujo de caja negativo en Alphabet, ingresos de OpenAI por debajo de lo publicado, la memoria china de CXMT, la dimisión y vuelta de Jensen Huang en Nvidia y, en diciembre, un centro de datos para Anthropic congelado por falta de financiación. ==El Nasdaq 100 perdió un 10,3 % y el S&P 500 un 5,0 %== (7.652 → 7.266), con un mínimo de 6.893 el 15 de diciembre y cuatro meses seguidos de caídas. Aun así, el S&P 500 cierra 2026 con un +6,1 %.\n\n==El dinero no huyó de la bolsa: cambió de país y de sector==. Ganó lo que no depende de los chips: salud, defensa, banca e infraestructuras. Por eso ==el SMI suizo subió un 9,2 %==, el DAX un 5,5 %, el CAC 40 un 5,2 % y el Stoxx 600 un 4,4 %. El Euro Stoxx 50 (+0,5 %) y el IBEX 35 (+0,5 %) quedaron casi planos por un octubre malo para la banca del sur. ==La India (+13,5 %) fue la gran ganadora==: importa casi todo su petróleo y recibió entradas extranjeras récord en noviembre. Perdió Asia, la fábrica de chips: ==Kospi −24,3 %, Taiwán −19,0 %==, Nikkei −8,5 %, Hong Kong −7,5 % y Shanghái −6,0 %. Brasil (−9,8 %) sufrió la victoria de Lula y sus dudas fiscales.\n\nEl petróleo hizo un viaje de ida y vuelta. ==El Brent llegó a 117,6 $ el 29 de octubre== por los ataques hutíes a Arabia Saudí y el temor a nuevos ataques a Irán. Después ==Irán aceptó explorar la paz y los demócratas ganaron el Congreso==, y el crudo cayó hasta 83,2 $ a mediados de diciembre. Termina en 90,3 $ (−11,7 %). Mientras, ==los bancos centrales siguieron subiendo==: la Fed al 4,00–4,25 % el 9 de diciembre, con dos alzas más previstas para 2027; el Banco Central Europeo (BCE) al 2,75 %; el Banco de Japón al 1,5 % y el Banco de Inglaterra al 4 %. ==La diferencia de tipos llevó al euro a 1,058 $ (−6,8 %)==, su nivel más bajo en casi dos años. Con tipos altos y dólar fuerte, ==se hundió lo que no paga intereses==: bitcoin −41,0 %, plata −30,1 %, oro −14,4 % y uranio −25,3 %.\n\nLos bonos acabaron casi donde empezaron, tras un gran rodeo: ==el 10 años de EE. UU. bajó al 4,84 % y volvió al 5,20 %== el último día, cuando se informó de posibles nuevos ataques a Irán y el crudo saltó un 6 %. El Bund (≈ AAA a 10 años) bajó 24 pb. En fondos, ==la mediana de renta variable ganó un 2,0 % en euros, y la de renta fija un 1,2 %==, gracias sobre todo al dólar: un fondo en dólares sin cubrir sumó unos 7 puntos al pasar a euros. Arriba, India, ciberseguridad y salud (+19 % a +26 %); abajo, blockchain, chips asiáticos y metales (−21 % a −34 %).",
+ "claves": [
+  "==La duda sobre quién paga la IA tumbó la tecnología==: Nasdaq 100 −10,3 %, S&P 500 −5,0 %, Kospi −24,3 % y Taiwán −19,0 %, pese a beneficios del 3T del +29,5 %.",
+  "==Rotación hacia Europa, salud, defensa e India==: SMI +9,2 %, DAX +5,5 %, CAC +5,2 %, Stoxx 600 +4,4 % e India +13,5 %.",
+  "==Crudo de ida y vuelta==: Brent a 117,6 $ en octubre, 83,2 $ en diciembre y 90,3 $ al cierre (−11,7 %); gas europeo −9,9 %.",
+  "==Bancos centrales subiendo a la vez==: Fed 4,00–4,25 % y dos alzas más en 2027; BCE 2,75 %; Banco de Japón 1,5 %; Banco de Inglaterra 4 %.",
+  "==Dólar fuerte (euro −6,8 %, a 1,058 $)== y tipos altos hunden lo que no paga cupón: bitcoin −41 %, plata −30 %, oro −14 %.",
+  "Fondos: ==el dólar salvó el trimestre en euros== (mediana de renta variable +2,0 %, renta fija +1,2 %); India +19 % a +23 %, blockchain −30 % a −34 %."
+ ],
+ "suben": [
+  {
+   "activo": "India (Sensex)",
+   "cambio": "+13,5 % (72.480 → 82.249)",
+   "por_que": "==Importa casi todo su petróleo, así que el crudo barato de noviembre fue un alivio directo== para su inflación, su déficit exterior y la rupia. Además, ==el dinero que salía de los chips asiáticos buscó un mercado grande sin IA==: las entradas extranjeras de noviembre fueron récord y el Nifty tuvo su mejor mes desde 2020 (Sensex +14,2 %). Tocó máximo el 30 de noviembre (85.020) y cedió un 3,3 % en diciembre con el dólar fuerte.",
+   "fuentes": [
+    {
+     "t": "Flattrade: noviembre, entradas extranjeras récord y el mejor mes del Nifty desde 2020",
+     "u": "https://flattrade.in/kosh/november-2026-market-wrap-record-fpi-inflows-falling-crude-and-a-bank-rally-power-niftys-best-month-since-2020/"
+    },
+    {
+     "t": "Finimize: la bolsa india sube con el crudo a la baja y el regreso del dinero extranjero",
+     "u": "https://finimize.com/content/india-stocks-climb-as-oil-slides-and-foreign-money-returns"
+    }
+   ]
+  },
+  {
+   "activo": "SMI (Suiza)",
+   "cambio": "+9,2 % (13.830 → 15.106)",
+   "por_que": "Casi todo lo hizo octubre (+7,1 %): ==Roche, Novartis y Nestlé son lo contrario de la IA==, negocios estables que el mercado compró como refugio. Eli Lilly subió previsiones por sus fármacos contra la obesidad y tiró de la farmacia mundial. Después se frenó porque ==las defensivas sufren cuando suben los tipos largos== (diciembre +1,6 %).",
+   "fuentes": [
+    {
+     "t": "Advisor Perspectives: la salud, la apuesta «anti-IA»",
+     "u": "https://www.advisorperspectives.com/articles/2026/10/27/healthcare-stocks-anti-ai-bet-investors-defensive"
+    }
+   ]
+  },
+  {
+   "activo": "DAX (Alemania)",
+   "cambio": "+5,5 % (25.200 → 26.585)",
+   "por_que": "Octubre (+2,5 %) y diciembre (+4,8 %) fueron buenos por ==su peso en defensa, banca, aseguradoras e industria==, lo que se compró mientras se vendían los chips. En noviembre cayó un 1,7 % por ==los aranceles por «sobrecapacidad» propuestos por EE. UU.==, que golpean a una industria exportadora. El Stoxx 600 cerró el año con nueve sesiones seguidas al alza.",
+   "fuentes": [
+    {
+     "t": "WMBD/Reuters: suben en Europa la banca y la defensa; la tecnología se queda atrás",
+     "u": "https://wmbdradio.com/2026/12/22/european-shares-rise-as-banks-defence-stocks-gain-tech-lags/"
+    },
+    {
+     "t": "MarketScreener: el Stoxx 600, en su racha alcista más larga en 19 meses",
+     "u": "https://www.marketscreener.com/news/stoxx-600-closes-flat-but-marks-longest-winning-streak-in-19-months-ce7959d8dd8bf027"
+    },
+    {
+     "t": "The Next Web: aranceles por «sobrecapacidad» a 14 socios",
+     "u": "https://thenextweb.com/news/new-tariffs-14-trading-partners-china-eu-section-301-excess-capacity"
+    }
+   ]
+  },
+  {
+   "activo": "CAC 40 (Francia)",
+   "cambio": "+5,2 % (7.965 → 8.378)",
+   "por_que": "Subió pese a su propia crisis de deuda. ==Pesan mucho el lujo, Airbus, la defensa y la farmacia (Sanofi)==, que ganaron con la rotación, y ==Moody's mantuvo la nota de Francia== el 23 de octubre, lo que evitó lo peor. Cerró en máximo del trimestre el 30 de diciembre.",
+   "fuentes": [
+    {
+     "t": "Bloomberg: Francia evita la rebaja de Moody's",
+     "u": "https://www.bloomberg.com/news/articles/2026-10-23/france-avoids-moody-s-downgrade-in-reprieve-after-week-of-crisis"
+    }
+   ]
+  },
+  {
+   "activo": "FTSE 100 (Reino Unido)",
+   "cambio": "+3,3 % (10.610 → 10.960)",
+   "por_que": "==Índice de farmacia, consumo básico, petroleras y bancos, casi sin tecnología==. La subida de tipos del Banco de Inglaterra (al 4 % el 5 de noviembre) ayudó a los bancos y la libra ganó un 2,6 % frente al euro.",
+   "fuentes": [
+    {
+     "t": "Euronext/Reuters: el Banco de Inglaterra sube tipos por primera vez en tres años",
+     "u": "https://live.euronext.com/en/financial-news/bank-england-delivers-first-rate-hike-three-years-gilt-yields-rise"
+    }
+   ]
+  },
+  {
+   "activo": "Dólar (índice DXY)",
+   "cambio": "+5,2 % (102,1 → 107,4); euro −6,8 % (1,135 → 1,058 $)",
+   "por_que": "==La Fed sube más y antes que el BCE==, y eso atrae capital al dólar. Se sumaron la crisis de la deuda francesa, la energía cara que Europa importa y, en días de pánico, la búsqueda de liquidez en dólares. ==Las actas duras de la Fed del 30 de diciembre llevaron al euro a mínimos de casi dos años==.",
+   "fuentes": [
+    {
+     "t": "FXStreet: el euro prueba 1,06 tras las actas de la Fed",
+     "u": "https://www.fxstreet.com/news/euro-tests-10600-as-fed-minutes-signal-more-hikes-ahead-202612301913"
+    },
+    {
+     "t": "Benzinga: el dólar, en máximos de 19 meses (18-nov)",
+     "u": "https://www.benzinga.com/markets/equities/26/11/63404681/stock-market-today-dow-jones-nvidia-earnings-dollar-19-month-high-november-18"
+    }
+   ]
+  },
+  {
+   "activo": "VIX (volatilidad del S&P 500)",
+   "cambio": "+8,3 % (16,3 → 17,7); máximo 35,9 el 20-nov",
+   "por_que": "El miedo tuvo dos picos: ==el pánico de la IA de noviembre (35,9)== y el jueves negro del 10 de diciembre. En Navidad bajó a 14,8, y ==el rebrote de Irán del último día lo devolvió a 17,7==.",
+   "fuentes": [
+    {
+     "t": "NBC News: las tecnológicas se desploman por la IA y las legislativas",
+     "u": "https://www.nbcnews.com/business/markets/tech-stocks-plunge-ai-midterms-rcna607650"
+    }
+   ]
+  }
+ ],
+ "bajan": [
+  {
+   "activo": "Bitcoin",
+   "cambio": "−41,0 % (83.550 → 49.323 $)",
+   "por_que": "Cayó los tres meses (−7 %, −23 %, −17 %). ==Sin cupón y muy apalancado, es lo primero que se vende cuando la Fed sube y el dólar se fortalece==. En noviembre se sumaron las llamadas de margen del pánico de la IA, y en diciembre ==el miedo a que la computación cuántica rompa su criptografía== (mínimo de 43.020 $ el 5). Es su peor trimestre desde 2022.",
+   "fuentes": [
+    {
+     "t": "Crypto Briefing: el bitcoin vive su peor trimestre desde 2022",
+     "u": "https://cryptobriefing.com/bitcoin-falls-46-percent-q4-2026/"
+    },
+    {
+     "t": "investingLive: el susto cuántico agrava la venta de bitcoin",
+     "u": "https://investinglive.com/cryptocurrency/bitcoin-selloff-deepens-as-quantum-scare-adds-to-an-already-negative-macro-backdrop-what-s-next/"
+    }
+   ]
+  },
+  {
+   "activo": "Kospi (Corea) y Taiex (Taiwán)",
+   "cambio": "−24,3 % y −19,0 %",
+   "por_que": "==Son las bolsas de los chips: Samsung, SK hynix y TSMC==. Las golpeó todo: la duda sobre el gasto en IA, ==la memoria china de CXMT, más barata, que amenaza los márgenes récord== de la memoria, el fin de las recompras de Samsung y SK hynix, y la ley de EE. UU. que limita la venta de chips a China. El Kospi cayó un 16,2 % solo en octubre.",
+   "fuentes": [
+    {
+     "t": "Korea JoongAng Daily: el Kospi se hunde más de un 7 % por las dudas sobre la IA",
+     "u": "https://www.koreajoongangdaily.com/business/kospinbspplunges-over-7-as-ai-doubts-us-rate-fears-hit-seoul/12922059"
+    },
+    {
+     "t": "ForkLog: la memoria de CXMT golpea a Samsung y SK hynix",
+     "u": "https://forklog.com/en/?p=105174"
+    },
+    {
+     "t": "The Korea Times: el Kospi cae por la ley de chips (28-dic)",
+     "u": "https://www.koreatimes.co.kr/economy/20261228/kospi-slides-as-us-chip-export-curbs-fuel-trade-fears"
+    }
+   ]
+  },
+  {
+   "activo": "Nasdaq 100",
+   "cambio": "−10,3 % (30.410 → 27.264)",
+   "por_que": "==Con el bono al 5 %, el mercado exige ver quién paga los centros de datos==. Octubre (−6,7 %): Alphabet con flujo de caja negativo, Amazon e Intel. Noviembre (−4,6 %): el nuevo Congreso contra los centros de datos y la salida de Huang. Diciembre (+0,7 %): caída por la Fed y el centro de Anthropic, y rebote por la tregua con China. ==Los beneficios subieron; lo que bajó fue lo que se paga por ellos==.",
+   "fuentes": [
+    {
+     "t": "CNN: Wall Street y la inversión en IA (30-oct)",
+     "u": "https://edition.cnn.com/2026/10/30/investing/us-stocks-ai-investment"
+    },
+    {
+     "t": "NBC News: las tecnológicas se desploman por la IA y las legislativas",
+     "u": "https://www.nbcnews.com/business/markets/tech-stocks-plunge-ai-midterms-rcna607650"
+    },
+    {
+     "t": "Quartz: Nscale congela el centro de datos para Anthropic",
+     "u": "https://qz.com/nscale-pausing-anthropic-data-center-west-virginia-121026"
+    }
+   ]
+  },
+  {
+   "activo": "Plata y oro",
+   "cambio": "Plata −30,1 % (60,7 → 42,4 $); oro −14,4 % (4.202 → 3.597 $)",
+   "por_que": "==Con bonos que pagan un 5 % y una Fed que sube, no tener rentabilidad cuesta más==; y al cotizar en dólares, el dólar fuerte los encarece para el resto del mundo. La plata, que además es industrial, cayó el doble. El oro tocó 3.515 $ el 20 de noviembre, el día de las llamadas de margen.",
+   "fuentes": [
+    {
+     "t": "Kitco: Sucden ve el oro hacia 3.900 $ por el endurecimiento de la Fed",
+     "u": "https://www.kitco.com/news/article/2026-10-28/gold-prices-could-fall-3900-silver-50-fed-tightening-pressures-precious"
+    },
+    {
+     "t": "BullionVault: el oro y la Fed; la plata en mínimos de 11 meses",
+     "u": "https://www.bullionvault.com/gold-news/gold-price-news/gold-fed-silver-11-month-low-102920261"
+    },
+    {
+     "t": "FXStreet: el oro prueba 3.500 $ y el bitcoin cae a 58.800 $",
+     "u": "https://www.fxstreet.com/cryptocurrencies/news/gold-testing-3-500-bitcoin-crashed-to-58-800-brutal-but-expected-202611201929"
+    }
+   ]
+  },
+  {
+   "activo": "Petróleo Brent",
+   "cambio": "−11,7 % (102,3 → 90,3 $); máximo 117,6 $",
+   "por_que": "Subió un 15 % en octubre (ataques hutíes, China sin exportar combustibles, frío) y ==cayó un 18,7 % en noviembre cuando Irán aceptó explorar la paz== y el excedente previsto por la Agencia Internacional de la Energía (AIE) frenó los rebotes. En diciembre, el voto del Congreso para limitar la guerra y la salida de Netanyahu lo llevaron a 83 $; ==el último día saltó un 6 % por la noticia de posibles ataques a Irán==.",
+   "fuentes": [
+    {
+     "t": "The National: nueva oleada de ataques hutíes contra Arabia Saudí",
+     "u": "https://www.thenationalnews.com/business/energy/2026/10/23/oil-prices-rise-as-houthis-launch-another-wave-of-attacks-on-saudi-arabia/"
+    },
+    {
+     "t": "DF: Irán abre la puerta a negociar la paz y el petróleo se desploma",
+     "u": "https://www.df.cl/internacional/economia/iran-abre-la-puerta-a-negociar-la-paz-con-eeuu-y-el-petroleo-se-desploma"
+    },
+    {
+     "t": "Al-Monitor: el crudo cae casi un 6 % tras el voto sobre Irán y la salida de Netanyahu",
+     "u": "https://www.al-monitor.com/originals/2026/12/oil-plunges-nearly-6-after-iran-war-powers-vote-netanyahu-ouster"
+    },
+    {
+     "t": "Kiplinger: el Dow cae 441 puntos en la última sesión de 2026",
+     "u": "https://kiplinger.com/investing/stocks/dow-slides-441-points-in-final-session-of-2026-stock-market-today"
+    }
+   ]
+  },
+  {
+   "activo": "Bovespa (Brasil)",
+   "cambio": "−9,8 % (186.300 → 168.104)",
+   "por_que": "==De la euforia por Bolsonaro en la primera vuelta a la victoria de Lula en la segunda== (−13,9 % el 26 de octubre, real −8 %). La lógica: más gasto → más déficit → tipos altos más tiempo. Noviembre rebotó con un banquero para Hacienda, y diciembre cayó otra vez por dudas fiscales.",
+   "fuentes": [
+    {
+     "t": "Correio da Manhã: el Ibovespa se dispara tras la primera vuelta",
+     "u": "https://www.correiodamanha.com.br/economia/2026/10/amp/324430-ibovespa-dispara-apos-eleicao-e-supera-200-mil-pontos.html"
+    },
+    {
+     "t": "MercoPress: el real se hunde más de un 8 % tras la victoria de Lula",
+     "u": "https://en.mercopress.com/2026/10/26/brazil-s-real-plunges-more-than-8-and-s-o-paulo-stocks-slump-after-lula-s-victory"
+    },
+    {
+     "t": "Meon: el Ibovespa sube un 6 % con Trabuco",
+     "u": "https://www.meon.com.br/noticias/brasil/ibovespa-dispara-6-maior-alta-desde-primeiro-turno-dolar-574-trabuco"
+    }
+   ]
+  },
+  {
+   "activo": "Nikkei (Japón) y Hang Seng (Hong Kong)",
+   "cambio": "−8,5 % y −7,5 %",
+   "por_que": "Japón tiene mucho fabricante de equipos para chips (Tokyo Electron, Advantest) y ==un Banco de Japón que subió al 1,5 %, máximo desde 1995==, lo que fortalece el yen y resta a los exportadores. Hong Kong sufrió por Tencent y su gasto en IA y por la ley de chips.",
+   "fuentes": [
+    {
+     "t": "Bloomberg: decisión del Banco de Japón (18-dic)",
+     "u": "https://www.bloomberg.com/news/live-blog/2026-12-18/bank-of-japan-monetary-policy-decision"
+    }
+   ]
+  },
+  {
+   "activo": "Russell 2000 (pequeñas de EE. UU.)",
+   "cambio": "−6,3 % (2.797 → 2.621)",
+   "por_que": "Aguantaron en octubre con la rotación, pero ==son las que más dependen de deuda a tipo variable==: con la Fed subiendo y el diferencial del high yield (bonos de alto rendimiento) ampliándose 44 pb, cayeron un 4,7 % en diciembre.",
+   "fuentes": [
+    {
+     "t": "CNBC: las actas de diciembre anticipan más subidas",
+     "u": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html"
+    }
+   ]
+  }
+ ],
+ "drivers": [
+  {
+   "tema": "Inteligencia artificial (IA): ¿quién paga los centros de datos?",
+   "texto": "Fue el gran tema del trimestre. ==Los beneficios del tercer trimestre crecieron un 29,5 %==, pero, a mitad de temporada, solo un 40 % de las «siete magníficas» había batido previsiones de beneficio, frente al 82 % del resto. El mercado miró el gasto. Octubre: ==ingresos de OpenAI menores de lo publicado==, la memoria china de CXMT y Alphabet con flujo de caja negativo (−12 % en un día). Noviembre: el nuevo Congreso demócrata promete frenar los centros de datos, Jensen Huang deja Nvidia y vuelve 11 días después, y Anthropic sale a bolsa y obliga a vender otras tecnológicas. Diciembre: ==Nscale congela un campus de 45.000 millones para Anthropic por falta de financiación== y el Congreso aprueba limitar la venta de chips a China, que es ley desde el 1 de enero sin la firma de Trump. Mecanismo: ==si la inversión no se financia o no rinde, caen las ventas esperadas de chips y memoria==, y con tipos del 5 % esos beneficios lejanos valen menos hoy.",
+   "fuentes": [
+    {
+     "t": "FactSet: temporada de resultados del 3T (23-oct)",
+     "u": "https://insight.factset.com/sp-500-earnings-season-update-october-23-2026?hs_amp=true"
+    },
+    {
+     "t": "FactSet: temporada de resultados del 3T (6-nov)",
+     "u": "https://insight.factset.com/sp-500-earnings-season-update-november-6-2026"
+    },
+    {
+     "t": "Ringside: los ingresos de OpenAI y la venta de chips (8-oct)",
+     "u": "https://buttondown.com/Ringside/archive/ringside-post-bell-october-8/"
+    },
+    {
+     "t": "Fortune: el consejo de Nvidia readmite a Huang (23-nov)",
+     "u": "https://fortune.com/2026/11/23/nvidia-board-reinstates-jensen-huang-twelve-days-sonnenfeld/"
+    },
+    {
+     "t": "Quartz: Nscale congela el centro de datos para Anthropic",
+     "u": "https://qz.com/nscale-pausing-anthropic-data-center-west-virginia-121026"
+    },
+    {
+     "t": "Al Jazeera: Trump no firma la ley de chips, que será ley sin su firma",
+     "u": "https://aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china"
+    }
+   ]
+  },
+  {
+   "tema": "Bancos centrales: todos suben a la vez",
+   "texto": "La Fed mantuvo tipos en octubre, con dos votos a favor de subir, y ==subió al 4,00–4,25 % el 9 de diciembre, con dos alzas más previstas para 2027==. La probabilidad de subida bajó del 70 % al 14 % con el empleo flojo de septiembre (29.000). Volvió al 92–99 % con el empleo de octubre (+165.000) y el índice de precios de consumo (IPC) caliente. Con la inflación PCE (gasto en consumo personal) de noviembre en el 3,8 % y unas actas duras, ==el mercado da ≈ 85 % a otra subida el 27 de enero==. El BCE subió al 2,75 % el 17 de diciembre porque el choque energético es «más profundo y duradero»; el Banco de Japón, al 1,5 %; el de Inglaterra, al 4 % en noviembre. Mecanismo: ==dinero más caro abarata los activos de beneficios lejanos== (tecnología, pequeñas), fortalece el dólar y quita las ganas de tener oro o bitcoin.",
+   "fuentes": [
+    {
+     "t": "Penn Mutual AM: el empleo flojo enfría las apuestas de subida",
+     "u": "https://www.pennmutualam.com/market-insights/blogs/monday-morning-perspectives/2026-10-05-soft-jobs-report-cools-hike-bets-as-yields-hold-near-multi-decade-highs"
+    },
+    {
+     "t": "Investing.com: el FedWatch da un 88 % a la subida tras el IPC",
+     "u": "https://investing.com/news/economy-news/fed-rate-hike-odds-in-december-at-88-after-hot-cpi-cme-fedwatch-5017585"
+    },
+    {
+     "t": "Greenleaf Trust: la Fed sube por unanimidad y apunta a dos alzas en 2027",
+     "u": "https://greenleaftrust.com/news/fomc-update-unanimous-raise-two-hikes-signaled-for-2027/"
+    },
+    {
+     "t": "Central Banking: la Fed sube 25 pb en su última reunión de 2026",
+     "u": "https://www.centralbanking.com/central-banks/monetary-policy/monetary-policy-decisions/7978186/fed-delivers-25bp-hike-at-final-meeting-of-2026?position=5&total=10"
+    },
+    {
+     "t": "CNBC: las actas de diciembre anticipan más subidas",
+     "u": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html"
+    },
+    {
+     "t": "FX Empire: la inflación PCE de noviembre y la subida de enero",
+     "u": "https://www.fxempire.com/forecasts/article/nasdaq-100-and-sp-500-pce-inflation-report-puts-january-fed-hike-bets-to-the-test-1654652"
+    },
+    {
+     "t": "Banco de España: comunicado de política monetaria del BCE (17-dic)",
+     "u": "https://www.bde.es/f/webbe/GAP/Secciones/SalaPrensa/ComunicadosBCE/DecisionesPoliticaMonetaria/26/mps261217en.pdf"
+    },
+    {
+     "t": "Bloomberg: decisión del Banco de Japón (18-dic)",
+     "u": "https://www.bloomberg.com/news/live-blog/2026-12-18/bank-of-japan-monetary-policy-decision"
+    },
+    {
+     "t": "Euronext/Reuters: el Banco de Inglaterra sube tipos por primera vez en tres años",
+     "u": "https://live.euronext.com/en/financial-news/bank-england-delivers-first-rate-hike-three-years-gilt-yields-rise"
+    }
+   ]
+  },
+  {
+   "tema": "Petróleo e Irán: de 118 $ a 83 $ y vuelta a 90 $",
+   "texto": "==El trimestre fue una apuesta sobre la guerra==. En octubre, los hutíes atacaron instalaciones saudíes, China dejó de exportar combustibles y se temía que EE. UU. volviera a atacar Irán tras las elecciones: Brent a 117,6 $ y gas europeo a 104 €/MWh. En noviembre, ==Irán aceptó explorar la paz y los demócratas ganaron las dos cámaras==: WTI −20,9 %. En diciembre, la Cámara votó limitar la guerra y Netanyahu salió del Gobierno israelí, y el gas licuado de EE. UU. y un tiempo suave hundieron el TTF hasta 64 €/MWh. ==El 31 de diciembre volvió el miedo== con informes sobre nuevos ataques a Irán (WTI +5,9 %). Mecanismo: ==energía más barata = menos inflación esperada y más renta para consumir==, sobre todo en los importadores (India, Europa, Japón).",
+   "fuentes": [
+    {
+     "t": "The National: nueva oleada de ataques hutíes contra Arabia Saudí",
+     "u": "https://www.thenationalnews.com/business/energy/2026/10/23/oil-prices-rise-as-houthis-launch-another-wave-of-attacks-on-saudi-arabia/"
+    },
+    {
+     "t": "Gulf Times: las refinerías chinas suspenden sus exportaciones de combustibles",
+     "u": "https://www.gulf-times.com/article/734613/business/chinese-refiners-said-to-suspend-october-fuel-exports-to-bolster-stocks"
+    },
+    {
+     "t": "CNBC: el petróleo cae con las apuestas de paz con Irán tras las elecciones",
+     "u": "https://www.cnbc.com/2026/11/04/oil-price-iran-war-us-election-strait-hormuz.html"
+    },
+    {
+     "t": "IBTimes: el excedente que prevé la AIE pesa sobre el crudo",
+     "u": "https://www.ibtimes.com/oil-prices-fall-hormuz-shipping-stability-iea-3809797"
+    },
+    {
+     "t": "Al-Monitor: el crudo cae casi un 6 % tras el voto sobre Irán y la salida de Netanyahu",
+     "u": "https://www.al-monitor.com/originals/2026/12/oil-plunges-nearly-6-after-iran-war-powers-vote-netanyahu-ouster"
+    },
+    {
+     "t": "Pricepedia: el gas europeo, en mínimos desde agosto",
+     "u": "https://www.pricepedia.it/en/magazine/article/2026/12/21/european-gas-prices-hit-their-lowest-levels-since-august/"
+    },
+    {
+     "t": "Kiplinger: el Dow cae 441 puntos en la última sesión de 2026",
+     "u": "https://kiplinger.com/investing/stocks/dow-slides-441-points-in-final-session-of-2026-stock-market-today"
+    }
+   ]
+  },
+  {
+   "tema": "Dólar fuerte y activos sin cupón",
+   "texto": "==La Fed sube más que el BCE, y el capital va donde paga más==: dólar +5,2 % (DXY) y euro a 1,058 $. El dólar fuerte encarece las materias primas, que cotizan en dólares, y la Fed dura castiga lo que no paga intereses: ==bitcoin −41 %, plata −30 %, oro −14 %, cobre −8 %==. En el pánico del 20 de noviembre se sumaron las llamadas de margen: quien pierde en bolsa vende lo que tiene a mano. Para el inversor en euros, ==el dólar amortiguó las caídas de Wall Street==: el S&P 500 ganó ≈ +1,9 % en euros, y las clases cubiertas se quedaron sin ese colchón.",
+   "fuentes": [
+    {
+     "t": "FXStreet: el euro prueba 1,06 tras las actas de la Fed",
+     "u": "https://www.fxstreet.com/news/euro-tests-10600-as-fed-minutes-signal-more-hikes-ahead-202612301913"
+    },
+    {
+     "t": "Benzinga: el dólar, en máximos de 19 meses (18-nov)",
+     "u": "https://www.benzinga.com/markets/equities/26/11/63404681/stock-market-today-dow-jones-nvidia-earnings-dollar-19-month-high-november-18"
+    },
+    {
+     "t": "Saxo: las materias primas caen por el dólar y la Fed",
+     "u": "https://www.home.saxo/content/articles/commodities/commodities-retreat-as-dollar-strength-and-rate-hike-fears-trigger-broad-liquidation-18112026"
+    },
+    {
+     "t": "Crypto Briefing: el bitcoin vive su peor trimestre desde 2022",
+     "u": "https://cryptobriefing.com/bitcoin-falls-46-percent-q4-2026/"
+    }
+   ]
+  },
+  {
+   "tema": "Política y comercio: el mapa de ganadores",
+   "texto": "La política repartió ganadores y perdedores. ==Congreso demócrata== (3 de noviembre): menos déficit y menos deuda, pero más freno a los centros de datos. ==Aranceles por «sobrecapacidad» a 14 economías== (24 de noviembre), con tope del 15 % para los aliados, y ==tregua con China prorrogada hasta el 10 de julio de 2027== (24 de diciembre). ==Brasil eligió a Lula==; España, una mayoría de PP y Vox que estrechó su prima de riesgo a ≈ 54 pb; y Francia vivió disturbios por su presupuesto de 2027. Saldo: ==ganaron los importadores de energía con poca tecnología== (India, Europa) y perdieron los fabricantes de chips (Corea, Taiwán, Japón) y Brasil.",
+   "fuentes": [
+    {
+     "t": "CNBC: bajan las TIR con la victoria demócrata en las legislativas",
+     "u": "https://www.cnbc.com/2026/11/03/treasury-yields-fall-as-democrats-win-big-in-us-midterm-elections.html"
+    },
+    {
+     "t": "The Next Web: aranceles por «sobrecapacidad» a 14 socios",
+     "u": "https://thenextweb.com/news/new-tariffs-14-trading-partners-china-eu-section-301-excess-capacity"
+    },
+    {
+     "t": "Euronews: EE. UU. y China prorrogan su tregua comercial hasta julio de 2027",
+     "u": "https://www.euronews.com/2026/12/24/us-and-china-extend-trade-truce-until-july-2027-despite-tensions-over-chip-restrictions"
+    },
+    {
+     "t": "MercoPress: el real se hunde más de un 8 % tras la victoria de Lula",
+     "u": "https://en.mercopress.com/2026/10/26/brazil-s-real-plunges-more-than-8-and-s-o-paulo-stocks-slump-after-lula-s-victory"
+    },
+    {
+     "t": "El Boletín: el IBEX tras la mayoría de PP y Vox",
+     "u": "https://www.elboletin.com/el-ibex-35-pierde-fuerza-a-media-sesion-tras-la-mayoria-absoluta-de-pp-y-vox/"
+    },
+    {
+     "t": "FXStreet: lo que dice el diferencial de la OAT",
+     "u": "https://www.fxstreet.com/analysis/france-tests-the-euros-nerve-what-the-oat-spread-is-telling-fx-traders-202610270406"
+    }
+   ]
+  }
+ ],
+ "tipos": {
+  "texto": "En EE. UU. ==la curva acabó casi donde empezó, tras un viaje de ida y vuelta==: 2 años −5 pb (4,88 % → 4,83 %, dato del 30), 5 años −6 pb (5,03 %), 10 años −9 pb (5,29 % → 5,20 %) y 30 años −6 pb (5,58 %). ==Octubre bajó 36 pb el 10 años==, su mayor caída mensual desde 2023, por tres razones: el empleo flojo de septiembre, unas subastas a 10 y 30 años con mucha demanda por encima del 5 % (menos prima por plazo) y ==la huida a refugio cada vez que caía la tecnología==. Noviembre dejó el 10 años plano (4,92 %) tras tocar el 4,84 % y el 5,15 %: el crudo barato y el Congreso demócrata empujaban abajo, y el empleo, el IPC y una subasta floja, arriba. Mientras, ==el 2 años subió 18 pb, anclado a una Fed que iba a subir seguro==. ==Diciembre subió 28 pb el 10 años==: la subida de la Fed y las dos previstas para 2027, una inflación PCE del 3,8 %, unas actas duras, la subasta a 7 años floja y, el último día, +14 pb con el petróleo (+5,9 % el WTI) por la noticia de nuevos ataques a Irán. ==Sube sobre todo la prima por plazo== (lo que se exige por prestar a largo con inflación y déficit altos): las expectativas de inflación apenas se movieron. La distancia entre el 10 y el 2 años pasó de 41 a 37 pb, y la volatilidad de los bonos (MOVE) bajó un 9 %.\n\nEn la zona euro ==bajó más la parte larga: AAA a 10 años (≈ Bund) −24 pb (3,58 % → 3,34 %) y 2 años −13 pb (3,16 % → 3,03 %)==, ambos con dato del 29. El 10 años bajó 22 pb en octubre, como refugio frente a Francia y al desplome asiático, y siguió hasta un mínimo del 3,15 % el 16 de diciembre con la energía más barata y un PMI (índice de gestores de compras) en mínimos de seis meses. ==La subida del BCE del 17 de diciembre y el contagio de EE. UU. lo devolvieron al 3,34 %==. El 2 años bajó menos porque el mercado siempre tuvo descontadas subidas del BCE (y da ≈ 60 % a otra en marzo). En los diferenciales, ==Francia pasó de ~120 pb a ~175 pb el 22 de octubre== (la OAT al 5 %), por un presupuesto sin mayoría y con disturbios, y terminó hacia ~135–145 pb. Italia subió a 126–130 pb a principios de octubre por contagio y su banca, y acaba en ≈ 100 pb. ==España se estrechó de ~65 a ≈ 54–55 pb tras las elecciones del 29 de noviembre==. En crédito, ==el diferencial del high yield de EE. UU. se amplió 44 pb (3,12 % → 3,56 %; máximo 3,91 % el 15 de diciembre)==: más tipos y menos bolsa encarecen la deuda de las empresas más endeudadas. Las cifras de diferenciales soberanos son de prensa; el panel no tiene serie propia.",
+  "puntos": [
+   {
+    "bono": "EE. UU. 2 años",
+    "cambio": "−5 pb (4,88 % → 4,83 %, dato del 30); rango 4,46–4,88 %",
+    "por_que": "Octubre −32 pb por el empleo flojo; noviembre +18 pb y diciembre +9 pb porque ==está anclado a la Fed==, que subió el 9 de diciembre y tiene ≈ 85 % de otra subida en enero. El dato del 31 aún no está en la Reserva Federal de San Luis (FRED).",
+    "fuentes": [
+     {
+      "t": "Penn Mutual AM: el empleo flojo enfría las apuestas de subida",
+      "u": "https://www.pennmutualam.com/market-insights/blogs/monday-morning-perspectives/2026-10-05-soft-jobs-report-cools-hike-bets-as-yields-hold-near-multi-decade-highs"
+     },
+     {
+      "t": "Greenleaf Trust: la Fed sube por unanimidad y apunta a dos alzas en 2027",
+      "u": "https://greenleaftrust.com/news/fomc-update-unanimous-raise-two-hikes-signaled-for-2027/"
+     }
+    ]
+   },
+   {
+    "bono": "EE. UU. 10 años",
+    "cambio": "−9 pb (5,29 % → 5,20 %); mínimo 4,84 % el 5-nov",
+    "por_que": "==Refugio y subastas demandadas en octubre (−36 pb); Fed, inflación y prima por plazo en diciembre (+28 pb)==, con +14 pb solo el 31 por el petróleo y el riesgo de Irán. Termina en el nivel más alto desde el 14 de octubre.",
+    "fuentes": [
+     {
+      "t": "Quartz: suben las TIR con la subasta a 7 años y las actas de la Fed",
+      "u": "https://qz.com/treasury-yields-rise-7-year-auction-fed-minutes-122926"
+     },
+     {
+      "t": "Kiplinger: el Dow cae 441 puntos en la última sesión de 2026",
+      "u": "https://kiplinger.com/investing/stocks/dow-slides-441-points-in-final-session-of-2026-stock-market-today"
+     }
+    ]
+   },
+   {
+    "bono": "EE. UU. 30 años",
+    "cambio": "−6 pb (5,64 % → 5,58 %)",
+    "por_que": "Mismo recorrido que el 10 años, pero ==bajó menos en las fases de refugio==: con un déficit alto y mucha emisión, se exige más por prestar a 30 años.",
+    "fuentes": [
+     {
+      "t": "CNBC: bajan las TIR con la victoria demócrata en las legislativas",
+      "u": "https://www.cnbc.com/2026/11/03/treasury-yields-fall-as-democrats-win-big-in-us-midterm-elections.html"
+     }
+    ]
+   },
+   {
+    "bono": "Zona euro AAA 10 años (≈ Bund)",
+    "cambio": "−24 pb (3,58 % → 3,34 %, dato del 29); mínimo 3,15 % el 16-dic",
+    "por_que": "==Refugio frente a Francia y Asia en octubre; energía barata y economía que frena (PMI 51,3) hasta mediados de diciembre==. La subida del BCE y el contagio de EE. UU. devolvieron parte.",
+    "fuentes": [
+     {
+      "t": "FinScans: el PMI compuesto de la zona euro baja a 51,3 en diciembre",
+      "u": "https://finscans.com/news/2026/12/16/eurozone-composite-pmi-slips-to-513-in-december-as-growth"
+     },
+     {
+      "t": "Banco de España: comunicado de política monetaria del BCE (17-dic)",
+      "u": "https://www.bde.es/f/webbe/GAP/Secciones/SalaPrensa/ComunicadosBCE/DecisionesPoliticaMonetaria/26/mps261217en.pdf"
+     }
+    ]
+   },
+   {
+    "bono": "Zona euro AAA 2 años",
+    "cambio": "−13 pb (3,16 % → 3,03 %, dato del 29)",
+    "por_que": "Bajó en la primera quincena de octubre y luego quedó ==sostenido por las subidas del BCE, descontadas desde noviembre==: la del 17 de diciembre y otra probable en marzo.",
+    "fuentes": [
+     {
+      "t": "Global Banking & Finance: el mercado descuenta tres subidas del BCE hasta 2027",
+      "u": "https://www.globalbankingandfinance.com/euro-zone-yields-rise-traders-bet-three-ecb-hikes-late-2027/"
+     },
+     {
+      "t": "Le Temps: el BCE sube tipos por última vez en 2026",
+      "u": "https://www.letemps.ch/en/economy/finance/european-central-bank-raises-rates-one-last-time-in-2026"
+     }
+    ]
+   },
+   {
+    "bono": "Diferencial Francia–Alemania (10 años)",
+    "cambio": "≈ +15–25 pb (de ~120 a ~135–145 pb; máximo ~175 pb el 22-oct)",
+    "por_que": "==Presupuesto de 2027 con emisión récord, sin mayoría y con disturbios==. Moody's no rebajó la nota (23 de octubre) y devolvió parte. Sigue por encima de Italia. Dato de prensa.",
+    "fuentes": [
+     {
+      "t": "Bloomberg: Francia evita la rebaja de Moody's",
+      "u": "https://www.bloomberg.com/news/articles/2026-10-23/france-avoids-moody-s-downgrade-in-reprieve-after-week-of-crisis"
+     },
+     {
+      "t": "FXStreet: lo que dice el diferencial de la OAT",
+      "u": "https://www.fxstreet.com/analysis/france-tests-the-euros-nerve-what-the-oat-spread-is-telling-fx-traders-202610270406"
+     }
+    ]
+   },
+   {
+    "bono": "Diferenciales Italia y España (10 años)",
+    "cambio": "Italia ≈ 97 → 100 pb (pico 126–130); España ≈ 65 → 54–55 pb",
+    "por_que": "Italia se abrió por contagio francés y su banca, y se cerró después. ==España se estrechó por la mayoría clara del 29 de noviembre==, leída como estabilidad. Dato de prensa.",
+    "fuentes": [
+     {
+      "t": "El Boletín: el IBEX tras la mayoría de PP y Vox",
+      "u": "https://www.elboletin.com/el-ibex-35-pierde-fuerza-a-media-sesion-tras-la-mayoria-absoluta-de-pp-y-vox/"
+     }
+    ]
+   },
+   {
+    "bono": "Diferencial high yield EE. UU.",
+    "cambio": "+44 pb (3,12 % → 3,56 %); máximo 3,91 % el 15-dic",
+    "por_que": "==Miedo a la deuda que financia los centros de datos== y una Fed que sube con la economía enfriándose. Se estrechó algo en Navidad con la bolsa al alza.",
+    "fuentes": [
+     {
+      "t": "Quartz: Nscale congela el centro de datos para Anthropic",
+      "u": "https://qz.com/nscale-pausing-anthropic-data-center-west-virginia-121026"
+     }
+    ]
+   }
+  ],
+  "fuentes": [
+   {
+    "t": "Greenleaf Trust: la Fed sube por unanimidad y apunta a dos alzas en 2027",
+    "u": "https://greenleaftrust.com/news/fomc-update-unanimous-raise-two-hikes-signaled-for-2027/"
+   },
+   {
+    "t": "Banco de España: comunicado de política monetaria del BCE (17-dic)",
+    "u": "https://www.bde.es/f/webbe/GAP/Secciones/SalaPrensa/ComunicadosBCE/DecisionesPoliticaMonetaria/26/mps261217en.pdf"
+   },
+   {
+    "t": "Kiplinger: el Dow cae 441 puntos en la última sesión de 2026",
+    "u": "https://kiplinger.com/investing/stocks/dow-slides-441-points-in-final-session-of-2026-stock-market-today"
+   },
+   {
+    "t": "Quartz: suben las TIR con la subasta a 7 años y las actas de la Fed",
+    "u": "https://qz.com/treasury-yields-rise-7-year-auction-fed-minutes-122926"
+   }
+  ]
+ },
+ "fondos": {
+  "texto": "En el trimestre hubo 3.195 fondos con dato (hasta el 29 o 30 de diciembre), y la lectura tiene dos capas. ==La primera es el dólar: subió un 7,3 % frente al euro==, así que un fondo en dólares sin cubrir sumó esos puntos al pasar a euros. Por eso ==los monetarios en dólares ganan un 8 % en euros con solo un 1 % en dólares==, los bonos en dólares un 9 % y un fondo del S&P 500 acaba en positivo (≈ +2 %) pese a que el índice cayó un 5 %. Las clases cubiertas a euros no tuvieron ese colchón, y muchas están en la lista de las peores.\n\nLa segunda capa es la rotación. ==Arriba, los fondos de la India (+19 % a +23 %), ciberseguridad (+24,5 %), salud (+19 %) e infraestructuras==. Abajo, ==blockchain (−30 % a −34 %, con el bitcoin −41 %), chips asiáticos y Gran China (−22 % a −25 %) y metales preciosos y recursos naturales (−21 % a −27 %)==. Hay también varios fondos españoles de gestoras pequeñas, sin cartera publicada, con movimientos extremos y contrarios a su categoría (Cinvest, Gestión Boutique, Abante Quant Value): se explican con cautela y conviene comprobar el VL (valor liquidativo). Por clase, la mediana de renta variable gana un 1,97 %, la de renta fija un 1,23 %, mixtos un 0,78 %, alternativos un 0,69 %, monetarios un 0,65 % y ==materias primas pierde un 13,6 %==.",
+  "suben": [
+   {
+    "isin": "LU1345291485",
+    "por_que": "Temático de tecnología sin cartera publicada. ==+26,2 % en un trimestre en que el Nasdaq 100 cayó un 10,3 %== es muy contrario a su categoría; va sumando mes a mes (+4 %, +3 %, +7 % en la primera quincena de diciembre), lo que encaja con software o memorias. Tómese con cautela. Disponible en IronIA."
+   },
+   {
+    "isin": "LU2286300988",
+    "por_que": "Ciberseguridad casi pura (Netskope, Palo Alto, Rubrik, CrowdStrike, Cloudflare; 92 % EE. UU.). ==Ganó con el susto cuántico de diciembre== (si hay que cambiar el cifrado, alguien lo vende) y, al ser software, ==no le afecta la ley de chips==. La clase en euros sin cubrir suma además el dólar. En diciembre ganó cerca de un 20 %."
+   },
+   {
+    "isin": "LU0348740696",
+    "por_que": "Bolsa india. ==Petróleo barato y entradas extranjeras récord en noviembre==: el Sensex subió un 13,5 % en rupias. La clase en euros gana algo más porque la rupia ganó terreno frente al euro. Disponible en IronIA."
+   },
+   {
+    "isin": "LU0231205187",
+    "por_que": "India con mucha banca y consumo (HDFC Bank, ICICI, Mahindra, Axis, State Bank). ==La banca india fue el motor de noviembre==: con el crudo barato baja la inflación y mejora el crédito."
+   },
+   {
+    "isin": "LU0522352516",
+    "por_que": "India con un 42 % en finanzas (ICICI, HDFC, Kotak, Bajaj Finance). ==Mismo motor: crudo barato, banca al alza y dinero que salió de los chips asiáticos==."
+   },
+   {
+    "isin": "LU0641506000",
+    "por_que": "Bolsa británica en dólares: +13,1 % en dólares y +21,2 % en euros; ==la diferencia es el dólar==. El FTSE 100 combina farmacia, consumo básico, bancos y petroleras, lo que ganó con la rotación (el fondo subió un 11 % en octubre). Sube bastante más que su índice, sin cartera en nuestros datos. Disponible en IronIA."
+   },
+   {
+    "isin": "IE00BZC0SB97",
+    "por_que": "Infraestructuras cotizadas (Crown Castle, National Grid, American Tower, Vinci, Snam), clase cubierta a dólares: +13,5 % en dólares y +20,8 % en euros. ==Negocios regulados que ganan cuando bajan las TIR== (octubre, −36 pb el 10 años) y que no dependen de la IA."
+   },
+   {
+    "isin": "LU2295319482",
+    "por_que": "EE. UU. de crecimiento muy concentrado (Royalty Pharma, Tesla, Cloudflare, Shopify, SpaceX, Affirm). ==Su cartera esquiva los chips y los grandes de la IA==; ganó sobre todo en noviembre (+6,4 %) y diciembre, y la clase en euros sin cubrir suma el dólar."
+   },
+   {
+    "isin": "LU2851595392",
+    "por_que": "Salud. ==La apuesta «anti-IA» del trimestre==: negocios cuyo beneficio no depende de los centros de datos, con Eli Lilly y los fármacos contra la obesidad en cabeza. Disponible en IronIA."
+   },
+   {
+    "isin": "ES0174115032",
+    "por_que": "Mixto flexible español sin cartera: ==+22,2 %, lejos de la mediana de mixtos (+0,8 %)==. Ganó un 8 % en octubre y otro 8,6 % en noviembre. Otro fondo de la misma gestora (Cinvest Multigestión) pierde un 30 %: estrategias muy concentradas, o un dato que revisar. Disponible en IronIA."
+   }
+  ],
+  "bajan": [
+   {
+    "isin": "LU2638914734",
+    "por_que": "Blockchain: mineras de bitcoin, plataformas y pagos. ==El bitcoin cayó un 41 % y estas acciones lo amplifican==; además, varias mineras se han reconvertido en centros de datos, lo que les sumó el golpe de la IA. Disponible en IronIA."
+   },
+   {
+    "isin": "FR0014008M99",
+    "por_que": "Blockchain (Coinbase, Galaxy, Core Scientific, Hut 8): ==golpe doble, bitcoin y la IA==, y en diciembre el miedo cuántico."
+   },
+   {
+    "isin": "ES0107696017",
+    "por_que": "Mixto flexible sin cartera: −30,0 %, con caídas en los tres meses (−7,6 %, −14,0 % y −10,3 % en la primera quincena de diciembre). ==Impropio de un mixto==: estrategia muy concentrada o un dato que revisar. Disponible en IronIA."
+   },
+   {
+    "isin": "ES0110407162",
+    "por_que": "Pequeñas compañías globales sin cartera publicada. ==En el 3T ganó un 24,7 % con el Russell 2000 a la baja, y ahora pierde un 28,5 %== con las pequeñas un 6 % abajo: movimientos muy superiores a su categoría. Conviene comprobar el VL. Disponible en IronIA."
+   },
+   {
+    "isin": "ES0162950002",
+    "por_que": "Pequeñas compañías de valor con modelo cuantitativo. ==Las más sensibles a tipos altos y a una economía que se enfría==, pero −28 % es más del triple que su categoría: sin cartera para confirmarlo. Disponible en IronIA."
+   },
+   {
+    "isin": "LU2699365842",
+    "por_que": "Recursos naturales (sin cartera en nuestros datos). ==Plata −30 %, uranio −25 %, cobre −8 % y trigo −20 %==: las mineras amplifican la caída de los metales. Disponible en IronIA."
+   },
+   {
+    "isin": "LU0401357313",
+    "por_que": "Taiwán (TSMC, MediaTek, ASE, Hon Hai; 74 % tecnología). ==El Taiex cayó un 19 % por la duda sobre la IA y la ley de chips==; sin colchón del dólar porque la clase está en euros."
+   },
+   {
+    "isin": "LU0688698975",
+    "por_que": "Emergentes con Samsung, SK hynix, TSMC y futuros sobre Taiwán (casi la mitad en tecnología). ==Concentración en memorias justo cuando CXMT y el Kospi (−24 %) las castigaron==; clase cubierta a euros, sin el colchón del dólar."
+   },
+   {
+    "isin": "LU0336299580",
+    "por_que": "Asia con Samsung, TSMC y SK hynix en cabeza y equipos chinos para chips (AMEC, NAURA): ==un 80 % en tecnología==. Sufrió a la vez Corea, Taiwán y China."
+   },
+   {
+    "isin": "FR0011170182",
+    "por_que": "Metales preciosos mediante derivados (su cartera publicada son bonos que sirven de garantía). ==Plata −30 % y oro −14 %==, sin el colchón del dólar porque replica en euros."
+   }
+  ],
+  "por_clase": [
+   {
+    "clase": "Renta variable",
+    "mediana": 1.97,
+    "texto": "==Positiva en euros gracias al dólar y a la rotación==. Arriba, India (+19 % a +23 %), ciberseguridad, salud, infraestructuras y Reino Unido. Abajo, blockchain, Taiwán, Gran China, tecnología asiática (Wellington Asia Tech −23,9 %, BGF Next Generation Technology cubierto −22,5 %) y pequeñas compañías de valor."
+   },
+   {
+    "clase": "Renta fija",
+    "mediana": 1.23,
+    "texto": "==Ganaron los bonos en dólares sin cubrir (+9 % en euros, ≈ +2 % en dólares)==: efecto divisa y la bajada de TIR de octubre. También los flexibles globales (Invesco Global Flexible +10,2 %). ==Perdieron los convertibles (−6 % a −9 %)==, que se comportan como acciones: los de Asia, los que más (Schroder Asian Convertible −9,2 %)."
+   },
+   {
+    "clase": "Monetarios",
+    "mediana": 0.65,
+    "texto": "Los de euros ganan ≈ 0,5–0,55 % (el BCE pagaba el 2,50 % y ahora el 2,75 %). ==Los de dólares, +8 % en euros con un +1 % en su divisa==: todo es el dólar. El Allianz Treasury Short Term Plus (−1,6 %) es raro para su categoría: dato a revisar."
+   },
+   {
+    "clase": "Mixtos",
+    "mediana": 0.78,
+    "texto": "Mucha dispersión en los flexibles españoles sin cartera (Cinvest/Azero +22 %, Cinvest Multigestión −30 %). ==Los mixtos en dólares de MFS (+12 % a +13 %) ganan por la divisa==; los de sesgo tecnológico (UBS Digital Transformation −10 %) pierden con la IA."
+   },
+   {
+    "clase": "Alternativos",
+    "mediana": 0.69,
+    "texto": "==Ganaron los de dispersión y volatilidad== (Theam Quant Dispersion +18 %, Amundi Volatility +7,8 %) en un trimestre de bandazos. ==Perdieron los de tendencia (futuros gestionados, −5 % a −9 %)==: el petróleo, los bonos y el oro cambiaron de dirección a mitad del trimestre y los pillaron a contrapié."
+   },
+   {
+    "clase": "Materias primas e inmobiliario",
+    "mediana": -13.59,
+    "texto": "==La peor clase: todos sus fondos caen (−7 % a −21 %)==. Petróleo −12 %, gas −10 %, metales preciosos −14 % a −30 %, trigo −20 %. Los de metales preciosos y estratégicos (Ofi Invest) son los peores."
+   },
+   {
+    "clase": "Otros",
+    "mediana": 0.58,
+    "texto": "==El Bankinter Inverso EE. UU. gana un 4,1 %== porque apuesta contra el S&P 500 (−5 %); el Europeo Inverso pierde un 0,4 % con el Euro Stoxx 50 plano. Los garantizados y de capital protegido, entre +0,5 % y +1 %."
+   }
+  ]
+ },
+ "agenda": [
+  {
+   "fecha": "2027-01-04",
+   "evento": "Índice ISM manufacturero de EE. UU. de diciembre (previsto)",
+   "por_que_importa": "Primer dato del año sobre si ==la industria se enfría con tipos del 4,25 %==."
+  },
+  {
+   "fecha": "2027-01-07",
+   "evento": "Inflación adelantada de la zona euro de diciembre (prevista)",
+   "por_que_importa": "==Decide si el BCE vuelve a subir en marzo== (≈ 60 % descontado); el gas más barato debería rebajarla."
+  },
+  {
+   "fecha": "2027-01-08",
+   "evento": "Informe de empleo de EE. UU. de diciembre (previsto)",
+   "por_que_importa": "El empleo de noviembre fue negativo (−6.000): ==un dato flojo podría poner en duda la subida de enero==."
+  },
+  {
+   "fecha": "2027-01-25",
+   "evento": "Decisión final sobre los aranceles por «sobrecapacidad» (aprox.)",
+   "por_que_importa": "Afecta a 14 economías, entre ellas la UE, Japón, Corea y Taiwán: ==riesgo para la industria exportadora europea==."
+  },
+  {
+   "fecha": "2027-01-27",
+   "evento": "Decisión de la Fed (reunión 26–27 de enero)",
+   "por_que_importa": "==≈ 85 % de probabilidad de subida a 4,25–4,50 %==; las actas abren la puerta a pasos mayores."
+  },
+  {
+   "fecha": "2027-02-04",
+   "evento": "Reunión del Banco de Inglaterra (BoE)",
+   "por_que_importa": "En diciembre mantuvo el 4 % por un solo voto (5 a 4): ==puede volver a subir==."
+  }
+ ],
+ "glosario": [
+  {
+   "sigla": "IA",
+   "def": "Inteligencia artificial."
+  },
+  {
+   "sigla": "Fed",
+   "def": "Reserva Federal de EE. UU., el banco central estadounidense."
+  },
+  {
+   "sigla": "BCE",
+   "def": "Banco Central Europeo."
+  },
+  {
+   "sigla": "BoJ",
+   "def": "Banco de Japón (Bank of Japan)."
+  },
+  {
+   "sigla": "BoE",
+   "def": "Banco de Inglaterra (Bank of England)."
+  },
+  {
+   "sigla": "TIR",
+   "def": "Tasa interna de rentabilidad: lo que rinde un bono si se mantiene hasta su vencimiento."
+  },
+  {
+   "sigla": "pb",
+   "def": "Puntos básicos: centésimas de punto porcentual (100 pb = 1 punto)."
+  },
+  {
+   "sigla": "IPC",
+   "def": "Índice de precios de consumo."
+  },
+  {
+   "sigla": "PCE",
+   "def": "Personal Consumption Expenditures: índice de precios del gasto en consumo personal, el preferido por la Fed."
+  },
+  {
+   "sigla": "PMI",
+   "def": "Purchasing Managers' Index: índice de gestores de compras; por encima de 50 indica expansión."
+  },
+  {
+   "sigla": "AIE",
+   "def": "Agencia Internacional de la Energía."
+  },
+  {
+   "sigla": "TTF",
+   "def": "Title Transfer Facility: referencia del precio del gas natural en Europa (Países Bajos)."
+  },
+  {
+   "sigla": "WTI",
+   "def": "West Texas Intermediate: referencia del petróleo en EE. UU."
+  },
+  {
+   "sigla": "DXY",
+   "def": "Índice del dólar frente a una cesta de seis grandes divisas."
+  },
+  {
+   "sigla": "VIX",
+   "def": "Índice de volatilidad esperada del S&P 500, llamado «índice del miedo»."
+  },
+  {
+   "sigla": "MOVE",
+   "def": "Índice de volatilidad esperada de los bonos del Tesoro de EE. UU."
+  },
+  {
+   "sigla": "OAT",
+   "def": "Obligations assimilables du Trésor: bonos del Estado francés."
+  },
+  {
+   "sigla": "SOX",
+   "def": "Índice de semiconductores de Filadelfia."
+  },
+  {
+   "sigla": "VL",
+   "def": "Valor liquidativo: el precio de una participación de un fondo."
+  },
+  {
+   "sigla": "FRED",
+   "def": "Federal Reserve Economic Data: base de datos de la Reserva Federal de San Luis."
+  },
+  {
+   "sigla": "CXMT",
+   "def": "ChangXin Memory Technologies: fabricante chino de chips de memoria."
+  },
+  {
+   "sigla": "high yield",
+   "def": "Bonos de alto rendimiento, de empresas con peor calificación crediticia."
+  }
+ ],
+ "generado": "2027-01-02T14:23"
+}
