@@ -1,0 +1,594 @@
+{
+ "periodo": "quincenal",
+ "clave": "2026-12-2",
+ "fase": "completo",
+ "titulo": "La IA rebota y Europa encadena nueve días; el bono de EE. UU. cierra 2026 en el 5,20 %",
+ "resumen": "La segunda quincena de diciembre tuvo tres fases. ==Del 16 al 24, rebote fuerte desde mínimos de la corrección==: los chips volvieron a comprarse tras la versión china de que ==Trump ofreció a Xi exportar más chips== y la noticia de que Anthropic busca dinero para comprar más Nvidia, con el mejor día en meses el 17 (Nasdaq 100 +4,4 %). El mayor vencimiento de opciones de la historia (18-12) desinfló la volatilidad y llegó el «rally de Santa Claus»: ==el S&P 500 encadenó siete subidas hasta 7.431 el 24== y el Dow volvió sobre 50.000. Del 28 al 31, cuatro caídas seguidas. En el conjunto de la quincena, ==Nasdaq 100 +6,0 %, S&P 500 +5,4 % (7.266)==, Dow +3,8 % y Russell 2000 solo +1,4 %. El VIX (volatilidad del S&P 500) pasó de 25,4 a 17,7.\n\n==Europa fue la más regular==: nueve sesiones sin caer hasta el 30, la racha más larga del Stoxx 600 en 19 meses. ==FTSE MIB (Italia) +6,2 %, DAX +5,7 %==, Euro Stoxx 50 +4,9 %, Ibex 35 +3,4 % (19.522) y CAC 40 +3,1 %. El mecanismo es de composición: ==sus índices tienen poca tecnología y mucha banca, defensa e industria==, lo que se compró cuando el Congreso de EE. UU. aprobó (22-12) una ley que endurece la venta de chips a China. Por eso Asia fue a tirones: Taiwán +7,6 % y Corea +3,4 % con fuertes idas y vueltas, y ==India (Sensex −2,6 %) fue la gran excepción== por la salida de capital con el dólar fuerte. La prórroga de la tregua comercial EE. UU.–China hasta julio de 2027 (24-12) quitó el riesgo de aranceles en enero.\n\nEl contrapunto fueron ==los tipos: el 10 años de EE. UU. subió 36 pb, hasta el 5,20 %==, su cierre de año más alto desde 1999. Lo empujaron una ==inflación PCE del 3,8 % (3,7 % esperado)==, unas actas de la Reserva Federal (Fed) dispuestas a más subidas en 2027 (≈ 85 % de probabilidad en enero) y, el día 31, dos golpes de inflación: ==un arancel del 15 % al cobre refinado desde el 1 de enero== (cobre +10 % en el día y +14 % en la quincena) y rumores de nuevos ataques a Irán (Brent +3,8 % ese día, +8,6 % en la quincena, a 90,3 $). El dólar ganó un 1,6 % (DXY 107,4; euro en 1,058, mínimo de casi dos años) y ==el oro cedió un 3,8 %== porque no paga intereses.\n\nEn fondos, ==la renta variable sube un 4,6 % de mediana== (el dólar suma en euros unos 1,4 puntos a lo invertido en EE. UU.), con ciberseguridad y tecnología arriba y India, Vietnam y los fondos inversos abajo; la renta fija queda plana (+0,05 %), con los bonos largos del euro en negativo. ==Ojo: casi todos los valores liquidativos (VL) llegan al 29–30 de diciembre y no recogen aún la caída del día 31==.",
+ "claves": [
+  "==Rebote de la IA y «rally» navideño==: Nasdaq 100 +6,0 %, S&P 500 +5,4 % (7.266) pese a cuatro caídas finales; VIX de 25,4 a 17,7.",
+  "==Europa, nueve sesiones sin caer==: FTSE MIB +6,2 %, DAX +5,7 %, Ibex +3,4 %, gracias a banca y defensa mientras la ley de chips castigaba a Asia.",
+  "==Bono de EE. UU. a 10 años en el 5,20 % (+36 pb)==: PCE del 3,8 %, actas duras de la Fed y, el 31, arancel al cobre e Irán.",
+  "==Cobre +14 % y Brent +8,6 %== (90 $); gas de EE. UU. −30 % por un enero templado; oro −3,8 % con tipos y dólar al alza.",
+  "==Tres bancos centrales endurecen==: BCE al 2,75 %, Banco de Japón (BoJ) al 1,5 % (máximo desde 1995) y la Fed con ≈ 85 % de subida en enero.",
+  "==Fondos==: renta variable +4,6 % de mediana, ciberseguridad hasta +18,5 %; India, Vietnam, inversos y bonos largos del euro, abajo."
+ ],
+ "suben": [
+  {
+   "activo": "Cobre (Comex)",
+   "cambio": "+14,1 % (5,98 $/libra)",
+   "por_que": "Dos tramos. Del 16 al 30 subió un 3,6 % por ==problemas de suministro en China y la R. D. del Congo== y la tregua con China (su mayor comprador). El 31, ==EE. UU. impuso un arancel del 15 % al cobre refinado desde el 1 de enero== (30 % en 2028), que nadie esperaba: el cobre en Nueva York sube +10 % en el día porque el metal dentro de EE. UU. pasa a valer más que fuera.",
+   "fuentes": [
+    {
+     "t": "The Northern Miner (cobre en Nueva York)",
+     "u": "https://www.northernminer.com/news/copper-soars-in-new-york-as-trump-imposes-tariff-on-refined-metal/1003903958/"
+    },
+    {
+     "t": "Trading Economics (cobre)",
+     "u": "https://tradingeconomics.com/commodity/copper/news/613805"
+    },
+    {
+     "t": "Quartz (arancel al cobre e Irán)",
+     "u": "https://qz.com/copper-jumps-us-tariff-refined-copper-imports-123126"
+    }
+   ]
+  },
+  {
+   "activo": "Bitcoin",
+   "cambio": "+11,5 % (49.323 $)",
+   "por_que": "==Recupera parte del desplome de la quincena anterior (−25,7 %)==: vuelve el apetito por riesgo, cierre de apuestas bajistas antes del gran vencimiento de opciones del día 25 y el empujón de unas notas de Anthropic sobre criptografía resistente a ordenadores cuánticos (22-12).",
+   "fuentes": []
+  },
+  {
+   "activo": "Brent",
+   "cambio": "+8,6 % (90,3 $)",
+   "por_que": "Idas y vueltas con Irán. Subió con los ataques de los hutíes a instalaciones saudíes (22-12), cayó cuando ==Trump descartó atacar Irán a corto plazo== (24-12) y con inventarios de EE. UU. al alza (30-12), y ==rebotó un 3,8 % el 31 por informaciones de nuevos ataques==. Más petróleo significa más inflación esperada y, por tanto, tipos más altos.",
+   "fuentes": [
+    {
+     "t": "Transport Topics (Trump descarta atacar Irán)",
+     "u": "https://www.ttnews.com/articles/oil-prices-trump-strike-iran"
+    },
+    {
+     "t": "Swissinfo / Bloomberg (petróleo, bolsa y bonos a fin de año)",
+     "u": "https://www.swissinfo.ch/eng/oil-surge-dents-stocks-and-bonds-into-year-end:-markets-wrap/92616744"
+    },
+    {
+     "t": "Bloomberg (cobre, petróleo e inflación, 31-12)",
+     "u": "https://www.bloomberg.com/news/articles/2026-12-31/us-futures-slump-as-surging-copper-oil-reignite-inflation-fears"
+    }
+   ]
+  },
+  {
+   "activo": "Taiex (Taiwán)",
+   "cambio": "+7,6 %",
+   "por_que": "El índice más cargado de chips del mundo: ==rebotó con Nvidia y la tregua con China==, pese a caídas fuertes el 22 y el 28 por la ley de exportación de chips. Partía de un −12 % en la quincena anterior, así que es sobre todo recuperación.",
+   "fuentes": [
+    {
+     "t": "Korea JoongAng Daily (Kospi y chips)",
+     "u": "https://www.koreajoongangdaily.com/business/kospi-slides-over-2-as-concerns-over-ai-boom-sustainability-rise/13036010"
+    }
+   ]
+  },
+  {
+   "activo": "FTSE MIB (Italia) / DAX (Alemania)",
+   "cambio": "+6,2 % / +5,7 %",
+   "por_que": "==Banca, defensa e industria==: con los tipos al alza, los bancos ganan más margen, y la defensa tiene demanda asegurada por el rearme europeo. ==Pesan poco los chips==, el sector castigado por la ley contra China. El Stoxx 600 encadenó nueve sesiones sin caer.",
+   "fuentes": [
+    {
+     "t": "MarketScreener (Stoxx 600, racha más larga en 19 meses)",
+     "u": "https://www.marketscreener.com/news/stoxx-600-closes-flat-but-marks-longest-winning-streak-in-19-months-ce7959d8dd8bf027"
+    }
+   ]
+  },
+  {
+   "activo": "Nasdaq 100 / S&P 500",
+   "cambio": "+6,0 % / +5,4 %",
+   "por_que": "==Del miedo a la financiación de la IA al rebote==: Trump–Xi sobre chips, Anthropic comprando más Nvidia y la tregua comercial. Cedieron un 2,2 % desde el máximo del 24 por ==tipos al 5 %==, actas duras y el arancel al cobre; el S&P 500 cierra 2026 con +6,1 %.",
+   "fuentes": [
+    {
+     "t": "IBTimes (Nvidia, China y Anthropic)",
+     "u": "https://www.ibtimes.com.au/nvidia-shares-surge-china-chip-signals-anthropic-financing-1880831"
+    },
+    {
+     "t": "StockAnalysis (S&P 500 cierra 2026 +6,1 %)",
+     "u": "https://stockanalysis.com/news/sp-500-ends-2026-weakest-year-since-2022/"
+    },
+    {
+     "t": "NBC / Reuters (cierre del 31-12)",
+     "u": "https://www.nbcnewyork.com/news/national-international/stocks-four-month-losing-streak-first-time-1941/6590329/"
+    }
+   ]
+  },
+  {
+   "activo": "Índice dólar (DXY)",
+   "cambio": "+1,6 % (107,4)",
+   "por_que": "==Tipos más altos en EE. UU. que en el resto atraen capital al dólar==: el mercado espera subidas de la Fed en 2027 mientras el BCE y el BoJ no prometen más. El euro cae a 1,058 $, mínimo de casi dos años.",
+   "fuentes": [
+    {
+     "t": "FXStreet (actas de la Fed y dólar)",
+     "u": "https://fxstreet.com/news/forex-today-king-dollar-reigns-as-fed-signals-more-rate-hikes-202612302149"
+    },
+    {
+     "t": "FXStreet (euro en 1,06)",
+     "u": "https://www.fxstreet.com/news/euro-tests-10600-as-fed-minutes-signal-more-hikes-ahead-202612301913"
+    }
+   ]
+  }
+ ],
+ "bajan": [
+  {
+   "activo": "Gas natural EE. UU. (Henry Hub)",
+   "cambio": "−30,2 % (2,69 $)",
+   "por_que": "==Previsiones de un enero más cálido de lo normal==, producción récord y almacenes un 6,6 % por encima de la media de cinco años: sobra gas para calefacción. Parte del último salto se debe al cambio de contrato de futuros.",
+   "fuentes": [
+    {
+     "t": "NGI (gas natural EE. UU.)",
+     "u": "https://naturalgasintel.com/news/weather-fundamentals-in-tug-of-war-as-natural-gas-futures-seek-direction/"
+    },
+    {
+     "t": "NGI (previsiones templadas)",
+     "u": "https://naturalgasintel.com/news/natural-gas-futures-henry-hub-cash-prices-diverge-as-december-cold-snap-to-fade/"
+    }
+   ]
+  },
+  {
+   "activo": "VIX (volatilidad del S&P 500)",
+   "cambio": "−30 % (de 25,4 a 17,7)",
+   "por_que": "==El mayor vencimiento de opciones de la historia (≈ 7,6 billones de dólares, 18-12)== cerró muchas coberturas y el rebote retiró el miedo. Repuntó desde 14,8 en las cuatro caídas finales.",
+   "fuentes": [
+    {
+     "t": "Reuters vía Investing.com (Micron y rotación)",
+     "u": "https://www.investing.com/news/stock-market-news/equities-climb-in-broad-rally-but-micron-warning-weighs-on-semis-5095535"
+    }
+   ]
+  },
+  {
+   "activo": "Gas europeo (TTF)",
+   "cambio": "−7,0 % (66,6 €/MWh)",
+   "por_que": "==Llegadas récord de gas natural licuado (GNL) de EE. UU.== y un tiempo suave. Lo frenan unas reservas bajas y la tensión en el Golfo, por donde también pasa el GNL de Catar.",
+   "fuentes": []
+  },
+  {
+   "activo": "Oro",
+   "cambio": "−3,8 % (3.597 $)",
+   "por_que": "==No paga intereses y cotiza en dólares==: con el 10 años de EE. UU. por encima del 5 % y el dólar al alza, tenerlo cuesta más. Va camino de su mayor caída anual desde 2013; el 31 rebotó +1,8 % con Irán.",
+   "fuentes": [
+    {
+     "t": "Investing.com (oro, euro y yen tras las actas)",
+     "u": "https://investing.com/analysis/gold-euro-yen-drop-sharply-on-hawkish-fed-minutes-200648669"
+    }
+   ]
+  },
+  {
+   "activo": "Sensex (India)",
+   "cambio": "−2,6 %",
+   "por_que": "==A contracorriente de Asia==: no se beneficia del rebote de los chips y sufre la ==salida de capital extranjero con el dólar fuerte y los tipos de EE. UU. al 5 %==, además del petróleo caro (India importa casi todo su crudo). Cierra su primer año en negativo en una década.",
+   "fuentes": [
+    {
+     "t": "Daily Jagran (Sensex y Nifty en 2026)",
+     "u": "https://www.thedailyjagran.com/business/news/stock-market-review-2026-global-shocks-foreign-outflows-triggered-sensex-nifty-first-annual-decline-in-decade-10341857"
+    },
+    {
+     "t": "Multibagg (India y el miedo a los tipos)",
+     "u": "https://www.multibagg.ai/market-pulse/articles/indian-markets-global-rate-fears"
+    }
+   ]
+  },
+  {
+   "activo": "Euro / dólar",
+   "cambio": "−1,4 % (1,058)",
+   "por_que": "La otra cara del dólar fuerte: ==la diferencia de tipos entre EE. UU. y la zona euro se amplía== tras las actas de la Fed. Para el inversor en euros, lo invertido en dólares gana ese 1,4 % extra.",
+   "fuentes": [
+    {
+     "t": "FXStreet (euro en 1,06)",
+     "u": "https://www.fxstreet.com/news/euro-tests-10600-as-fed-minutes-signal-more-hikes-ahead-202612301913"
+    }
+   ]
+  },
+  {
+   "activo": "Bono de EE. UU. a 10 años (precio)",
+   "cambio": "TIR +36 pb (5,20 %)",
+   "por_que": "Ver bloque de tipos: inflación, Fed, oferta de deuda y, el 31, cobre y petróleo. ==Cuando la TIR sube, el precio del bono baja==.",
+   "fuentes": [
+    {
+     "t": "NBC / Reuters (cierre del 31-12)",
+     "u": "https://www.nbcnewyork.com/news/national-international/stocks-four-month-losing-streak-first-time-1941/6590329/"
+    }
+   ]
+  }
+ ],
+ "drivers": [
+  {
+   "tema": "Inteligencia artificial (IA) y chips: del miedo al rebote",
+   "texto": "La quincena arrancó con Nvidia en mínimos desde mayo de 2025 y la duda de quién paga el gasto en IA. La giraron ==la versión china de que Trump ofreció a Xi exportar más chips== y la noticia de que ==Anthropic busca financiación para comprar más Nvidia==. Después llegaron los tropiezos: Micron avisó de China (18-12), S&P Global rebajó a Nvidia a AA− y el Congreso aprobó ==una ley que endurece la venta de chips a China== (22-12), que Trump dejó entrar en vigor sin firmarla. Resultado: chips muy volátiles, y Europa, con poca tecnología, como refugio.",
+   "fuentes": [
+    {
+     "t": "IBTimes (Nvidia, China y Anthropic)",
+     "u": "https://www.ibtimes.com.au/nvidia-shares-surge-china-chip-signals-anthropic-financing-1880831"
+    },
+    {
+     "t": "Reuters vía Investing.com (Micron y rotación)",
+     "u": "https://www.investing.com/news/stock-market-news/equities-climb-in-broad-rally-but-micron-warning-weighs-on-semis-5095535"
+    },
+    {
+     "t": "CNBC (rebaja de Nvidia)",
+     "u": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html"
+    },
+    {
+     "t": "The Standard / Reuters (ley de chips)",
+     "u": "https://thestandard.com.hk/finance/article/352129/SP-500-Nasdaq-end-lower-on-chip-export-curbs-Nvidia-downgrade"
+    },
+    {
+     "t": "Express Tribune (la ley de chips entra sin firma)",
+     "u": "https://tribune.com.pk/story/2647800/trump-refuses-to-sign-china-ai-chip-bill-but-lets-it-become-law"
+    }
+   ]
+  },
+  {
+   "tema": "Reserva Federal (Fed): inflación que no cede",
+   "texto": "==El índice de precios del gasto en consumo personal (PCE) subió al 3,8 %== (3,7 % esperado) y el subyacente al 3,4 %, máximo de tres años; el PIB del tercer trimestre se revisó al 4,3 % anualizado. ==Las actas de diciembre mostraron a casi todos los miembros abiertos a más subidas en 2027==. El mercado da ≈ 85 % a una subida en enero y apuesta por dos o tres en el año. Más tipos restan valor a las acciones caras y a las pequeñas, y suben el dólar.",
+   "fuentes": [
+    {
+     "t": "FX Empire (PCE y apuestas de subida)",
+     "u": "https://www.fxempire.com/forecasts/article/nasdaq-100-and-sp-500-pce-inflation-report-puts-january-fed-hike-bets-to-the-test-1654652"
+    },
+    {
+     "t": "FXStreet (actas de la Fed y dólar)",
+     "u": "https://fxstreet.com/news/forex-today-king-dollar-reigns-as-fed-signals-more-rate-hikes-202612302149"
+    }
+   ]
+  },
+  {
+   "tema": "Comercio: tregua con China y arancel al cobre",
+   "texto": "==EE. UU. y China prorrogaron su tregua hasta el 10 de julio de 2027== (24-12): se mantienen los aranceles actuales y China sigue enviando tierras raras, lo que quitó el riesgo de una escalada en enero. Pero el 31 llegó ==un arancel del 15 % al cobre refinado==: encarece un insumo básico (cables, redes, centros de datos) y reaviva el miedo a la inflación.",
+   "fuentes": [
+    {
+     "t": "Euronews (tregua EE. UU.–China hasta julio de 2027)",
+     "u": "https://www.euronews.com/2026/12/24/us-and-china-extend-trade-truce-until-july-2027-despite-tensions-over-chip-restrictions"
+    },
+    {
+     "t": "The Northern Miner (cobre en Nueva York)",
+     "u": "https://www.northernminer.com/news/copper-soars-in-new-york-as-trump-imposes-tariff-on-refined-metal/1003903958/"
+    },
+    {
+     "t": "Bloomberg (cobre, petróleo e inflación, 31-12)",
+     "u": "https://www.bloomberg.com/news/articles/2026-12-31/us-futures-slump-as-surging-copper-oil-reignite-inflation-fears"
+    }
+   ]
+  },
+  {
+   "tema": "Bancos centrales fuera de EE. UU.",
+   "texto": "==El Banco Central Europeo (BCE) subió 25 pb, al 2,75 %== (17-12), por un choque energético más persistente de lo esperado; el mercado ve ≈ 60 % de otra subida en marzo. ==El Banco de Japón (BoJ) subió al 1,5 %==, máximo desde 1995, sin prometer más, por eso el yen no se fortaleció. El Banco de Inglaterra (BoE) se quedó en el 4 % por un voto.",
+   "fuentes": [
+    {
+     "t": "BCE (decisión del 17-12)",
+     "u": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.es.html"
+    },
+    {
+     "t": "FXStreet (BoJ sube al 1,5 %)",
+     "u": "https://www.fxstreet.com/analysis/bank-of-japan-hikes-three-times-in-a-year-for-the-first-time-since-1989-202612181626"
+    }
+   ]
+  },
+  {
+   "tema": "Energía y geopolítica",
+   "texto": "El petróleo se movió al ritmo de Irán: ==ataques de los hutíes y a petroleros lo subieron==, la promesa de Trump de no atacar a corto plazo lo bajó y ==los rumores de nuevos ataques del 31 lo devolvieron a 90 $==. El ataque de EE. UU. a Cuba (28-12) apenas movió los mercados. El gas fue al revés: templado y con mucha oferta a ambos lados del Atlántico.",
+   "fuentes": [
+    {
+     "t": "Transport Topics (Trump descarta atacar Irán)",
+     "u": "https://www.ttnews.com/articles/oil-prices-trump-strike-iran"
+    },
+    {
+     "t": "Swissinfo / Bloomberg (petróleo, bolsa y bonos a fin de año)",
+     "u": "https://www.swissinfo.ch/eng/oil-surge-dents-stocks-and-bonds-into-year-end:-markets-wrap/92616744"
+    }
+   ]
+  }
+ ],
+ "tipos": {
+  "texto": "En EE. UU., ==los tipos largos subieron con fuerza: el 10 años +36 pb (4,84 % → 5,20 %)== y el 30 años +34 pb (5,58 %), mientras el 2 años, el más ligado a la Fed, subió menos (+16 pb hasta el 4,83 % el día 30; el dato oficial del 31 aún no está). Cuatro motivos se suman. Primero, ==sin huida a refugio==: con la bolsa al alza, el dinero que se refugió en bonos a mitad de mes volvió a las acciones. Segundo, ==inflación y Fed==: el PCE del 3,8 % y las actas duras dan por hecha la subida de enero. Tercero, ==la oferta==: el Tesoro colocó 44.000 millones en bonos a 7 años con poca demanda. Cuarto, el 31, ==el arancel al cobre y el petróleo al alza elevaron la inflación esperada== (el 10 años +14 pb ese día, con el índice MOVE de volatilidad de los bonos +13 %). Como el largo subió más que el corto, ==la curva se empinó==: el diferencial entre 2 y 10 años pasa de ≈ 17 a ≈ 37 pb, señal de más prima por plazo (lo que se exige por prestar a largo con inflación y déficit altos).\n\nEn la zona euro, ==la curva AAA del BCE subió 18 pb en el 10 años (3,34 %) y 10 pb en el 2 años (3,03 %)== hasta el día 29 (el BCE publica con retraso): la subida del BCE del 17-12, las apuestas por otra en marzo y el ==contagio del bono estadounidense==, frenados por el gas más barato. ==Francia amplió su diferencial con Alemania de ≈ 134 a ≈ 145 pb== (riesgo fiscal y político); Italia (≈ 100–106 pb) y España (≈ 55 pb) apenas se movieron. En crédito, el diferencial del alto rendimiento (high yield) de EE. UU. se estrechó 35 pb (3,56 %): apetito por riesgo.",
+  "puntos": [
+   {
+    "bono": "EE. UU. 2 años",
+    "cambio": "+16 pb (4,83 % el día 30)",
+    "por_que": "==Subida de la Fed en enero casi descontada (≈ 85 %)== tras ventas minoristas sólidas, paro bajo, PCE alto y actas duras; sube menos porque ya lo tenía en buena parte.",
+    "fuentes": [
+     {
+      "t": "Briefs (TIR tras el PCE)",
+      "u": "https://www.briefs.co/news/treasury-yields-rise-after-hotter-than-expected-pce-reading/"
+     },
+     {
+      "t": "FXStreet (actas de la Fed y dólar)",
+      "u": "https://fxstreet.com/news/forex-today-king-dollar-reigns-as-fed-signals-more-rate-hikes-202612302149"
+     }
+    ]
+   },
+   {
+    "bono": "EE. UU. 10 años",
+    "cambio": "+36 pb (5,20 %)",
+    "por_que": "==Cierre de año más alto desde 1999==: rebote de la bolsa, PCE, subasta a 7 años y, el 31, cobre e Irán (+14 pb en el día).",
+    "fuentes": [
+     {
+      "t": "NBC / Reuters (cierre del 31-12)",
+      "u": "https://www.nbcnewyork.com/news/national-international/stocks-four-month-losing-streak-first-time-1941/6590329/"
+     },
+     {
+      "t": "Swissinfo / Bloomberg (petróleo, bolsa y bonos a fin de año)",
+      "u": "https://www.swissinfo.ch/eng/oil-surge-dents-stocks-and-bonds-into-year-end:-markets-wrap/92616744"
+     }
+    ]
+   },
+   {
+    "bono": "EE. UU. 30 años",
+    "cambio": "+34 pb (5,58 %)",
+    "por_que": "==Prima por plazo==: inflación persistente, déficit y mucha oferta de deuda.",
+    "fuentes": []
+   },
+   {
+    "bono": "Zona euro AAA 10 años (≈ Bund)",
+    "cambio": "+18 pb (3,34 % el día 29)",
+    "por_que": "Subida del BCE, ==contagio de EE. UU.== y bolsas al alza sin demanda de refugio; el gas barato lo frenó.",
+    "fuentes": [
+     {
+      "t": "Investing.com (TIR europeas hacia máximos de un mes)",
+      "u": "https://ph.investing.com/news/forex-news/euro-yields-edge-higher-toward-1month-peaks-as-cuba-risks-fades-2770100"
+     },
+     {
+      "t": "The Standard / Reuters (TIR de la zona euro)",
+      "u": "https://www.thestandard.com.hk/finance/article/352192/Euro-zone-yields-rise-as-European-equities-weather-AI-doubts-oil-price-falls"
+     }
+    ]
+   },
+   {
+    "bono": "Zona euro AAA 2 años",
+    "cambio": "+10 pb (3,03 %)",
+    "por_que": "Refleja directamente ==el BCE al 2,75 % y ≈ 60 % de otra subida en marzo==.",
+    "fuentes": [
+     {
+      "t": "BCE (decisión del 17-12)",
+      "u": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.es.html"
+     }
+    ]
+   },
+   {
+    "bono": "Diferencial Francia–Alemania",
+    "cambio": "≈ +11 pb (≈ 145 pb)",
+    "por_que": "==El más amplio desde finales de noviembre==: PMI francés en contracción y riesgo fiscal; Italia y España, estables.",
+    "fuentes": [
+     {
+      "t": "Investing.com (TIR europeas hacia máximos de un mes)",
+      "u": "https://ph.investing.com/news/forex-news/euro-yields-edge-higher-toward-1month-peaks-as-cuba-risks-fades-2770100"
+     }
+    ]
+   }
+  ],
+  "fuentes": [
+   {
+    "t": "NBC / Reuters (cierre del 31-12)",
+    "u": "https://www.nbcnewyork.com/news/national-international/stocks-four-month-losing-streak-first-time-1941/6590329/"
+   },
+   {
+    "t": "Briefs (TIR tras el PCE)",
+    "u": "https://www.briefs.co/news/treasury-yields-rise-after-hotter-than-expected-pce-reading/"
+   },
+   {
+    "t": "Investing.com (TIR europeas hacia máximos de un mes)",
+    "u": "https://ph.investing.com/news/forex-news/euro-yields-edge-higher-toward-1month-peaks-as-cuba-risks-fades-2770100"
+   }
+  ]
+ },
+ "fondos": {
+  "texto": "Con 3.226 fondos (1.237 de Bankinter, 1.886 de IronIA y 103 de ABANCA), ==la renta variable sube un 4,58 % de mediana==, mixtos +2,26 %, alternativos +0,79 %, materias primas +0,54 %, ==renta fija +0,05 % y monetarios +0,11 %==. En renta variable, ==el dólar suma en euros ≈ 1,4 puntos== a lo invertido en EE. UU. (el euro cayó de 1,073 a 1,058).\n\nArriba, ==ciberseguridad (+15 % a +18,5 %), tecnología de EE. UU. (+10 % a +11 %) y blockchain (+10,7 %)==; abajo, ==India (−2,6 % a −3,9 %), Corea–Vietnam (−5 %), los fondos inversos y los bonos largos del euro (−4,5 %)==. Ojo con dos cosas. ==Casi todos los VL llegan al 29–30 de diciembre==: la caída de la bolsa y la subida de la TIR del día 31 aparecerán en el próximo periodo. Y ==varias clases de reparto (INC, D) de renta fija pagaron su cupón anual==, por eso parecen caídas de −3 % a −4 % que no son pérdida.",
+  "suben": [
+   {
+    "isin": "LU2286300988",
+    "por_que": "Ciberseguridad de EE. UU. (Netskope, Palo Alto, Rubrik, CrowdStrike, Cloudflare). ==Sigue el ciclo de gasto por el cifrado poscuántico== que empezó con el aviso de la NSA (Agencia de Seguridad Nacional) a primeros de mes, más el rebote tecnológico y el dólar. +18,5 %, el mejor del panel. En Bankinter.",
+    "fuentes": [
+     {
+      "t": "FourWeekMBA (15 valores de ciberseguridad)",
+      "u": "https://fourweekmba.com/ai-15-cyber-stocks-added-196b-while-the-nasdaq-100-fell-2-6/"
+     },
+     {
+      "t": "Longbridge (ciberseguridad de cara a 2027)",
+      "u": "https://longbridge.com/news/310113890"
+     }
+    ]
+   },
+   {
+    "isin": "LU0270904781",
+    "por_que": "Pictet-Security: ciberseguridad e infraestructura digital (Broadcom, Cisco, CrowdStrike, KLA, Palo Alto, Okta). ==Mismo motor que el anterior más los chips== (Broadcom, KLA). +15,3 %. En Bankinter."
+   },
+   {
+    "isin": "LU1345291485",
+    "por_que": "Temático tecnológico de IronIA (+14,3 %). Sin cartera en el panel; ==ya destacó la quincena anterior subiendo con la tecnología a la baja==, así que probablemente pesan ciberseguridad o software. Sin explicación concreta."
+   },
+   {
+    "isin": "ES0110407162",
+    "por_que": "Gestión Boutique VI (pequeñas compañías globales, +14,2 %). ==Sin cartera en el panel y muy por encima de las pequeñas (Russell 2000 +1,4 %)==: puede tener mucha tecnología o un VL atípico. Tómese con cautela."
+   },
+   {
+    "isin": "LU0823414635",
+    "por_que": "Energía limpia de BNP (Vertiv, First Solar, Nextracker, Cameco, Lumentum). ==La electricidad para los centros de datos de IA==: redes, refrigeración, solar y uranio rebotaron con la IA y las solares se dispararon en Asia. +11,4 %. En Bankinter."
+   },
+   {
+    "isin": "LU0159052710",
+    "por_que": "JPM US Technology (Meta, Palo Alto, CrowdStrike, Microsoft, Cloudflare, Tesla, Anthropic). ==Tecnología de EE. UU. con mucho software y ciberseguridad==, más el dólar. +11,2 %. En Bankinter."
+   },
+   {
+    "isin": "LU2638914734",
+    "por_que": "TOBAM Blockchain (+10,7 %): ==sigue a bitcoin (+11,5 %)== y a las empresas ligadas a las criptomonedas tras el desplome de la quincena anterior."
+   },
+   {
+    "isin": "ES0174115065",
+    "por_que": "Cinvest A&A International (+10,7 %). ==Sin cartera en el panel==; el salto es mayor que el de la bolsa mundial, así que probablemente pesa la tecnología de EE. UU. No encontramos explicación concreta."
+   }
+  ],
+  "bajan": [
+   {
+    "isin": "LU2228268293",
+    "por_que": "Alternativo de Quadriga (−15,9 %). ==Devuelve casi todo el +17 % de la quincena anterior==: sus apuestas de tendencia (bolsa y bitcoin a la baja) se giraron con el rebote. Sin cartera en el panel; muy volátil."
+   },
+   {
+    "isin": "ES0164384010",
+    "por_que": "==Fondo inverso del S&P 500==: gana lo que pierde el índice y pierde lo que gana (−6,6 % con el S&P 500 ≈ +7 % hasta el 29). Cubre el dólar, así que no gana el efecto divisa. En Bankinter."
+   },
+   {
+    "isin": "LU1586951466",
+    "por_que": "Corea y Vietnam (−5,0 %). Sin cartera en el panel; ==Vietnam fue a contracorriente de Asia== con salida de capital por el dólar fuerte, y Corea sufrió con la ley de chips (Samsung, SK hynix). No encontramos una noticia concreta de Vietnam."
+   },
+   {
+    "isin": "IE00B246KL88",
+    "por_que": "Vanguard deuda pública euro a más de 20 años (−4,5 %). ==Con una duración de unos 18–20 años, cada punto básico pesa mucho==: la subida de unos 20–25 pb de los tipos largos del euro explica la caída. Es mercado, no un dato raro."
+   },
+   {
+    "isin": "ES0164585004",
+    "por_que": "==Inverso de la bolsa europea==: pierde con el Euro Stoxx 50 +4,9 % y nueve sesiones al alza. En Bankinter."
+   },
+   {
+    "isin": "ES0174115032",
+    "por_que": "Cinvest/Azero Global, mixto flexible (−4,3 %). ==Devuelve el +5,5 % de la quincena anterior==: probablemente tenía coberturas o apuestas contra la bolsa. Sin cartera en el panel."
+   },
+   {
+    "isin": "LU0062904189",
+    "por_que": "Schroder deuda pública euro, clase de reparto (INC), −4,1 %. ==Lo más probable es el pago del cupón anual==: con una duración de unos 7 años, la subida de 18 pb explicaría solo ≈ −1,3 %. El Schroder Euro corto plazo (INC) cae un −3,0 % por lo mismo."
+   },
+   {
+    "isin": "FR0010597138",
+    "por_que": "Lazard bonos de empresa high yield en euros, clase de reparto (PD), −4,0 %. ==No cuadra con el mercado==: el diferencial del alto rendimiento se estrechó. Casi seguro es ==reparto de dividendo==, que resta del VL sin ser pérdida."
+   }
+  ],
+  "por_clase": [
+   {
+    "clase": "Renta variable",
+    "texto": "Mediana ==+4,58 %== (1.545 fondos). Ganan ciberseguridad, tecnología de EE. UU., IA, energía limpia y blockchain (+10 % a +18 %), con el dólar sumando ≈ 1,4 puntos. ==Pierden India (−2,6 % a −3,9 %; las clases en dólares, peor en su divisa, hasta −5 %)== y Corea–Vietnam. Recuerde que falta el día 31 (S&P 500 −0,9 %)."
+   },
+   {
+    "clase": "Renta fija",
+    "texto": "Mediana ==+0,05 %== (1.013 fondos): los tipos al alza restan y el cupón suma. Arriba, ==bonos convertibles (+3 % a +4 %)==, que se comportan en parte como acciones, y bonos de Brasil. Abajo, ==deuda pública euro a largo (−2 % a −4,5 %)== y clases de reparto que pagaron cupón."
+   },
+   {
+    "clase": "Mixtos",
+    "texto": "Mediana ==+2,26 %== (421): la parte de bolsa compensó la de bonos. Los flexibles de Gesalcalá (Cinvest) aparecen en los dos extremos, de +8,5 % a −4,3 %, según cuánta bolsa o cobertura tenían."
+   },
+   {
+    "clase": "Alternativos",
+    "texto": "Mediana +0,79 % (120). Ganan los largo-corto de bolsa (Pictet, Alger, AQR, +4 % a +7,5 %); ==pierden la volatilidad (Assenagon, Amundi) y las tendencias (PIMCO)==, porque el VIX se hundió y las tendencias bajistas se giraron."
+   },
+   {
+    "clase": "Monetarios",
+    "texto": "Mediana +0,11 % (105). Los monetarios en dólares ganan ==≈ +1,45 % en euros solo por la divisa== (≈ +0,15 % en dólares)."
+   },
+   {
+    "clase": "Materias primas e inmobiliario",
+    "texto": "Mediana +0,54 % (9): el petróleo y el cobre suman, el gas y el oro restan. ==Metales preciosos (Ofi) −1,6 %== con el oro a la baja. Falta el día 31 (cobre +10 %)."
+   },
+   {
+    "clase": "Otros",
+    "texto": "Garantizados planos (+0,1 %) e ==inversos de Bankinter (−4,4 % a −6,6 %)== por el rebote de la bolsa."
+   }
+  ]
+ },
+ "agenda": [
+  {
+   "fecha": "2027-01-01",
+   "evento": "Entran en vigor el arancel del 15 % al cobre refinado y la ley de control de exportación de chips a China",
+   "por_que_importa": "Dirá si ==China responde con contramedidas== (prometió hacerlo) y cuánto sube el coste del cobre en EE. UU."
+  },
+  {
+   "fecha": "2027-01-08",
+   "evento": "Empleo de diciembre en EE. UU. (fecha habitual: primer viernes; por confirmar)",
+   "por_que_importa": "Con la subida de enero casi descontada, un empleo fuerte ==reforzaría las apuestas por dos o tres subidas en 2027== y presionaría al 10 años sobre el 5 %."
+  },
+  {
+   "fecha": "2027-01-27",
+   "evento": "Reunión de la Fed (finales de enero; fecha aproximada)",
+   "por_que_importa": "La subida de 25 pb se da por hecha (≈ 85 %); ==importará si anticipa más== y cómo reacciona el dólar."
+  }
+ ],
+ "glosario": [
+  {
+   "sigla": "Fed",
+   "def": "Reserva Federal, banco central de EE. UU."
+  },
+  {
+   "sigla": "BCE",
+   "def": "Banco Central Europeo."
+  },
+  {
+   "sigla": "BoE",
+   "def": "Banco de Inglaterra."
+  },
+  {
+   "sigla": "BoJ",
+   "def": "Banco de Japón."
+  },
+  {
+   "sigla": "IA",
+   "def": "Inteligencia artificial."
+  },
+  {
+   "sigla": "PCE",
+   "def": "Personal Consumption Expenditures: índice de precios del gasto en consumo personal, la medida de inflación que más mira la Fed."
+  },
+  {
+   "sigla": "PIB",
+   "def": "Producto interior bruto."
+  },
+  {
+   "sigla": "PMI",
+   "def": "Purchasing Managers' Index: índice de gestores de compras; por encima de 50, la actividad crece."
+  },
+  {
+   "sigla": "TIR",
+   "def": "Tasa interna de rentabilidad: lo que rinde un bono si se compra hoy y se mantiene hasta su vencimiento."
+  },
+  {
+   "sigla": "pb",
+   "def": "Punto básico: 0,01 puntos porcentuales."
+  },
+  {
+   "sigla": "AAA",
+   "def": "Máxima calificación crediticia; la curva AAA del BCE agrupa la deuda de los países de la zona euro con esa nota (≈ Alemania)."
+  },
+  {
+   "sigla": "VIX",
+   "def": "Índice de volatilidad esperada del S&P 500; por encima de 20 indica nerviosismo y de 30, miedo alto."
+  },
+  {
+   "sigla": "MOVE",
+   "def": "Índice de volatilidad esperada de los bonos del Tesoro de EE. UU."
+  },
+  {
+   "sigla": "DXY",
+   "def": "Índice del dólar frente a una cesta de seis divisas (sobre todo el euro)."
+  },
+  {
+   "sigla": "High yield",
+   "def": "Bonos de alto rendimiento: emitidos por empresas con peor calidad crediticia."
+  },
+  {
+   "sigla": "GNL",
+   "def": "Gas natural licuado, transportado en barco."
+  },
+  {
+   "sigla": "TTF",
+   "def": "Title Transfer Facility: mercado de referencia del gas natural europeo (Países Bajos)."
+  },
+  {
+   "sigla": "NSA",
+   "def": "National Security Agency: Agencia de Seguridad Nacional de EE. UU."
+  },
+  {
+   "sigla": "VL",
+   "def": "Valor liquidativo: precio diario de la participación de un fondo."
+  },
+  {
+   "sigla": "INC / D / PD",
+   "def": "Sufijos de clases de reparto: pagan cupón o dividendo, que se descuenta del VL ese día."
+  },
+  {
+   "sigla": "Duración",
+   "def": "Sensibilidad del precio de un bono a los tipos: con duración 7, una subida de 1 pb resta ≈ 0,07 %."
+  }
+ ],
+ "generado": "2027-01-02T14:45"
+}
