@@ -1,0 +1,85 @@
+{
+ "periodo": "diario",
+ "clave": "2027-01-01",
+ "fase": "mercado",
+ "titulo": "Año Nuevo: bolsas y bonos cerrados; el bitcoin cae un 4 % y la India apenas se mueve",
+ "resumen": "==1 de enero, festivo casi universal: Wall Street, todas las bolsas europeas, Japón, China, Hong Kong, Corea y Brasil estuvieron cerradas==, igual que los mercados de bonos de EE. UU. y Europa y los futuros de petróleo, gas y metales. No hay cierres nuevos: siguen valiendo los del 31 de diciembre (S&P 500 7.266, Ibex 35 19.522, Euro Stoxx 50 6.301, bono de EE. UU. a 10 años 5,20 %). ==Para los fondos, hoy no hay valor liquidativo (VL)==: el siguiente será el del lunes 4 de enero.\n\nSí abrió la India, donde Año Nuevo es laborable: ==el Sensex bajó un 0,12 % (82.155)== tras subir un 0,86 % el último día de 2026. ==No hay noticia concreta==: sesión de poco volumen, con los inversores extranjeros de vacaciones, y ligera toma de beneficios tras el rebote de fin de año.\n\nEl movimiento grande fue el del ==bitcoin, que cayó un 4,0 % hasta 47.346 $== y este sábado sigue cediendo (≈ 46.930 $). ==Tampoco hay una causa concreta en prensa==: cotiza sin pausa con muy poca liquidez en festivo, y cada venta mueve más el precio. Llega tras un 2026 muy malo (==≈ −44 % en el año==) y con el mercado de opciones descontando un enero de grandes vaivenes.",
+ "claves": [
+  "==Año Nuevo: bolsas, bonos y materias primas cerrados== en EE. UU., Europa y casi toda Asia; valen los cierres del 31.",
+  "==Bitcoin −4,0 % (47.346 $)== sin noticia concreta: festivo, poca liquidez y tendencia bajista tras un 2026 de ≈ −44 %.",
+  "La India sí cotizó: ==Sensex −0,12 %==, pausa tras el rebote del último día del año.",
+  "Sin VL de fondos hoy: ==la próxima referencia será el lunes 4 de enero==.",
+  "La semana que viene la marcan los ==datos de actividad (ISM) y el informe de empleo de EE. UU. del viernes 8=="
+ ],
+ "suben": [],
+ "bajan": [
+  {
+   "activo": "Bitcoin",
+   "cambio": "−4,01 % (47.346 $)",
+   "por_que": "==Sin noticia concreta==. En festivo apenas hay compradores y ==con poca liquidez cada venta pesa más==. Sigue la tendencia bajista: el 31 ya había cedido un 1,2 % y cerró 2026 con ≈ −44 %. Las opciones apuntaban a un enero con un rango amplio, aproximadamente entre 36.500 y 54.700 $.",
+   "fuentes": [
+    {"t": "CoinPaper (rango de opciones para enero)", "u": "https://coinpaper.com/41045/bitcoin-price-prediction-2027-could-btc-fall-below-40-000-in-january"},
+    {"t": "Money.com (balance de 2026)", "u": "https://money.com/bitcoin-price-predictions-2027/"}
+   ]
+  },
+  {
+   "activo": "Sensex (India)",
+   "cambio": "−0,12 % (82.155)",
+   "por_que": "==Pausa tras el +0,86 % del 31 de diciembre==, en una sesión de poco volumen con el resto del mundo cerrado. Sin noticia concreta; en 2026 el índice acabó ≈ −3,5 %.",
+   "fuentes": [
+    {"t": "Business Today (cierre del 31-12)", "u": "https://www.businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-nifty-end-2026-on-a-positive-note-can-earnings-growth-drive-markets-in-2027-576658-2026-12-31"}
+   ]
+  }
+ ],
+ "drivers": [
+  {
+   "tema": "Festivo de Año Nuevo",
+   "texto": "==Sin sesión en casi ningún mercado==, así que no hay cambios en bolsas, bonos, divisas ni materias primas. Los cierres de referencia son los del 31: ==Wall Street acabó 2026 con su cuarta caída seguida (S&P 500 −0,9 % ese día)==, aunque el año se salda con ≈ +6 %, el peor desde 2022.",
+   "fuentes": [
+    {"t": "StockAnalysis (cierre de 2026)", "u": "https://stockanalysis.com/news/sp-500-ends-2026-weakest-year-since-2022/"},
+    {"t": "The Standard (Reuters)", "u": "https://www.thestandard.com.hk/finance/article/352830/US-stocks-stumble-to-end-2026-down-for-fourth-straight-day"}
+   ]
+  },
+  {
+   "tema": "Criptomonedas con poca liquidez",
+   "texto": "El bitcoin es casi el único gran activo que cotiza en festivo. ==Con pocos participantes, los movimientos se amplían==, y el mercado arrastra un año de caídas fuertes. Sin noticia que explique la caída del día.",
+   "fuentes": [
+    {"t": "FXStreet (perspectivas 2027)", "u": "https://fxstreet.com/cryptocurrencies/news/bitcoin-price-forecast-cryptoquant-sees-btc-reaching-84k-in-2027-as-bottoming-continues-202612310753"}
+   ]
+  }
+ ],
+ "tipos": {
+  "texto": "==Los mercados de bonos estuvieron cerrados==, así que las TIR (tasa interna de rentabilidad) no se movieron: ==siguen valiendo los cierres del 31 de diciembre==. En EE. UU., el bono a 10 años acabó el año en el 5,20 % y el de 5 años en el 5,03 %, tras subir 14 y 16 pb (puntos básicos) esa última sesión. En 2026 ==los tipos largos de EE. UU. subieron ≈ 100 pb y los de 2 años ≈ 135 pb==: el mercado pasó a descontar que la Reserva Federal (Fed) no bajaría tipos con la inflación alta.\n\nDe la zona euro, el dato oficial del Banco Central Europeo (BCE) solo llega hasta el 29 de diciembre (curva AAA a 10 años en el 3,34 %; a 2 años, 3,03 %): ==la fuente va con retraso por las fiestas==. Hoy no hubo negociación, así que tampoco cambiaron los diferenciales de Francia, Italia o España. ==La próxima prueba para los tipos llega con el empleo de EE. UU. del viernes 8==.",
+  "puntos": [
+   {"bono": "EE. UU. 2 años", "cambio": "sin sesión (4,83 % el 30-12)", "por_que": "Mercado cerrado por Año Nuevo; el dato del 31 aún no está en FRED (Reserva Federal de St. Louis)."},
+   {"bono": "EE. UU. 10 años", "cambio": "sin sesión (5,20 % el 31-12)", "por_que": "Mercado cerrado. En 2026 ==subió ≈ 104 pb== por la inflación persistente y una Fed que no relajó la política monetaria."},
+   {"bono": "Zona euro AAA 10 años (≈ Bund)", "cambio": "sin sesión (3,34 % el 29-12)", "por_que": "Mercado cerrado; el BCE aún no ha publicado los datos del 30 y el 31."},
+   {"bono": "Diferenciales Francia / Italia / España", "cambio": "sin cambios", "por_que": "Sin negociación en Europa."}
+  ],
+  "fuentes": [
+   {"t": "StockAnalysis (cierre de 2026)", "u": "https://stockanalysis.com/news/sp-500-ends-2026-weakest-year-since-2022/"}
+  ]
+ },
+ "fondos": {"texto": "", "suben": [], "bajan": []},
+ "agenda": [
+  {"fecha": "2027-01-04", "evento": "Reapertura de todos los mercados; PMI (índice de gestores de compras) manufactureros de EE. UU. y Europa", "por_que_importa": "Primera sesión completa del año y primer VL de los fondos en 2027; los PMI dan el pulso de la industria."},
+  {"fecha": "2027-01-05", "evento": "EE. UU.: ISM (Instituto de Gestión de Suministros) manufacturero y encuesta JOLTS de vacantes", "por_que_importa": "Un mercado laboral que se enfría rebajaría los tipos; uno fuerte los sostendría por encima del 5 %."},
+  {"fecha": "2027-01-06", "evento": "EE. UU.: empleo privado ADP y PMI de servicios", "por_que_importa": "Anticipo del informe de empleo del viernes."},
+  {"fecha": "2027-01-07", "evento": "Zona euro: IPCA (índice de precios de consumo armonizado) preliminar de diciembre (fecha habitual, por confirmar)", "por_que_importa": "Marca lo que pueda hacer el BCE y mueve el Bund y el euro."},
+  {"fecha": "2027-01-08", "evento": "EE. UU.: informe de empleo de diciembre (nóminas, paro, salarios) y confianza de la Universidad de Míchigan", "por_que_importa": "El dato clave de la semana para la Fed, el dólar y las TIR."}
+ ],
+ "glosario": [
+  {"sigla": "VL", "def": "Valor liquidativo: precio de una participación de un fondo, calculado cada día hábil."},
+  {"sigla": "TIR", "def": "Tasa interna de rentabilidad: lo que rinde un bono al precio actual si se mantiene hasta su vencimiento."},
+  {"sigla": "pb", "def": "Punto básico: una centésima de punto porcentual (0,01 %)."},
+  {"sigla": "Fed", "def": "Reserva Federal, el banco central de EE. UU."},
+  {"sigla": "BCE", "def": "Banco Central Europeo."},
+  {"sigla": "FRED", "def": "Federal Reserve Economic Data: base de datos de la Reserva Federal de St. Louis."},
+  {"sigla": "PMI", "def": "Purchasing Managers' Index (índice de gestores de compras): encuesta de actividad; por encima de 50 indica expansión."},
+  {"sigla": "ISM", "def": "Institute for Supply Management: publica el PMI de referencia de EE. UU."},
+  {"sigla": "JOLTS", "def": "Job Openings and Labor Turnover Survey: encuesta de vacantes y rotación laboral en EE. UU."},
+  {"sigla": "ADP", "def": "Automatic Data Processing: empresa de nóminas que publica un dato mensual de empleo privado en EE. UU."},
+  {"sigla": "IPCA", "def": "Índice de precios de consumo armonizado: medida de inflación común de la zona euro."}
+ ],
+ "generado": "2027-01-02T14:40"
+}
